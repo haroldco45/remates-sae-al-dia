@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-11-30T10:54:28.371Z",
+  "actualizado": "2026-11-30T23:53:26.063Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "SAE abre venta de 170 inmuebles en siete departamentos del Caribe desde Barranquilla",
+      "resumen": "La oferta incluye inmuebles con valores de referencia desde $32 millones en locales comerciales, casas desde $40 millones y garajes desde $42 millones.",
+      "link": "https://www.bluradio.com/regiones/caribe/sae-abre-venta-de-170-inmuebles-en-siete-departamentos-del-caribe-desde-barranquilla-rg10",
+      "medio": "Blu Radio",
+      "fecha": "2026-11-30T14:37:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.X_RRsMvGmzyOJNvbax2U3g&pid=News",
+      "tema": "SAE inmuebles venta"
+    },
     {
       "titulo": "Exitosa gestión de la SAE: Subastas de vehículos superan los $2.210 millones en noviembre",
       "resumen": "La Sociedad de Activos Especiales (SAE) logró recaudar más de $2.210 millones en tres jornadas de subastas virtuales de vehículos durante ...",
@@ -417,11 +426,11 @@
       "tema": "SAE inmuebles venta"
     },
     {
-      "titulo": "Inmuebles en venta de la SAE con el FNA; locales, casas y apartamentos y más desde $28 millones",
-      "resumen": "En Colombia existen diversas maneras de encontrar inmuebles en venta que hacen parte del mercado inmobiliario. Actualmente, las construcciones tanto nuevas como usadas tienen un movimiento destacado ...",
-      "link": "https://www.tropicanafm.com/2026/inmuebles-en-venta-de-la-sae-con-el-fna-locales-casas-y-apartamentos-y-mas-desde-28-millones-480737.html",
-      "medio": "Tropicana",
-      "fecha": "2026-11-11T10:21:00.000Z",
+      "titulo": "Inmuebles en venta de la SAE con el FNA; locales, casas y apartamentos y más desde $28 millones - Tropicana Colombia",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVhUR1E3ak1tTWN6V3AxRkE3Q2pON2dzVW9CZVZ2RDFUaEI2RmNaa2xqcFJtNWFwUnp6dWJSaVUxcHRDZGtzYUllVkd6SktCMkVKTy1ldXhnZEZiSWZlZUxCYlFZWDJKc2IzbjVMV0FNU0RoNVhfd2JxTVRaNHpQSFZBbkhmUDFuUGNvUDlLT3dEMmMwWW9QWmk4ZE",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVhUR1E3ak1tTWN6V3AxRkE3Q2pON2dzVW9CZVZ2RDFUaEI2RmNaa2xqcFJtNWFwUnp6dWJSaVUxcHRDZGtzYUllVkd6SktCMkVKTy1ldXhnZEZiSWZlZUxCYlFZWDJKc2IzbjVMV0FNU0RoNVhfd2JxTVRaNHpQSFZBbkhmUDFuUGNvUDlLT3dEMmMwWW9QWmk4ZEFrU21VS0U5LVptdzljME9QRlJVNVF0U3ozM0ZhYjA5NlIzVFA4V2Q4SW0tV1VfdGR2WG1EUE840gHYAUFVX3lxTFBfQVpHRnFpZl85NldMNldqQ1Jkak5hcXF4eUI2S2ZVOV85MGpxWDVGUUVMbHFuc18yM25McUIxWXVhdVNKV1RvWDZkd0xSTUFCM0g4aHkxMnNkVktNd0JCZW1odTNzZTdUdmt2cWpYWW9NVlpVYWN0bjZyUDhhOUJQcFBOTzZsSEdwLUJsS0ZyaGRiWm9pWDcxX0ZYYU9tbnV5RVN4aHVweUdCQkxqeEVzbVpPX0VrWHBnYWcwRFAwLS10eHUxUl95b3dNbHY0ZXh2WGJodDZ3Zw?oc=5",
+      "medio": "Tropicana Colombia",
+      "fecha": "2026-11-11T08:00:00.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"
     },
@@ -579,11 +588,20 @@
       "tema": "Sociedad de Activos Especiales subasta"
     },
     {
-      "titulo": "Desde $ 5 millones, SAE subasta carros, camionetas y camiones en noviembre de 2026: lista de vehículos disponibles",
-      "resumen": "El catálogo de vehículos disponibles en noviembre de 2026 de la SAE, entidad del Ministerio de Hacienda, ya está disponible. Hay carros, camionetas y más desde los $ 5 millones.",
-      "link": "https://redmas.com.co/colombia/desde--5-millones-sae-subasta-carros-camionetas-y-camiones-en-noviembre-de-2026-lista-de-vehiculos-disponibles-20261103-0026.html",
-      "medio": "Red+ Noticias",
-      "fecha": "2026-11-03T10:22:00.000Z",
+      "titulo": "Nueva subasta de la SAE: 93 vehículos, entre carros, motos y camiones, salen a remate virtual en noviembre - El Tiempo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWNiQ1VycHlsZ3ZZaG1QZXJjSGlidk0wQlNiOHMzaW1INWp4UnZjUEFBOFY2TGhqQnd5eFliMUl0NkNhOTZYTWJHc3gySEFFSmRoazNwd0RBRmRQbFFxMEVMWW16VXdmUUhiUU8zMXhTdFMwWDFTbVVTRFpJaHd2SmNaNDMydktSQkY1NVY3c2tQclRpZ25Lc3JPaE",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWNiQ1VycHlsZ3ZZaG1QZXJjSGlidk0wQlNiOHMzaW1INWp4UnZjUEFBOFY2TGhqQnd5eFliMUl0NkNhOTZYTWJHc3gySEFFSmRoazNwd0RBRmRQbFFxMEVMWW16VXdmUUhiUU8zMXhTdFMwWDFTbVVTRFpJaHd2SmNaNDMydktSQkY1NVY3c2tQclRpZ25Lc3JPaERzdUcxelNtTkY4aHd5dnlrYjFTREYzZEpZd3Vua3RQMlJYemZsYVR6dk9EUXNhRk5QT18zQ2M4dzBZalZSRGZ0LXZ4QlR6YjlwTEtnb3fSAe8BQVVfeXFMT0h6MHQxWE1DdUlsZXh4UEY5M0lxUFJYUjBjS1hwM2FWOTNuT1lHZGRBWFNzSzBBRWxRenFfNEF6VFVGSW9hLVNlWGQ4MEpPZkYtRm5mUkhRbXZxUVliNUk1M3pYS291MEo2WVViSkFHbElmenE5UmhQSW9ycDNXLVN4dEQxR2ZHZklQU25RNW4tNVN6WW5CLVlicVJ6blpHQVBDQjJicmZSdzYyWkNrQkNjZFhvSUxtUjUwVlJpQjdFRVVwcE11MTBTN0k5R1ZUbHU3QkN6ZURTdHoyV2RoX3pWOG9ySTNBVGFjRUVvNXc?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-11-03T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Sociedad de Activos Especiales subasta"
+    },
+    {
+      "titulo": "Desde $ 5 millones, SAE subasta carros, camionetas y camiones en noviembre de 2026: lista de vehículos disponibles - RED+ Noticias",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaHhZZkljanlRaG11SWRCR3MxTkYtVnZWa21OMDhoNDgxOTlUV19Kc24tUVNwZkFqX3RKTEt2QTk1M2JpV1ZOZF9DS1RmYUhzSDZ5RGVacE53U1gwSnpQYnZqTnBzclpzbnNTS0RyZGYyVjlNRjdQOXNrUjdWR3BHVXZGbTBpWl9SNUFqdkUtY016QnFFZXFTVGUyRF",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaHhZZkljanlRaG11SWRCR3MxTkYtVnZWa21OMDhoNDgxOTlUV19Kc24tUVNwZkFqX3RKTEt2QTk1M2JpV1ZOZF9DS1RmYUhzSDZ5RGVacE53U1gwSnpQYnZqTnBzclpzbnNTS0RyZGYyVjlNRjdQOXNrUjdWR3BHVXZGbTBpWl9SNUFqdkUtY016QnFFZXFTVGUyRFE3LWZFdkFGQV9Fd1JlUlJkTHlpeHNHV19CNl9ENEpJTzdXcWZwRDFkZUtQa3h1cnlvWVN0Mkt4bmhUekphck43WkF3bElKTHIzVHF4UjZZMi0wUk0wdw?oc=5",
+      "medio": "RED+ Noticias",
+      "fecha": "2026-11-03T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
     },
@@ -592,15 +610,6 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaS10dXB0NjBCSTBzazc4dzV0c0xwcUU2b3N4MWRUWFk3UzlCbjFYOW9YRWFRV2d5SzdMa0VWaThJWXdvVTFURVEwTVl5dHhDZkdzeGlkMzVQakxLZllndDlnWHlxNHVfRDgtQ0Z6NVgxb3RtRXhtZlBXNVJBdHZWZVB4SUh1MmJqR24xMTRUSTVfdklnWExLeEJLUj",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaS10dXB0NjBCSTBzazc4dzV0c0xwcUU2b3N4MWRUWFk3UzlCbjFYOW9YRWFRV2d5SzdMa0VWaThJWXdvVTFURVEwTVl5dHhDZkdzeGlkMzVQakxLZllndDlnWHlxNHVfRDgtQ0Z6NVgxb3RtRXhtZlBXNVJBdHZWZVB4SUh1MmJqR24xMTRUSTVfdklnWExLeEJLUjZ5emJUUkxsM25rdmNvZGFRam5oLTBMSnY0VGxoakdzQlpNektybklQcm1xTDdaUks2dTJKVzUxS0FNVXc5ai1qU1VGTDlpVldnd3pD0gHuAUFVX3lxTE1EYWY4Z2NBeFNWS2dPM1B2Sk5CenNaSWV4RzVRc1pFcDZsc2Q5N0IxdmZ4eVB3R2VzX0o2clJZblQ2NTl6a3JGbXFOdjRHYjdKUWl5NUVUNzlHOVBXZjhkdXM0eG9leW4yc252NVhsbEpoa3pIU0FXOUEzbzVoXzI4dC1DcUk3X2Nhd3MtTWFpeWNYTlhVUDZFaXFlSHNWRFk3aXlsWi1CYjlRaFl0TTdZeHVtbzQtYURwamd1aEdwX2ZraDIxdDJVMkN5RUFXLXoxSFBiUkJpR3Bral9ONFc2VWl3dXZPbEJvUWdVUlE?oc=5",
       "medio": "El País",
-      "fecha": "2026-11-03T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
-      "titulo": "Nueva subasta de la SAE: 93 vehículos, entre carros, motos y camiones, salen a remate virtual en noviembre - El Tiempo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWNiQ1VycHlsZ3ZZaG1QZXJjSGlidk0wQlNiOHMzaW1INWp4UnZjUEFBOFY2TGhqQnd5eFliMUl0NkNhOTZYTWJHc3gySEFFSmRoazNwd0RBRmRQbFFxMEVMWW16VXdmUUhiUU8zMXhTdFMwWDFTbVVTRFpJaHd2SmNaNDMydktSQkY1NVY3c2tQclRpZ25Lc3JPaE",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWNiQ1VycHlsZ3ZZaG1QZXJjSGlidk0wQlNiOHMzaW1INWp4UnZjUEFBOFY2TGhqQnd5eFliMUl0NkNhOTZYTWJHc3gySEFFSmRoazNwd0RBRmRQbFFxMEVMWW16VXdmUUhiUU8zMXhTdFMwWDFTbVVTRFpJaHd2SmNaNDMydktSQkY1NVY3c2tQclRpZ25Lc3JPaERzdUcxelNtTkY4aHd5dnlrYjFTREYzZEpZd3Vua3RQMlJYemZsYVR6dk9EUXNhRk5QT18zQ2M4dzBZalZSRGZ0LXZ4QlR6YjlwTEtnb3fSAe8BQVVfeXFMT0h6MHQxWE1DdUlsZXh4UEY5M0lxUFJYUjBjS1hwM2FWOTNuT1lHZGRBWFNzSzBBRWxRenFfNEF6VFVGSW9hLVNlWGQ4MEpPZkYtRm5mUkhRbXZxUVliNUk1M3pYS291MEo2WVViSkFHbElmenE5UmhQSW9ycDNXLVN4dEQxR2ZHZklQU25RNW4tNVN6WW5CLVlicVJ6blpHQVBDQjJicmZSdzYyWkNrQkNjZFhvSUxtUjUwVlJpQjdFRVVwcE11MTBTN0k5R1ZUbHU3QkN6ZURTdHoyV2RoX3pWOG9ySTNBVGFjRUVvNXc?oc=5",
-      "medio": "El Tiempo",
       "fecha": "2026-11-03T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
@@ -624,15 +633,6 @@
       "tema": "FNA vivienda tasas"
     },
     {
-      "titulo": "SAE recuperó 10 inmuebles en los que aparentemente se explotaba oro de manera ilegal en Antioquia",
-      "resumen": "La Sociedad de Activos Especiales (SAE) recuperó 10 inmuebles que presuntamente estaban siendo utilizados para actividades de explotación de oro ilegal en Buriticá, Antioquia. Al parecer, estos ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/sae-recuper%C3%B3-10-inmuebles-en-los-que-aparentemente-se-explotaba-oro-de-manera-ilegal-en-antioquia/ar-AA2fL1LK",
-      "medio": "MSN",
-      "fecha": "2026-10-21T12:26:00.000Z",
-      "imagen": "",
-      "tema": "SAE Antioquia inmuebles"
-    },
-    {
       "titulo": "SAE recuperó diez inmuebles usados por la minería ilegal de oro y halla nueve bocaminas activas",
       "resumen": "La Sociedad de Activos Especiales (SAE), con acompañamiento del Ejército, la Policía y el ESMAD, tomó el control este 21 de octubre de diez predios ...",
       "link": "https://ifmnoticias.com/seguridad/buritica-sae-recupera-diez-inmuebles-usados-por-la-mineria-ilegal-de-oro-y-halla/",
@@ -647,6 +647,15 @@
       "link": "https://www.elcolombiano.com/antioquia/sae-recupera-10-predios-buritica-halla-nueve-bocaminas-ilegales-MG42552385",
       "medio": "El Colombiano",
       "fecha": "2026-10-21T07:55:00.000Z",
+      "imagen": "",
+      "tema": "SAE Antioquia inmuebles"
+    },
+    {
+      "titulo": "SAE recuperó 10 inmuebles en los que aparentemente se explotaba oro de manera ilegal en Antioquia - Revista Semana",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdHM5V0REb0xJdmM0YzZ0N0tGLS1SVDJQNE9uVlFGQnVRcHRkdC0tUWVwTjZOZGZGR1FSeVJXOVJjdktvV1pWZHlTYkhEbEpEbVhZamM0cEdKQVVnUDI3QzFHS2htYVJ4eFo4ZUZTRDAtdTBZanllM3B3T1ZoVVhSbmYyWTZYYi16MlNLX0JrX2hPcFVNMktBTHVEUV",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdHM5V0REb0xJdmM0YzZ0N0tGLS1SVDJQNE9uVlFGQnVRcHRkdC0tUWVwTjZOZGZGR1FSeVJXOVJjdktvV1pWZHlTYkhEbEpEbVhZamM0cEdKQVVnUDI3QzFHS2htYVJ4eFo4ZUZTRDAtdTBZanllM3B3T1ZoVVhSbmYyWTZYYi16MlNLX0JrX2hPcFVNMktBTHVEUVlMWmJTTHhqUU5tVkpqRFVHZ1c5eXc3RWpzOXI3MmJVek1hZFZpdEZ3cjhHeTNnRWVRNnV2TW1MTTF5YkJGNXpGaXVB0gHkAUFVX3lxTE5jLWxkYjBObVNHM0hUZVBhbEVTdnZMNjdFaklFR1BqSnZFaU9qX0F2MF9ERHZ5a051QWhacDZlQ3RRdXNRY2RGZEdRMFdHcVR2TE5zTHFwaW1LdEQycThtREo4TXZBTEYzQ0dhS1djd2hVZmZLOVIzTTJyYy1lM1B5R1BRZkZOSjluR1BUR2Q0ZzJRbHl0WTFIUElpeDkwb2NwVVR6WGJ2dHFnbmhRdVNFbExvYUVCT2FORkNyaURILTJZR2tmYnNfeDQ1VHF5UVhEWExPWkZPUlY1TkV5eEJIUjhyUQ?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-10-21T07:00:00.000Z",
       "imagen": "",
       "tema": "SAE Antioquia inmuebles"
     },
@@ -696,29 +705,20 @@
       "tema": "SAE inmuebles venta"
     },
     {
-      "titulo": "SAE alerta por estafas con supuestas ventas de bienes, trámites y citas con directivos a cambio de dinero - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa1ZTZk56NGhMQXFfRng3RkdUbVdEeFF5MUw0dFY1UklNVHB1OFM1MHFlTjZkQlpVSjI4Uk9EOTFHdjktMGx5eEhCaE9VVlJfdklfTlFXNDlpbGNXUEMwNTJpYWljeGVPU2IxamZhY29qSnYwTndnYXJQc0huNnhIUHlZMEVVaHFWWkptWHhyakJ3dGNodm9iSXFhcV",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa1ZTZk56NGhMQXFfRng3RkdUbVdEeFF5MUw0dFY1UklNVHB1OFM1MHFlTjZkQlpVSjI4Uk9EOTFHdjktMGx5eEhCaE9VVlJfdklfTlFXNDlpbGNXUEMwNTJpYWljeGVPU2IxamZhY29qSnYwTndnYXJQc0huNnhIUHlZMEVVaHFWWkptWHhyakJ3dGNodm9iSXFhcV9Ec2RSZmlBbkpUaEZjTHMwUkVEckY0WXJUbnVTR3JYSnBTbzFZaVJTZjlCcURUdGNRbmdKVTJQVkdicFZzVUdFN2IycHFsSdIB_gFBVV95cUxQNTRyaUt3aGNINnMtTC1HVmdnbGxPd2ZPaWs1aTdseXdJdzZ1R29feWdvbEswSnIwZmRmSjU2M05OUUJ3eXlWb1lfRmphWVRwaVhSTmlmc3lZeWtmTnRHU0VuRjlUdjcxRDFNZkdybjJRYmVFZmZOa01nS2g0UTRabmVnN2JaZVRlZmpkYXZrdHpINHRrVUhBVW9HQkJKWWJIQmhaS2h0RmFBQWRJZElrcjM4SWpySzRvNDFTVmFqNzlLcWVkc05sblZBN2Q2dDZmbWhULV9BSUxSdFNqczJ5eWk0V2pUTnZBaWZfRl9SSmhTbWVuWnplMm5acmY2dw?oc=5",
+      "titulo": "SAE alerta por estafas con supuestas ventas de bienes, trámites y citas con directivos a cambio de dinero",
+      "resumen": "La entidad advirtió que personas estarían haciéndose pasar por funcionarios o intermediarios para ofrecer inmuebles, supuestas donaciones y acceso a directivos mediante pagos Por Mauricio Villamil La ...",
+      "link": "https://www.infobae.com/colombia/2026/10/16/sae-alerta-por-estafas-con-supuestas-ventas-de-bienes-tramites-y-citas-con-directivos-a-cambio-de-dinero/",
       "medio": "Infobae",
-      "fecha": "2026-10-16T07:00:00.000Z",
+      "fecha": "2026-10-16T13:30:00.000Z",
       "imagen": "",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE bienes extinción de dominio venta"
     },
     {
-      "titulo": "SAE alerta sobre estafas con ventas falsas de bienes y citas fraudulentas con directivos - El País",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXNuQ2luZ3E3OHJMb2lZWnZBRWc4R3dfNG9KN2QyemREbXJmUmZWRmFoeVFxVUg0MTV2clZnbDNPallfYXpnZlFHLW9xZXd6SFVnRjkzQ0U0ZFF1ZmFlVlh5SUc4MmxvX0JxZkhoM2ZZUzB1eUw1cFRGRnBYSVdHSHRudTMyMDhFZlhhOVZPSTFvdTdMbFg3NHg4UE",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXNuQ2luZ3E3OHJMb2lZWnZBRWc4R3dfNG9KN2QyemREbXJmUmZWRmFoeVFxVUg0MTV2clZnbDNPallfYXpnZlFHLW9xZXd6SFVnRjkzQ0U0ZFF1ZmFlVlh5SUc4MmxvX0JxZkhoM2ZZUzB1eUw1cFRGRnBYSVdHSHRudTMyMDhFZlhhOVZPSTFvdTdMbFg3NHg4UEVudlBBM2VzNHZrVEdMQTBJSWNuMGdlZHJqa0JiOFFiTlRZQ2k1ZGNRWXpUOUtjMEktd9IB0wFBVV95cUxQdFVyWDJFT3lvZG9Kakt3NTg3MmVMREVpejR0OUU4WVZMZGR1SWFkckFlY3p4bW1xTnRsVk1nMHN0VzYxR2hrb3RYQ1RPaWxTU3dMTXRRblNsdWVjemo1a0RaU2xaLUdDeHVucVBZWVVaU3AwRFAwUElzdnBmdGd0Y2x1TlBSS1FYX3hrZVdqRVFDaW9qVE51RzAwc0c1Z2xuaU9wYkpJZmZ0UW5NM2hid2FCQWJ6bGwwU1BXLTVrNFpZeU9IZ3hnRFNaR1VsbVdFM0Zn?oc=5",
-      "medio": "El País",
-      "fecha": "2026-10-16T07:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "Sociedad de Activos Especiales advierte sobre modalidades de estafa y cobros irregulares en trámites - IFM Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOOFplakx6aDNQdEJabWFxU2NJX243VmZ2TFVITzV5SC1CNVZuZ212LVFETDUydTVvTUxIcWRrUzBkSG91RUZhR3h0ZmY3WDVtNXFHbXFrSzlSUVpSSlNRTjEydWlMMlBORG5hM2tobThZMklUd09idG1iUDZYUllHZm1GMFRua09kLVQ5VVZLazR5VjFPaTFMQzh5UU",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOFplakx6aDNQdEJabWFxU2NJX243VmZ2TFVITzV5SC1CNVZuZ212LVFETDUydTVvTUxIcWRrUzBkSG91RUZhR3h0ZmY3WDVtNXFHbXFrSzlSUVpSSlNRTjEydWlMMlBORG5hM2tobThZMklUd09idG1iUDZYUllHZm1GMFRua09kLVQ5VVZLazR5VjFPaTFMQzh5UUNwSG1vOG1LVFJ1ZFRnVUhBbFdFZGk4bk5TUlk0V2JmSmRBbzlzWmVlUElNVkxuTEVIUFE?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-10-16T07:00:00.000Z",
+      "titulo": "SAE alerta sobre estafas con ventas falsas de bienes y citas fraudulentas con directivos",
+      "resumen": "La Sociedad de Activos Especiales (SAE) encendió las alarmas al advertir sobre una serie de esquemas de fraude en los que personas inescrupulosas se hacen pasar por funcionarios o intermediarios de la ...",
+      "link": "https://www.elpais.com.co/colombia/sae-alerta-sobre-estafas-con-ventas-falsas-de-bienes-y-citas-fraudulentas-con-directivos-1636.html",
+      "medio": "elpais.com.co",
+      "fecha": "2026-10-16T07:19:00.000Z",
       "imagen": "",
       "tema": "SAE estafa falsos funcionarios"
     }

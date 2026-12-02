@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-01T13:39:02.322Z",
+  "actualizado": "2026-12-02T12:10:53.181Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "La SAE ofrece en Barranquilla 170 inmuebles ubicados en el Caribe, con precios desde $32 millones, en la feria Milagro del 1 y 2 de diciembre",
+      "resumen": "Casas, apartamentos, lotes, hoteles, fincas y bodegas, en siete departamentos, hacen parte del portafolio. La cita es en el Gran Salón de Comfamiliar.",
+      "link": "https://www.msn.com/es-co/noticias/otras/la-sae-ofrece-en-barranquilla-170-inmuebles-ubicados-en-el-caribe-con-precios-desde-32-millones-en-la-feria-milagro-del-1-y-2-de-diciembre/ar-AA2iCdVB",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-01T05:46:48.000Z",
+      "imagen": "",
+      "tema": "SAE inmuebles venta"
+    },
     {
       "titulo": "SAE ofrecerá 170 inmuebles en Barranquilla con precios desde $32 millones",
       "resumen": "La primera edición de la ‘Feria Milagro’ se realizará el 1 y 2 de diciembre en Comfamiliar Sede Caribe. La oferta incluye casas, apartamentos, locales comerciales, fincas, hoteles y lotes ubicados en ...",
@@ -9,7 +18,7 @@
       "medio": "Caracol Radio",
       "fecha": "2026-11-30T22:39:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.7Xdqye-n_tbrtkRadkqrRA&pid=News",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "SAE abre venta de 170 inmuebles en siete departamentos del Caribe desde Barranquilla",
@@ -46,6 +55,15 @@
       "fecha": "2026-11-29T08:39:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mtcbDug8zuJD3inh5A_SLQ&pid=News",
       "tema": "SAE bienes extinción de dominio venta"
+    },
+    {
+      "titulo": "Precontratos de arriendo, gastos disparados y $6.000 millones en la mira: así sería el desvío investigado en la SAE - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcGlDbnU1YlZpNlJaMy1TWU04M05wNGlEYkJGc2tBS0JRM1liUGJDVDlCR3FIZE5WdFlYSXYwamM2M0RxSExjNWV6c0NXTzBXRmpZTXRDaHdIcmtYQmQ2eDlWMC1zWi1LaUNVTkd6ZVJxbUVHUzAzdnNEV2pudnNLOHlRaEZSUjc1bnB6dndNQlNCbUZUREpkbHl4Ym",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcGlDbnU1YlZpNlJaMy1TWU04M05wNGlEYkJGc2tBS0JRM1liUGJDVDlCR3FIZE5WdFlYSXYwamM2M0RxSExjNWV6c0NXTzBXRmpZTXRDaHdIcmtYQmQ2eDlWMC1zWi1LaUNVTkd6ZVJxbUVHUzAzdnNEV2pudnNLOHlRaEZSUjc1bnB6dndNQlNCbUZUREpkbHl4YmlQTkI4N0gxNTlpWENpUHlHanRDTHQtdERiN1RwUjdGakpaUGdUZEprU2Q3RGVSNy1Xd0gtY1p4ZFlDbGQ5cWRMaGlSMUR4R2lnRVJqZlFUV9IBhwJBVV95cUxQWTh2enhNQThKOWJ5Y2RTMlhXbVpxbXU2SEI1SThIaFhzTzhsTC1xdndfallGa3MwREVMdWtjT0tadUZRb3ZZdWZqUXdrYW03WEt2QkxMMnVfVGtTOFdtQk5VX2xPZHI1cjREa0V2YzB0dk1iamhKbnlDN2tHVk5sbDZ6SWpaVWtjN0U1SjVOY05oN3dlX0JJWExYb2wzb2ZBd3dhQlhIVFdGazl5ZXhyay1sQzYzSlAyRHgyWmstV2U3elFwTjRpUmVtYVR1aVhXeHFoN09xWTUxMDdhaV80UHhlZ0dhTjhEakNNc2VQa3hBZmlLYjV1aXVZUmgwSjM4cTZ4cFVqTQ?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-11-28T17:55:00.000Z",
+      "imagen": "",
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "Así fue el saqueo a la SAE en el gobierno Petro. Crearon Activos por Colombia para apropiarse de cerca de $6.000 millones - Revista Semana",
@@ -552,13 +570,13 @@
       "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     },
     {
-      "titulo": "La SAE recupera dos lujosos bienes del Clan Torres en Barranquilla sometidos a extinción de dominio - Diario La Libertad",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1VyeHM1cE1Xd2FoX2lVZ3RneHFOM0hla19HeEVRUko1WEpnTExrcC0zNkdZMzZ3UXl5NFFJQ2hlakpOOU1HVVNxX0FXM2xIb0JvT0RQX1FDTTVsOXhXN08wM25hbmRyS3duaEhvUEhvWUNpZThQX21qMkFPa2VKMDA3azhoSkwxeVlqUG9zRThlc0RWTVVTbmgxSj",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1VyeHM1cE1Xd2FoX2lVZ3RneHFOM0hla19HeEVRUko1WEpnTExrcC0zNkdZMzZ3UXl5NFFJQ2hlakpOOU1HVVNxX0FXM2xIb0JvT0RQX1FDTTVsOXhXN08wM25hbmRyS3duaEhvUEhvWUNpZThQX21qMkFPa2VKMDA3azhoSkwxeVlqUG9zRThlc0RWTVVTbmgxSjZLQnFrTzFiTEpZOFhySlZFNmJQUVVPQVR1TjF0c0xZcFhtZ1NPdlRTRVRxaVVyOUxHSEhBWHJPZXl6OA?oc=5",
-      "medio": "Diario La Libertad",
+      "titulo": "La SAE recuperó dos lujosos inmuebles del empresario Euclides Torres, señalado de financiar la campaña presidencial de Gustavo Petro: estaban siendo ocupados ilegalmente - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwJBVV95cUxPMndnNW83aWxMZnR1TDh1NUhGZnlBMkEzcWk1bi0yLUZGanpBY3Y0Wm5lbDlyX1NkSWI1UU9XYl84U0pHUkJndFl1REYxRUJyVjNub0NoWVJyV0o4T000bXZWNTZQT2N3ZXFfUmgxclIyZnR6TUhVNDZRd3FPNTdVMVFDNEhfMS1McnVJdEpXYnhCOW1QVFI4RGxrWT",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPMndnNW83aWxMZnR1TDh1NUhGZnlBMkEzcWk1bi0yLUZGanpBY3Y0Wm5lbDlyX1NkSWI1UU9XYl84U0pHUkJndFl1REYxRUJyVjNub0NoWVJyV0o4T000bXZWNTZQT2N3ZXFfUmgxclIyZnR6TUhVNDZRd3FPNTdVMVFDNEhfMS1McnVJdEpXYnhCOW1QVFI4RGxrWTFXaDlLSm5kb1JWZWFSTUt1X0hTc1dNbWVfZ09TVEJMblB3S2NTMzA0ZHhDbkotQ0FST0RqVUVGMzVzdUEzVGVCdndxaUREanVhdmtPZXVJYXphLWlKcUlfMVRQRFVBVWFPUHRlRG01UFp3M1VfWDkxd1A5ZURtSXBEeU1aOWRiVkx5cmFvYl9KcFJiY0d5R0FhTFpCN0VqVXgyQdIB0gJBVV95cUxNYnl1eDdLNEZNNFprbVdoNGI4dTBOeGk2Njd2V3hoMi13M1gyYkpUR2VjVEZ2emxwSTQzcnZiUFNPOF9hSkY4a2xISzJsZDhNT0dBNmhrZ0hFM2JBMXRENWFlbUVRYTdDc2RlVVJ1TlRxTjVKT2pRNTBHdWdOV2MxSXFmeDhLaGhzczhDbG5KSGtsU3gxUGdEOHNMVVQ5OF9NLWZTTjR6azI1T1QtcUhwNTE1TlVUQTRQbC0tOTk2M2pjdFdwRUQ4WGNuWGJ3cHh1TzN2TmZzMmxLYk54cjNmaGdZU19JTEhrTFd0WDB0UHVsOFZIVUpWUmNlNDZGSWM4YUJteFEwSTRzNFl5b1p2Vm9IUnlwVXNKTTVlNDdxRnZxSUxmZXlIdnpQVjFpWHRJYWhRd2ZiN01nMEtTZTUyRFg1czlDSVIzS04zOWxtcTdNdw?oc=5",
+      "medio": "Infobae",
       "fecha": "2026-11-04T08:00:00.000Z",
       "imagen": "",
-      "tema": "SAE bienes extinción de dominio venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "FNA, BBVA y AV Villas tienen tasas más bajas para comprar vivienda en Colombia: así compiten hoy - Pulzo",
@@ -570,13 +588,13 @@
       "tema": "FNA vivienda tasas"
     },
     {
-      "titulo": "La SAE recuperó dos lujosos inmuebles del empresario Euclides Torres, señalado de financiar la campaña presidencial de Gustavo Petro: estaban siendo ocupados ilegalmente - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwJBVV95cUxPMndnNW83aWxMZnR1TDh1NUhGZnlBMkEzcWk1bi0yLUZGanpBY3Y0Wm5lbDlyX1NkSWI1UU9XYl84U0pHUkJndFl1REYxRUJyVjNub0NoWVJyV0o4T000bXZWNTZQT2N3ZXFfUmgxclIyZnR6TUhVNDZRd3FPNTdVMVFDNEhfMS1McnVJdEpXYnhCOW1QVFI4RGxrWT",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPMndnNW83aWxMZnR1TDh1NUhGZnlBMkEzcWk1bi0yLUZGanpBY3Y0Wm5lbDlyX1NkSWI1UU9XYl84U0pHUkJndFl1REYxRUJyVjNub0NoWVJyV0o4T000bXZWNTZQT2N3ZXFfUmgxclIyZnR6TUhVNDZRd3FPNTdVMVFDNEhfMS1McnVJdEpXYnhCOW1QVFI4RGxrWTFXaDlLSm5kb1JWZWFSTUt1X0hTc1dNbWVfZ09TVEJMblB3S2NTMzA0ZHhDbkotQ0FST0RqVUVGMzVzdUEzVGVCdndxaUREanVhdmtPZXVJYXphLWlKcUlfMVRQRFVBVWFPUHRlRG01UFp3M1VfWDkxd1A5ZURtSXBEeU1aOWRiVkx5cmFvYl9KcFJiY0d5R0FhTFpCN0VqVXgyQdIB0gJBVV95cUxNYnl1eDdLNEZNNFprbVdoNGI4dTBOeGk2Njd2V3hoMi13M1gyYkpUR2VjVEZ2emxwSTQzcnZiUFNPOF9hSkY4a2xISzJsZDhNT0dBNmhrZ0hFM2JBMXRENWFlbUVRYTdDc2RlVVJ1TlRxTjVKT2pRNTBHdWdOV2MxSXFmeDhLaGhzczhDbG5KSGtsU3gxUGdEOHNMVVQ5OF9NLWZTTjR6azI1T1QtcUhwNTE1TlVUQTRQbC0tOTk2M2pjdFdwRUQ4WGNuWGJ3cHh1TzN2TmZzMmxLYk54cjNmaGdZU19JTEhrTFd0WDB0UHVsOFZIVUpWUmNlNDZGSWM4YUJteFEwSTRzNFl5b1p2Vm9IUnlwVXNKTTVlNDdxRnZxSUxmZXlIdnpQVjFpWHRJYWhRd2ZiN01nMEtTZTUyRFg1czlDSVIzS04zOWxtcTdNdw?oc=5",
-      "medio": "Infobae",
+      "titulo": "La SAE recupera dos lujosos bienes del Clan Torres en Barranquilla sometidos a extinción de dominio - Diario La Libertad",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1VyeHM1cE1Xd2FoX2lVZ3RneHFOM0hla19HeEVRUko1WEpnTExrcC0zNkdZMzZ3UXl5NFFJQ2hlakpOOU1HVVNxX0FXM2xIb0JvT0RQX1FDTTVsOXhXN08wM25hbmRyS3duaEhvUEhvWUNpZThQX21qMkFPa2VKMDA3azhoSkwxeVlqUG9zRThlc0RWTVVTbmgxSj",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1VyeHM1cE1Xd2FoX2lVZ3RneHFOM0hla19HeEVRUko1WEpnTExrcC0zNkdZMzZ3UXl5NFFJQ2hlakpOOU1HVVNxX0FXM2xIb0JvT0RQX1FDTTVsOXhXN08wM25hbmRyS3duaEhvUEhvWUNpZThQX21qMkFPa2VKMDA3azhoSkwxeVlqUG9zRThlc0RWTVVTbmgxSjZLQnFrTzFiTEpZOFhySlZFNmJQUVVPQVR1TjF0c0xZcFhtZ1NPdlRTRVRxaVVyOUxHSEhBWHJPZXl6OA?oc=5",
+      "medio": "Diario La Libertad",
       "fecha": "2026-11-04T08:00:00.000Z",
       "imagen": "",
-      "tema": "SAE Antioquia inmuebles"
+      "tema": "SAE bienes extinción de dominio venta"
     },
     {
       "titulo": "FNA, Bbva y AV Villas tienen las tasas más bajas en pesos y UVR para crédito de vivienda",
@@ -588,20 +606,11 @@
       "tema": "FNA vivienda tasas"
     },
     {
-      "titulo": "La SAE subastará 93 vehículos en noviembre: estas son las fechas, los catálogos y el proceso para participar",
-      "resumen": "Los interesados podrán revisar lotes de carros, motos, camiones y remolques en El Martillo del Banco Popular, donde cada convocatoria tendrá plazos y reglas propias ...",
-      "link": "https://www.infobae.com/colombia/2026/11/04/la-sae-subastara-93-vehiculos-en-noviembre-estas-son-las-fechas-los-catalogos-y-el-proceso-para-participar/",
-      "medio": "Infobae",
-      "fecha": "2026-11-03T16:58:00.000Z",
-      "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
-      "titulo": "SAE subastará 93 vehículos en noviembre: así puede participar en el remate virtual de carros, motos y camiones - El País",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaS10dXB0NjBCSTBzazc4dzV0c0xwcUU2b3N4MWRUWFk3UzlCbjFYOW9YRWFRV2d5SzdMa0VWaThJWXdvVTFURVEwTVl5dHhDZkdzeGlkMzVQakxLZllndDlnWHlxNHVfRDgtQ0Z6NVgxb3RtRXhtZlBXNVJBdHZWZVB4SUh1MmJqR24xMTRUSTVfdklnWExLeEJLUj",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaS10dXB0NjBCSTBzazc4dzV0c0xwcUU2b3N4MWRUWFk3UzlCbjFYOW9YRWFRV2d5SzdMa0VWaThJWXdvVTFURVEwTVl5dHhDZkdzeGlkMzVQakxLZllndDlnWHlxNHVfRDgtQ0Z6NVgxb3RtRXhtZlBXNVJBdHZWZVB4SUh1MmJqR24xMTRUSTVfdklnWExLeEJLUjZ5emJUUkxsM25rdmNvZGFRam5oLTBMSnY0VGxoakdzQlpNektybklQcm1xTDdaUks2dTJKVzUxS0FNVXc5ai1qU1VGTDlpVldnd3pD0gHuAUFVX3lxTE1EYWY4Z2NBeFNWS2dPM1B2Sk5CenNaSWV4RzVRc1pFcDZsc2Q5N0IxdmZ4eVB3R2VzX0o2clJZblQ2NTl6a3JGbXFOdjRHYjdKUWl5NUVUNzlHOVBXZjhkdXM0eG9leW4yc252NVhsbEpoa3pIU0FXOUEzbzVoXzI4dC1DcUk3X2Nhd3MtTWFpeWNYTlhVUDZFaXFlSHNWRFk3aXlsWi1CYjlRaFl0TTdZeHVtbzQtYURwamd1aEdwX2ZraDIxdDJVMkN5RUFXLXoxSFBiUkJpR3Bral9ONFc2VWl3dXZPbEJvUWdVUlE?oc=5",
-      "medio": "El País",
-      "fecha": "2026-11-03T08:00:00.000Z",
+      "titulo": "Desde $ 5 millones, SAE subasta carros, camionetas y camiones en noviembre de 2026: lista de vehículos disponibles",
+      "resumen": "El catálogo de vehículos disponibles en noviembre de 2026 de la SAE, entidad del Ministerio de Hacienda, ya está disponible. Hay carros, camionetas y más desde los $ 5 millones.",
+      "link": "https://redmas.com.co/colombia/desde--5-millones-sae-subasta-carros-camionetas-y-camiones-en-noviembre-de-2026-lista-de-vehiculos-disponibles-20261103-0026.html",
+      "medio": "Red+ Noticias",
+      "fecha": "2026-11-03T10:22:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
     },
@@ -615,19 +624,28 @@
       "tema": "Sociedad de Activos Especiales subasta"
     },
     {
-      "titulo": "SAE anuncia subasta virtual de 93 vehículos a través de el martillo del banco popular - IFM Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1dyS3V1TnI5NzNuM1U1MWQ5OV9nSkRlT1RoZXd3RWZyU3hIVy1KY1pnaXlRRWZfSkZrOUhaNlpKRUtGWVVKaTFhZnUwS2xzVXBZVXVrQU9hb0VZNEJ3UndqZTNRQUE3bWV3UnQtWG5FbTZrYzZaMVBwcmVtME5reElpa1JseF9vSFlWWHE3bHlmOG9TMi02MUJoOU",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1dyS3V1TnI5NzNuM1U1MWQ5OV9nSkRlT1RoZXd3RWZyU3hIVy1KY1pnaXlRRWZfSkZrOUhaNlpKRUtGWVVKaTFhZnUwS2xzVXBZVXVrQU9hb0VZNEJ3UndqZTNRQUE3bWV3UnQtWG5FbTZrYzZaMVBwcmVtME5reElpa1JseF9vSFlWWHE3bHlmOG9TMi02MUJoOUFGLS1Zd2JHZ0UzQzQyS1ZqLTEwM0lJYjhzWlAwOG1j?oc=5",
-      "medio": "IFM Noticias",
+      "titulo": "La SAE subastará 93 vehículos en noviembre: estas son las fechas, los catálogos y el proceso para participar - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2txWGhHdjdNbFFELXE5LXJSWmlVQUNfWWFoZ1M5Ukc1UU9NUi1QdHNWNDU4NW5kS2hjQnl3R0hUc2l3V3pvM2FYZmZ2T3VPTDBtazhVa1VDNWZaTnVLYnJudC1tb21odVpWOE9la3pZU0RhLTZISTdXdGpIUXo1dTBFWTRVbFBNbGxBd3FCX0tPdXV3amJlRlBMMj",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2txWGhHdjdNbFFELXE5LXJSWmlVQUNfWWFoZ1M5Ukc1UU9NUi1QdHNWNDU4NW5kS2hjQnl3R0hUc2l3V3pvM2FYZmZ2T3VPTDBtazhVa1VDNWZaTnVLYnJudC1tb21odVpWOE9la3pZU0RhLTZISTdXdGpIUXo1dTBFWTRVbFBNbGxBd3FCX0tPdXV3amJlRlBMMjFNN1AzM0p0MTMteG0tampxaHdwU1NEUzBBT0RleU80bVRyYkFuanJMbm9WRTNraFhNZ3FFa19YZEdZMXZMSFhlTjRja3ZkQ3VfQdIBgAJBVV95cUxOUVdhYVhZNFdWUXctcUxoM3JqTFViUVB2eFU3dEdaZ2VyZmptOHJmOEQ2ZXRRcHpxU2NpQlpka2J0Z1c4djVIYmlzbjRFdWw1Z1llc2t5anh5NlNTZGxfZGNQcnZrb0tZaHl2QUF6dEU1UnkyVXRZSVc2bEhjZWlzNFIydkJRVXBiLUhQY29LSGlYTlpMVl9CdWJjTHF0TmdxSVRyclV3ejRmcDl3aVRhU0xXcGs4WUE5S0ZMZTMxa0N0emtDaXNJRmdldXZBZzFXbFhnS2J2WVZZcTBhTGVMTUVGcGRFblMzLTFqVER1WThzQ1o0R3RjRVNtZFVLOU9j?oc=5",
+      "medio": "Infobae",
       "fecha": "2026-11-03T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
     },
     {
-      "titulo": "Desde $ 5 millones, SAE subasta carros, camionetas y camiones en noviembre de 2026: lista de vehículos disponibles - RED+ Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaHhZZkljanlRaG11SWRCR3MxTkYtVnZWa21OMDhoNDgxOTlUV19Kc24tUVNwZkFqX3RKTEt2QTk1M2JpV1ZOZF9DS1RmYUhzSDZ5RGVacE53U1gwSnpQYnZqTnBzclpzbnNTS0RyZGYyVjlNRjdQOXNrUjdWR3BHVXZGbTBpWl9SNUFqdkUtY016QnFFZXFTVGUyRF",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaHhZZkljanlRaG11SWRCR3MxTkYtVnZWa21OMDhoNDgxOTlUV19Kc24tUVNwZkFqX3RKTEt2QTk1M2JpV1ZOZF9DS1RmYUhzSDZ5RGVacE53U1gwSnpQYnZqTnBzclpzbnNTS0RyZGYyVjlNRjdQOXNrUjdWR3BHVXZGbTBpWl9SNUFqdkUtY016QnFFZXFTVGUyRFE3LWZFdkFGQV9Fd1JlUlJkTHlpeHNHV19CNl9ENEpJTzdXcWZwRDFkZUtQa3h1cnlvWVN0Mkt4bmhUekphck43WkF3bElKTHIzVHF4UjZZMi0wUk0wdw?oc=5",
-      "medio": "RED+ Noticias",
+      "titulo": "SAE subastará 93 vehículos en noviembre: así puede participar en el remate virtual de carros, motos y camiones - El País",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaS10dXB0NjBCSTBzazc4dzV0c0xwcUU2b3N4MWRUWFk3UzlCbjFYOW9YRWFRV2d5SzdMa0VWaThJWXdvVTFURVEwTVl5dHhDZkdzeGlkMzVQakxLZllndDlnWHlxNHVfRDgtQ0Z6NVgxb3RtRXhtZlBXNVJBdHZWZVB4SUh1MmJqR24xMTRUSTVfdklnWExLeEJLUj",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaS10dXB0NjBCSTBzazc4dzV0c0xwcUU2b3N4MWRUWFk3UzlCbjFYOW9YRWFRV2d5SzdMa0VWaThJWXdvVTFURVEwTVl5dHhDZkdzeGlkMzVQakxLZllndDlnWHlxNHVfRDgtQ0Z6NVgxb3RtRXhtZlBXNVJBdHZWZVB4SUh1MmJqR24xMTRUSTVfdklnWExLeEJLUjZ5emJUUkxsM25rdmNvZGFRam5oLTBMSnY0VGxoakdzQlpNektybklQcm1xTDdaUks2dTJKVzUxS0FNVXc5ai1qU1VGTDlpVldnd3pD0gHuAUFVX3lxTE1EYWY4Z2NBeFNWS2dPM1B2Sk5CenNaSWV4RzVRc1pFcDZsc2Q5N0IxdmZ4eVB3R2VzX0o2clJZblQ2NTl6a3JGbXFOdjRHYjdKUWl5NUVUNzlHOVBXZjhkdXM0eG9leW4yc252NVhsbEpoa3pIU0FXOUEzbzVoXzI4dC1DcUk3X2Nhd3MtTWFpeWNYTlhVUDZFaXFlSHNWRFk3aXlsWi1CYjlRaFl0TTdZeHVtbzQtYURwamd1aEdwX2ZraDIxdDJVMkN5RUFXLXoxSFBiUkJpR3Bral9ONFc2VWl3dXZPbEJvUWdVUlE?oc=5",
+      "medio": "El País",
+      "fecha": "2026-11-03T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Sociedad de Activos Especiales subasta"
+    },
+    {
+      "titulo": "SAE anuncia subasta virtual de 93 vehículos a través de el martillo del banco popular - IFM Noticias",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1dyS3V1TnI5NzNuM1U1MWQ5OV9nSkRlT1RoZXd3RWZyU3hIVy1KY1pnaXlRRWZfSkZrOUhaNlpKRUtGWVVKaTFhZnUwS2xzVXBZVXVrQU9hb0VZNEJ3UndqZTNRQUE3bWV3UnQtWG5FbTZrYzZaMVBwcmVtME5reElpa1JseF9vSFlWWHE3bHlmOG9TMi02MUJoOU",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1dyS3V1TnI5NzNuM1U1MWQ5OV9nSkRlT1RoZXd3RWZyU3hIVy1KY1pnaXlRRWZfSkZrOUhaNlpKRUtGWVVKaTFhZnUwS2xzVXBZVXVrQU9hb0VZNEJ3UndqZTNRQUE3bWV3UnQtWG5FbTZrYzZaMVBwcmVtME5reElpa1JseF9vSFlWWHE3bHlmOG9TMi02MUJoOUFGLS1Zd2JHZ0UzQzQyS1ZqLTEwM0lJYjhzWlAwOG1j?oc=5",
+      "medio": "IFM Noticias",
       "fecha": "2026-11-03T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
@@ -669,19 +687,19 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "La SAE desalojó a varias familias que habitaban 10 inmuebles que fueron recuperados en Buriticá - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNOG1nZXFJYlhvMXFQSTgzTnBsQmFCTnFxci1FVmlycGp3Ti1SN2FhbzBLX0E5LVdhaDZmQUxhS1BtNldaTE9fMWJNdEs2dHJ4eXVvbXpnejgzYjFHVHI4c1plVXFYWG5HR2x2WXVKLUNUVi13UkkwZzlpeDE4cnFhOU9KVUVDaEJkTEt3OGNaUkRhb2ROU3JyYTRTdz",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOG1nZXFJYlhvMXFQSTgzTnBsQmFCTnFxci1FVmlycGp3Ti1SN2FhbzBLX0E5LVdhaDZmQUxhS1BtNldaTE9fMWJNdEs2dHJ4eXVvbXpnejgzYjFHVHI4c1plVXFYWG5HR2x2WXVKLUNUVi13UkkwZzlpeDE4cnFhOU9KVUVDaEJkTEt3OGNaUkRhb2ROU3JyYTRTdzc4anNESXp2NHJSZ0tmR0VGdkVmcC1YLVJfWDRlRHh6Z3I0N0VjOU1FQjhIb1Zn0gHeAUFVX3lxTE9VVHpMSXU3SnVqU3hkSXNuR0pad09LbGM4bE40bGJZbld6LWhZdG9KdXFYaEdPeWJvZEYxYTFjMzQ2dTB6dkstTzk2TUprbE5oTGZXdVNaa2dzUGNON3NHZGlzNGVzbnR0Z2ZkSUtEYmxJbWlPNEEzdGE1dnNIOUZkWnBVWmRoVENBNDhkOXVYRVNLTmhlWkQ5aW1KUVJOUmFpbHRYdzBsNkl0N3p2c3NWd3M1QWp4NlVHT3JSYnNSNS1EMURVRVhISFgxLUg0NS12ZjE5ZFhLeWEtdE15Zw?oc=5",
-      "medio": "Caracol Radio",
+      "titulo": "SAE recuperó 10 inmuebles vinculados a la minería ilegal en Buriticá; hay 20 familias desalojadas - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd05HRHdnQU1LNFF1Skc2RHhhTUtlSkVSRWhCbXR4bWpnYnQ2Y1B2dURuYnFfNE5naVdoVU5zMVdHU05JSm12VU9LQ3lHMXJ2OEpxM1VBRzNreURLVWwtZ2lVOWRkV2p6MTFmaENTOTN3ZDkxYmlhZEJaNUViWVoyQ3lBMjdKN1JJczEwaUlhd3hEYS1uZ3RiNkNWMW",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd05HRHdnQU1LNFF1Skc2RHhhTUtlSkVSRWhCbXR4bWpnYnQ2Y1B2dURuYnFfNE5naVdoVU5zMVdHU05JSm12VU9LQ3lHMXJ2OEpxM1VBRzNreURLVWwtZ2lVOWRkV2p6MTFmaENTOTN3ZDkxYmlhZEJaNUViWVoyQ3lBMjdKN1JJczEwaUlhd3hEYS1uZ3RiNkNWMWYxYUxER1Z3U0E3bWh5bGxONG1qTThFVjFzM3YwZ0VkYzByMEF5SnZIa090eEg3OWhEZTBVNUlxTU5iWGt6R0xBMGfSAesBQVVfeXFMT1B5SkVSMDdEZTlQVDJLMWZTWkxzM2xrcy10Y0N0cWFnNDc0ck9kNi01U1JWU3BMRV8temZsY2poNVZYUDVIVmh5a2lYRTJOZ1NVM1Z3VGRxR1FmeWs5LU9NMi1VdWtEM0RiQ1pZcFpMVFprMWstRGZ3X3RlMEJ3YUlNQ3RqSDFobDR3cEg0SktYejVHZDVBbVpTS0FXcDJWQjRwVS13MHMxOUI1SEJzdS1rWlhyaWlmUEpLNjBRUmVUOW5kbVRaTEVQWDN3R2xpclZLZUlMdzA1MG9KUVViUXhSZ1R3a3N6cVl5aw?oc=5",
+      "medio": "Blu Radio",
       "fecha": "2026-10-21T07:00:00.000Z",
       "imagen": "",
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "SAE recuperó 10 inmuebles vinculados a la minería ilegal en Buriticá; hay 20 familias desalojadas - Blu Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd05HRHdnQU1LNFF1Skc2RHhhTUtlSkVSRWhCbXR4bWpnYnQ2Y1B2dURuYnFfNE5naVdoVU5zMVdHU05JSm12VU9LQ3lHMXJ2OEpxM1VBRzNreURLVWwtZ2lVOWRkV2p6MTFmaENTOTN3ZDkxYmlhZEJaNUViWVoyQ3lBMjdKN1JJczEwaUlhd3hEYS1uZ3RiNkNWMW",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd05HRHdnQU1LNFF1Skc2RHhhTUtlSkVSRWhCbXR4bWpnYnQ2Y1B2dURuYnFfNE5naVdoVU5zMVdHU05JSm12VU9LQ3lHMXJ2OEpxM1VBRzNreURLVWwtZ2lVOWRkV2p6MTFmaENTOTN3ZDkxYmlhZEJaNUViWVoyQ3lBMjdKN1JJczEwaUlhd3hEYS1uZ3RiNkNWMWYxYUxER1Z3U0E3bWh5bGxONG1qTThFVjFzM3YwZ0VkYzByMEF5SnZIa090eEg3OWhEZTBVNUlxTU5iWGt6R0xBMGfSAesBQVVfeXFMT1B5SkVSMDdEZTlQVDJLMWZTWkxzM2xrcy10Y0N0cWFnNDc0ck9kNi01U1JWU3BMRV8temZsY2poNVZYUDVIVmh5a2lYRTJOZ1NVM1Z3VGRxR1FmeWs5LU9NMi1VdWtEM0RiQ1pZcFpMVFprMWstRGZ3X3RlMEJ3YUlNQ3RqSDFobDR3cEg0SktYejVHZDVBbVpTS0FXcDJWQjRwVS13MHMxOUI1SEJzdS1rWlhyaWlmUEpLNjBRUmVUOW5kbVRaTEVQWDN3R2xpclZLZUlMdzA1MG9KUVViUXhSZ1R3a3N6cVl5aw?oc=5",
-      "medio": "Blu Radio",
+      "titulo": "La SAE desalojó a varias familias que habitaban 10 inmuebles que fueron recuperados en Buriticá - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNOG1nZXFJYlhvMXFQSTgzTnBsQmFCTnFxci1FVmlycGp3Ti1SN2FhbzBLX0E5LVdhaDZmQUxhS1BtNldaTE9fMWJNdEs2dHJ4eXVvbXpnejgzYjFHVHI4c1plVXFYWG5HR2x2WXVKLUNUVi13UkkwZzlpeDE4cnFhOU9KVUVDaEJkTEt3OGNaUkRhb2ROU3JyYTRTdz",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOG1nZXFJYlhvMXFQSTgzTnBsQmFCTnFxci1FVmlycGp3Ti1SN2FhbzBLX0E5LVdhaDZmQUxhS1BtNldaTE9fMWJNdEs2dHJ4eXVvbXpnejgzYjFHVHI4c1plVXFYWG5HR2x2WXVKLUNUVi13UkkwZzlpeDE4cnFhOU9KVUVDaEJkTEt3OGNaUkRhb2ROU3JyYTRTdzc4anNESXp2NHJSZ0tmR0VGdkVmcC1YLVJfWDRlRHh6Z3I0N0VjOU1FQjhIb1Zn0gHeAUFVX3lxTE9VVHpMSXU3SnVqU3hkSXNuR0pad09LbGM4bE40bGJZbld6LWhZdG9KdXFYaEdPeWJvZEYxYTFjMzQ2dTB6dkstTzk2TUprbE5oTGZXdVNaa2dzUGNON3NHZGlzNGVzbnR0Z2ZkSUtEYmxJbWlPNEEzdGE1dnNIOUZkWnBVWmRoVENBNDhkOXVYRVNLTmhlWkQ5aW1KUVJOUmFpbHRYdzBsNkl0N3p2c3NWd3M1QWp4NlVHT3JSYnNSNS1EMURVRVhISFgxLUg0NS12ZjE5ZFhLeWEtdE15Zw?oc=5",
+      "medio": "Caracol Radio",
       "fecha": "2026-10-21T07:00:00.000Z",
       "imagen": "",
       "tema": "SAE Antioquia inmuebles"
@@ -703,24 +721,6 @@
       "fecha": "2026-10-20T07:00:00.000Z",
       "imagen": "",
       "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
-    },
-    {
-      "titulo": "No caiga en engaños a nombre de la SAE - Vivir en El Poblado",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG8wNjRlTzNab29Bazd2NW84S3dUMEhhXzBEejNwcEZqRG5RU0t5TmlpTVNSbXo5VElBcUhfMGRWR1N4RWFRc3V0QzAzRHVjY0hlM2Z3YmtuV2lpS05kTm4zSjZsakZvU2tRU2NCcS1BOVVVY2dnelJfT1FmLTM0cWp2STBMSzN0UkJXVGJYUVNEUVNLZEJVMElvbV",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG8wNjRlTzNab29Bazd2NW84S3dUMEhhXzBEejNwcEZqRG5RU0t5TmlpTVNSbXo5VElBcUhfMGRWR1N4RWFRc3V0QzAzRHVjY0hlM2Z3YmtuV2lpS05kTm4zSjZsakZvU2tRU2NCcS1BOVVVY2dnelJfT1FmLTM0cWp2STBMSzN0UkJXVGJYUVNEUVNLZEJVMElvbVhrTnYwVDJaTFBHQlVuU1Eyeks0?oc=5",
-      "medio": "Vivir en El Poblado",
-      "fecha": "2026-10-18T07:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "SAE alerta por estafas con supuestas ventas de bienes, trámites y citas con directivos a cambio de dinero",
-      "resumen": "La entidad advirtió que personas estarían haciéndose pasar por funcionarios o intermediarios para ofrecer inmuebles, supuestas donaciones y acceso a directivos mediante pagos Por Mauricio Villamil La ...",
-      "link": "https://www.infobae.com/colombia/2026/10/16/sae-alerta-por-estafas-con-supuestas-ventas-de-bienes-tramites-y-citas-con-directivos-a-cambio-de-dinero/",
-      "medio": "Infobae",
-      "fecha": "2026-10-16T13:30:00.000Z",
-      "imagen": "",
-      "tema": "SAE bienes extinción de dominio venta"
     }
   ]
 }

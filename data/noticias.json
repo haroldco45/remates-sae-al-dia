@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-04T17:38:30.314Z",
+  "actualizado": "2026-12-05T00:29:47.396Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Recuperan apartamento administrado por la SAE en Envigado que había sido arrendado con oferta falsa",
+      "resumen": "Con una carta de autorización falsa y un aviso de Facebook, un tercero habría alquilado un inmueble de la Sociedad de Activos Especiales en el barrio Bosques de Zúñiga en Envigado, según la entidad, ...",
+      "link": "https://www.bluradio.com/regiones/antioquia/recuperan-apartamento-administrado-por-la-sae-en-envigado-que-habia-sido-arrendado-con-oferta-falsa-rg10",
+      "medio": "Blu Radio",
+      "fecha": "2026-12-04T13:09:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.vhvwReyH_sJuib96vXJO1g&pid=News",
+      "tema": "SAE Antioquia inmuebles"
+    },
     {
       "titulo": "Autoridades capturan a cinco personas por presunta extorsión con falsos desalojos usando la imagen de la SAE en Candelaria",
       "resumen": "Cinco detenidos por extorsión usaban documentos falsos de la SAE para intimidar con supuestos desalojos; dos enviados a prisión.",
@@ -120,6 +129,15 @@
       "tema": "SAE inmuebles venta"
     },
     {
+      "titulo": "¿En cuánto quedan las cuotas si le prestan 400 millones a 20 años para vivienda usada en FNA? - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPV082UHI0Z0hINFQ3bjdKdElwTW5UU0E1dzZ2WVJodEpzeUNRQ181ejdxWkRmWnppaDFLeVlmWDFDbEpxQTV3WGNvUXVDaFdremkxQW9fc1JFTXpRcXZsUExHT0d2Sjh4aHZGZmEtdDNwQTB6Nmg1cERRMElWQ1dTZm1uYVlLSml1Y0tFOFFlWXR1b09YRlpoRDlzZk",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV082UHI0Z0hINFQ3bjdKdElwTW5UU0E1dzZ2WVJodEpzeUNRQ181ejdxWkRmWnppaDFLeVlmWDFDbEpxQTV3WGNvUXVDaFdremkxQW9fc1JFTXpRcXZsUExHT0d2Sjh4aHZGZmEtdDNwQTB6Nmg1cERRMElWQ1dTZm1uYVlLSml1Y0tFOFFlWXR1b09YRlpoRDlzZkhSb3FyazdlUFRfWmhFSWdzUjNBYXhCWDgweDl3YllVM0dUem5QYkR30gHYAUFVX3lxTE44T0dvMmQ3a2g4VllWR0JXT1hpaDVTOFFWeVBNNVUwaHlTU1l3MFFqaW9ib1NwWk5FbXF2b1hXblNQMmdxU18zY2JoNndwUmlrR0lrZUxVRUdxUlFsU3F4WFVicVBkb0ZGMEwwTG5oN1pzMWh6VVpZaUxZYjJYdXJiM2ZVNWxvS2tRVmpzdHNLeXc1VGFINTZyT1lRa2FSMXZfR3FGWjhvakFWRmZKRkV0dzY0S2hxYjhQTjNaMXc2cUV2RUtiOHZOSGs1V3Q5RDExTFVqQzFLVA?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-30T01:01:17.000Z",
+      "imagen": "",
+      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
+    },
+    {
       "titulo": "Exitosa gestión de la SAE: Subastas de vehículos superan los $2.210 millones en noviembre",
       "resumen": "La Sociedad de Activos Especiales (SAE) logró recaudar más de $2.210 millones en tres jornadas de subastas virtuales de vehículos durante ...",
       "link": "https://ifmnoticias.com/economicas/exitosa-gestion-de-la-sae-subastas-de-vehiculos-superan-los-dollar2210-millones-en-noviembre/",
@@ -127,15 +145,6 @@
       "fecha": "2026-11-29T13:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.VgHY47IAjAWZwSr5so9r9w&pid=News",
       "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
-      "titulo": "¿En cuánto quedan las cuotas si le prestan 400 millones a 20 años para vivienda usada en FNA?",
-      "resumen": "Estos son los resultados de cuotas del simulador de crédito hipotecario del FNA, desglosando también el pago de seguros obligatorios.",
-      "link": "https://caracol.com.co/2026/11/30/en-cuanto-quedan-las-cuotas-si-le-prestan-400-millones-a-20-anos-para-vivienda-usada-en-fna/",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-29T12:01:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.mEpC09VpikBBbQlZxEcr7Q&pid=News",
-      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     },
     {
       "titulo": "Anuncian extinción de dominio de 34 bienes vinculados al Tren de Aragua, avaluados en cerca de $7.000 millones",
@@ -318,15 +327,6 @@
       "tema": "SAE inmuebles venta"
     },
     {
-      "titulo": "SAE ofrece descuentos de hasta 40 % en inmuebles decomisados al crimen organizado en subastas a nivel nacional",
-      "resumen": "La SAE ofrece inmuebles decomisados con descuentos de hasta 40%. Oportunidad para invertir antes de la actualización catastral en 2027.",
-      "link": "https://www.pulzo.com/economia/vivienda/sae-ofrece-descuentos-del-40-en-inmuebles-decomisados-en-colombia-como-participar-en-subastas-PP5359823A",
-      "medio": "Pulzo",
-      "fecha": "2026-11-19T10:01:00.000Z",
-      "imagen": "",
-      "tema": "SAE inmuebles venta"
-    },
-    {
       "titulo": "Anuncian Black Friday con inmuebles del Estado en todas las regiones del país",
       "resumen": "La venta la están realizando por medio de Activos por Colombia, que es de la Sociedad de Activos Especiales (SAE).",
       "link": "https://www.semana.com/nacion/articulo/anuncian-black-friday-con-inmuebles-del-estado-en-todas-las-regiones-del-pais/202643/",
@@ -340,6 +340,15 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOVF5U1E4bHZKQml2cGd0Mm9GU3VuazhHZUlURm8xQzlBZE1OeE5EMjlvNDI5OTZocndPWVRxY3A1czhUaXFpdmcyZDhlRkV1QWtFbGtmamdNVlhfU2pGY0dlMzhJTjdHaWlWN3BKX0VDUGc3bllpdk85X0NZdG56cnpXaG55aWFDU2xaY09zSVhfSW5DVG9RbUZwT2",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOVF5U1E4bHZKQml2cGd0Mm9GU3VuazhHZUlURm8xQzlBZE1OeE5EMjlvNDI5OTZocndPWVRxY3A1czhUaXFpdmcyZDhlRkV1QWtFbGtmamdNVlhfU2pGY0dlMzhJTjdHaWlWN3BKX0VDUGc3bllpdk85X0NZdG56cnpXaG55aWFDU2xaY09zSVhfSW5DVG9RbUZwT2FyYlpCem9QbFY1R3RVVVJjZnJGOXc5VWlnSXd4TlNhdXZIdzM2eExwRzZRWG82UFZkdzlpUEg4SWZBQmpDemhDLU9HQ2gxWl93N3N1X1FMME9kYk0xR09UUW82MNIB_gFBVV95cUxQcGoxd2Q5QjBjTlVKTkJLazhZbnhrdlRBMHNjekpNMk9GclJ6Mkx0TUxsV05rUUpkYlNJNjl6NGwzQXoxZF9FSGRYTVNPSERVUU1oLVJCZi1NTVdZUm1rbkZTVjJSRWhfRmNMOFZXTnlmQkFxSzhvVFJZNkNPVkNDeWQtNFdYWmRLVW11Tl9fMXFDSXdoMk1ud3RyU3pvaGg1R0RoeDdmeGgwSHRzRFp4bkMwNGpwVzA1Z2hObmY1UTg3TFVTWk9wMVczOU0tUWVaSUNqSEktdmtpdUxBQmw3MUw2VEsycnJJdWM1QXVseDdJWHh6SFpQRzRra09idw?oc=5",
       "medio": "El Tiempo",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "imagen": "",
+      "tema": "SAE inmuebles venta"
+    },
+    {
+      "titulo": "SAE ofrece descuentos de hasta 40 % en inmuebles decomisados al crimen organizado en subastas a nivel nacional - Pulzo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSnFJNUtGQ01FeExlMWtTUGl0T3JaQXZ5QmctT2hZQWp0ekJXNllEeU1Pem9ISWY2NEhZY08zM2VURDczOHdCdkRQZWpTeDhOR1pFZFJZM2lPdmNDSXc2b056UXpQMXhJRWJZbmc0cWRsQlhZSkdLZkJRc1Q5YURqek4tb3RxQUJCM2lsc1FGalRDRlFFS0thTmg1dH",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSnFJNUtGQ01FeExlMWtTUGl0T3JaQXZ5QmctT2hZQWp0ekJXNllEeU1Pem9ISWY2NEhZY08zM2VURDczOHdCdkRQZWpTeDhOR1pFZFJZM2lPdmNDSXc2b056UXpQMXhJRWJZbmc0cWRsQlhZSkdLZkJRc1Q5YURqek4tb3RxQUJCM2lsc1FGalRDRlFFS0thTmg1dHQ1T01zVVhTTmJpLU9LME05b0pGX2FpeF9NYThNdkcxTC1WOEh3RUZMWVVvck1Xamk5VmhLNkhaX2Jwb0J6Wlc50gHiAUFVX3lxTE4tVzNiVkc2MER2NVBkYnQ0LV9Dem1UUklROWNWREF4emxnZzhBN3phNWxSMVc4RVFWNGRXd2ZBNG43S2F1WGJOcmlwN1NJY3JLMXF0RVlXYi00bGppUmU5VEMxallqUjdld3dkZ1NGLUNJdUhNQmtOUjBYeGV2UjZUMnpnRmVTd0xycUJvdnhIa0JtTnc0TC05MndZWjJScWhQTnNBRllRR05NdTlSZFBFRjFBckZXaFNtN0tLRmp4ckoyNzV6UWNibHlfalNrQTR3WnVzaEwza2VPbHkwLWNaQ3c?oc=5",
+      "medio": "Pulzo",
       "fecha": "2026-11-19T08:00:00.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"
@@ -633,13 +642,22 @@
       "tema": "SAE bienes extinción de dominio venta"
     },
     {
+      "titulo": "SAE remata desde $ 8 millones carros, camionetas y camiones: listado completo de vehículos para subasta virtual - RED+ Noticias",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbDM4WkJMTE1tUU1BOWppYWhrSXhTTFdFQkFMOU85YWxhT0pSY2wxRlZ6V3ZfYldDZnJyZ216MjBjcWIxLWFvQjVLS1pJZi1pcE12NG5ZT1pTdDlCVE95aDRRWkhoSjVoancwX25JZ1ZnOWZuWk00R1NsWFlVSWhUZVV1UVF0LVZFQXl3NVRjLV9EM3FkYnlWU18wdW",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbDM4WkJMTE1tUU1BOWppYWhrSXhTTFdFQkFMOU85YWxhT0pSY2wxRlZ6V3ZfYldDZnJyZ216MjBjcWIxLWFvQjVLS1pJZi1pcE12NG5ZT1pTdDlCVE95aDRRWkhoSjVoancwX25JZ1ZnOWZuWk00R1NsWFlVSWhUZVV1UVF0LVZFQXl3NVRjLV9EM3FkYnlWU18wdWFTdWpSN1VyazJodXFwTWtLMklHMFR4UzljY1JOajN1cmlid1lRRFNwcWt1OHFZRXE4bk1OLVpaYkJvaHMtZjdKZzY3czFqWnpMZGxaOEd0bE41bw?oc=5",
+      "medio": "RED+ Noticias",
+      "fecha": "2026-11-06T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Sociedad de Activos Especiales subasta"
+    },
+    {
       "titulo": "Vivienda usada con crédito del FNA: requisitos y monto máximo que puede financiar",
       "resumen": "La entidad concede préstamos para inmuebles VIP, VIS y no VIS en todo Colombia, con plazos entre cinco y 30 años en UVR o hasta 20 años en pesos, según la modalidad ...",
       "link": "https://www.infobae.com/colombia/2026/11/06/vivienda-usada-con-credito-del-fna-requisitos-y-monto-maximo-que-puede-financiar/",
       "medio": "Infobae",
       "fecha": "2026-11-05T18:17:00.000Z",
       "imagen": "",
-      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
+      "tema": "FNA vivienda tasas"
     },
     {
       "titulo": "Con dron y panfletos: las intimidaciones que denuncia la directora de la SAE",
@@ -660,15 +678,6 @@
       "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     },
     {
-      "titulo": "FNA, BBVA y AV Villas tienen tasas más bajas para comprar vivienda en Colombia: así compiten hoy - Pulzo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUI0eE0wRTVkQkRTUHRFck9kVW51QllHdGNaTGhSWHhTSUdUN0NrS2xJcC1HTm9BelJfTGRQRFR4WlYwdmE2eVJnMmsydTl0VlJNR1d1OTVnTFIzUlRZdHg5VmpJQ2xqcHo4bDF0akZlX0dKRFF0MEg0UnpQRFJfTU5lNzhIZ3RQdFo5bjd3b08wbWlaMEhZLXlOc1",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUI0eE0wRTVkQkRTUHRFck9kVW51QllHdGNaTGhSWHhTSUdUN0NrS2xJcC1HTm9BelJfTGRQRFR4WlYwdmE2eVJnMmsydTl0VlJNR1d1OTVnTFIzUlRZdHg5VmpJQ2xqcHo4bDF0akZlX0dKRFF0MEg0UnpQRFJfTU5lNzhIZ3RQdFo5bjd3b08wbWlaMEhZLXlOc1U1WGFpemxN0gGoAUFVX3lxTFBnZlgwa0kyOGRzNG1nTTJSUG5aVFRrRzNfY3Nva29HLUxjQmlVQ3BDdUlyRXBjemFXWTc2SFJfSXVvRjUzUFF5c0djR25kU19HZktQMGt2ZXhvOU1iWDZrMFp4cm1aWnI0RTEzVlVZSEZXbXQyYTdReHVKdWotRDhrRlNqdEtGQXpJX3oxRzRKemRISzU0YTZteDJ4SXIzeWU4VEZvaGx0TQ?oc=5",
-      "medio": "Pulzo",
-      "fecha": "2026-11-04T08:00:00.000Z",
-      "imagen": "",
-      "tema": "FNA vivienda tasas"
-    },
-    {
       "titulo": "La SAE recupera dos lujosos bienes del Clan Torres en Barranquilla sometidos a extinción de dominio - Diario La Libertad",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1VyeHM1cE1Xd2FoX2lVZ3RneHFOM0hla19HeEVRUko1WEpnTExrcC0zNkdZMzZ3UXl5NFFJQ2hlakpOOU1HVVNxX0FXM2xIb0JvT0RQX1FDTTVsOXhXN08wM25hbmRyS3duaEhvUEhvWUNpZThQX21qMkFPa2VKMDA3azhoSkwxeVlqUG9zRThlc0RWTVVTbmgxSj",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1VyeHM1cE1Xd2FoX2lVZ3RneHFOM0hla19HeEVRUko1WEpnTExrcC0zNkdZMzZ3UXl5NFFJQ2hlakpOOU1HVVNxX0FXM2xIb0JvT0RQX1FDTTVsOXhXN08wM25hbmRyS3duaEhvUEhvWUNpZThQX21qMkFPa2VKMDA3azhoSkwxeVlqUG9zRThlc0RWTVVTbmgxSjZLQnFrTzFiTEpZOFhySlZFNmJQUVVPQVR1TjF0c0xZcFhtZ1NPdlRTRVRxaVVyOUxHSEhBWHJPZXl6OA?oc=5",
@@ -676,6 +685,15 @@
       "fecha": "2026-11-04T08:00:00.000Z",
       "imagen": "",
       "tema": "SAE bienes extinción de dominio venta"
+    },
+    {
+      "titulo": "FNA, BBVA y AV Villas tienen tasas más bajas para comprar vivienda en Colombia: así compiten hoy - Pulzo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUI0eE0wRTVkQkRTUHRFck9kVW51QllHdGNaTGhSWHhTSUdUN0NrS2xJcC1HTm9BelJfTGRQRFR4WlYwdmE2eVJnMmsydTl0VlJNR1d1OTVnTFIzUlRZdHg5VmpJQ2xqcHo4bDF0akZlX0dKRFF0MEg0UnpQRFJfTU5lNzhIZ3RQdFo5bjd3b08wbWlaMEhZLXlOc1",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUI0eE0wRTVkQkRTUHRFck9kVW51QllHdGNaTGhSWHhTSUdUN0NrS2xJcC1HTm9BelJfTGRQRFR4WlYwdmE2eVJnMmsydTl0VlJNR1d1OTVnTFIzUlRZdHg5VmpJQ2xqcHo4bDF0akZlX0dKRFF0MEg0UnpQRFJfTU5lNzhIZ3RQdFo5bjd3b08wbWlaMEhZLXlOc1U1WGFpemxN0gGoAUFVX3lxTFBnZlgwa0kyOGRzNG1nTTJSUG5aVFRrRzNfY3Nva29HLUxjQmlVQ3BDdUlyRXBjemFXWTc2SFJfSXVvRjUzUFF5c0djR25kU19HZktQMGt2ZXhvOU1iWDZrMFp4cm1aWnI0RTEzVlVZSEZXbXQyYTdReHVKdWotRDhrRlNqdEtGQXpJX3oxRzRKemRISzU0YTZteDJ4SXIzeWU4VEZvaGx0TQ?oc=5",
+      "medio": "Pulzo",
+      "fecha": "2026-11-04T08:00:00.000Z",
+      "imagen": "",
+      "tema": "FNA vivienda tasas"
     },
     {
       "titulo": "La SAE recuperó dos lujosos inmuebles del empresario Euclides Torres, señalado de financiar la campaña presidencial de Gustavo Petro: estaban siendo ocupados ilegalmente - Infobae",
@@ -688,37 +706,19 @@
     },
     {
       "titulo": "FNA, Bbva y AV Villas tienen las tasas más bajas en pesos y UVR para crédito de vivienda",
-      "resumen": "Los créditos de vivienda en pesos pueden ser una opción para quienes tengan mayor presupuesto para la cuota inicial, mientras que la opción de UVR estará atada al IPC ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/fna-bbva-y-av-villas-tienen-las-tasas-m%C3%A1s-bajas-en-pesos-y-uvr-para-cr%C3%A9dito-de-vivienda/ar-AA2gHJd0",
-      "medio": "La República on MSN",
-      "fecha": "2026-11-03T21:01:58.000Z",
+      "resumen": "Los créditos de vivienda en pesos pueden ser una opción para quienes tengan mayor presupuesto para la cuota inicial, mientras que la opción de UVR estará ...",
+      "link": "https://www.larepublica.co/finanzas/fna-bbva-y-av-villas-tienen-las-tasas-mas-bajas-en-pesos-y-uvr-para-credito-de-vivienda-4517089",
+      "medio": "La República",
+      "fecha": "2026-11-03T21:01:00.000Z",
       "imagen": "",
       "tema": "FNA vivienda tasas"
     },
     {
-      "titulo": "Nueva subasta de la SAE: 93 vehículos, entre carros, motos y camiones, salen a remate virtual en noviembre - El Tiempo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWNiQ1VycHlsZ3ZZaG1QZXJjSGlidk0wQlNiOHMzaW1INWp4UnZjUEFBOFY2TGhqQnd5eFliMUl0NkNhOTZYTWJHc3gySEFFSmRoazNwd0RBRmRQbFFxMEVMWW16VXdmUUhiUU8zMXhTdFMwWDFTbVVTRFpJaHd2SmNaNDMydktSQkY1NVY3c2tQclRpZ25Lc3JPaE",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWNiQ1VycHlsZ3ZZaG1QZXJjSGlidk0wQlNiOHMzaW1INWp4UnZjUEFBOFY2TGhqQnd5eFliMUl0NkNhOTZYTWJHc3gySEFFSmRoazNwd0RBRmRQbFFxMEVMWW16VXdmUUhiUU8zMXhTdFMwWDFTbVVTRFpJaHd2SmNaNDMydktSQkY1NVY3c2tQclRpZ25Lc3JPaERzdUcxelNtTkY4aHd5dnlrYjFTREYzZEpZd3Vua3RQMlJYemZsYVR6dk9EUXNhRk5QT18zQ2M4dzBZalZSRGZ0LXZ4QlR6YjlwTEtnb3fSAe8BQVVfeXFMT0h6MHQxWE1DdUlsZXh4UEY5M0lxUFJYUjBjS1hwM2FWOTNuT1lHZGRBWFNzSzBBRWxRenFfNEF6VFVGSW9hLVNlWGQ4MEpPZkYtRm5mUkhRbXZxUVliNUk1M3pYS291MEo2WVViSkFHbElmenE5UmhQSW9ycDNXLVN4dEQxR2ZHZklQU25RNW4tNVN6WW5CLVlicVJ6blpHQVBDQjJicmZSdzYyWkNrQkNjZFhvSUxtUjUwVlJpQjdFRVVwcE11MTBTN0k5R1ZUbHU3QkN6ZURTdHoyV2RoX3pWOG9ySTNBVGFjRUVvNXc?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-03T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
-      "titulo": "La SAE subastará 93 vehículos en noviembre: estas son las fechas, los catálogos y el proceso para participar - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2txWGhHdjdNbFFELXE5LXJSWmlVQUNfWWFoZ1M5Ukc1UU9NUi1QdHNWNDU4NW5kS2hjQnl3R0hUc2l3V3pvM2FYZmZ2T3VPTDBtazhVa1VDNWZaTnVLYnJudC1tb21odVpWOE9la3pZU0RhLTZISTdXdGpIUXo1dTBFWTRVbFBNbGxBd3FCX0tPdXV3amJlRlBMMj",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2txWGhHdjdNbFFELXE5LXJSWmlVQUNfWWFoZ1M5Ukc1UU9NUi1QdHNWNDU4NW5kS2hjQnl3R0hUc2l3V3pvM2FYZmZ2T3VPTDBtazhVa1VDNWZaTnVLYnJudC1tb21odVpWOE9la3pZU0RhLTZISTdXdGpIUXo1dTBFWTRVbFBNbGxBd3FCX0tPdXV3amJlRlBMMjFNN1AzM0p0MTMteG0tampxaHdwU1NEUzBBT0RleU80bVRyYkFuanJMbm9WRTNraFhNZ3FFa19YZEdZMXZMSFhlTjRja3ZkQ3VfQdIBgAJBVV95cUxOUVdhYVhZNFdWUXctcUxoM3JqTFViUVB2eFU3dEdaZ2VyZmptOHJmOEQ2ZXRRcHpxU2NpQlpka2J0Z1c4djVIYmlzbjRFdWw1Z1llc2t5anh5NlNTZGxfZGNQcnZrb0tZaHl2QUF6dEU1UnkyVXRZSVc2bEhjZWlzNFIydkJRVXBiLUhQY29LSGlYTlpMVl9CdWJjTHF0TmdxSVRyclV3ejRmcDl3aVRhU0xXcGs4WUE5S0ZMZTMxa0N0emtDaXNJRmdldXZBZzFXbFhnS2J2WVZZcTBhTGVMTUVGcGRFblMzLTFqVER1WThzQ1o0R3RjRVNtZFVLOU9j?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-03T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
-      "titulo": "Desde $ 5 millones, SAE subasta carros, camionetas y camiones en noviembre de 2026: lista de vehículos disponibles - RED+ Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaHhZZkljanlRaG11SWRCR3MxTkYtVnZWa21OMDhoNDgxOTlUV19Kc24tUVNwZkFqX3RKTEt2QTk1M2JpV1ZOZF9DS1RmYUhzSDZ5RGVacE53U1gwSnpQYnZqTnBzclpzbnNTS0RyZGYyVjlNRjdQOXNrUjdWR3BHVXZGbTBpWl9SNUFqdkUtY016QnFFZXFTVGUyRF",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaHhZZkljanlRaG11SWRCR3MxTkYtVnZWa21OMDhoNDgxOTlUV19Kc24tUVNwZkFqX3RKTEt2QTk1M2JpV1ZOZF9DS1RmYUhzSDZ5RGVacE53U1gwSnpQYnZqTnBzclpzbnNTS0RyZGYyVjlNRjdQOXNrUjdWR3BHVXZGbTBpWl9SNUFqdkUtY016QnFFZXFTVGUyRFE3LWZFdkFGQV9Fd1JlUlJkTHlpeHNHV19CNl9ENEpJTzdXcWZwRDFkZUtQa3h1cnlvWVN0Mkt4bmhUekphck43WkF3bElKTHIzVHF4UjZZMi0wUk0wdw?oc=5",
-      "medio": "RED+ Noticias",
-      "fecha": "2026-11-03T08:00:00.000Z",
+      "titulo": "Desde $ 5 millones, SAE subasta carros, camionetas y camiones en noviembre de 2026: lista de vehículos disponibles",
+      "resumen": "El catálogo de vehículos disponibles en noviembre de 2026 de la SAE, entidad del Ministerio de Hacienda, ya está disponible. Hay carros, camionetas y más desde los $ 5 millones.",
+      "link": "https://redmas.com.co/colombia/desde--5-millones-sae-subasta-carros-camionetas-y-camiones-en-noviembre-de-2026-lista-de-vehiculos-disponibles-20261103-0026.html",
+      "medio": "Red+ Noticias",
+      "fecha": "2026-11-03T10:22:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
     }

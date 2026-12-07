@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T02:58:00.286Z",
+  "actualizado": "2026-12-07T12:48:22.167Z",
   "total": 80,
   "noticias": [
     {
@@ -138,15 +138,6 @@
       "tema": "SAE inmuebles venta"
     },
     {
-      "titulo": "¿En cuánto quedan las cuotas si le prestan 400 millones a 20 años para vivienda usada en FNA? - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPV082UHI0Z0hINFQ3bjdKdElwTW5UU0E1dzZ2WVJodEpzeUNRQ181ejdxWkRmWnppaDFLeVlmWDFDbEpxQTV3WGNvUXVDaFdremkxQW9fc1JFTXpRcXZsUExHT0d2Sjh4aHZGZmEtdDNwQTB6Nmg1cERRMElWQ1dTZm1uYVlLSml1Y0tFOFFlWXR1b09YRlpoRDlzZk",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV082UHI0Z0hINFQ3bjdKdElwTW5UU0E1dzZ2WVJodEpzeUNRQ181ejdxWkRmWnppaDFLeVlmWDFDbEpxQTV3WGNvUXVDaFdremkxQW9fc1JFTXpRcXZsUExHT0d2Sjh4aHZGZmEtdDNwQTB6Nmg1cERRMElWQ1dTZm1uYVlLSml1Y0tFOFFlWXR1b09YRlpoRDlzZkhSb3FyazdlUFRfWmhFSWdzUjNBYXhCWDgweDl3YllVM0dUem5QYkR30gHYAUFVX3lxTE44T0dvMmQ3a2g4VllWR0JXT1hpaDVTOFFWeVBNNVUwaHlTU1l3MFFqaW9ib1NwWk5FbXF2b1hXblNQMmdxU18zY2JoNndwUmlrR0lrZUxVRUdxUlFsU3F4WFVicVBkb0ZGMEwwTG5oN1pzMWh6VVpZaUxZYjJYdXJiM2ZVNWxvS2tRVmpzdHNLeXc1VGFINTZyT1lRa2FSMXZfR3FGWjhvakFWRmZKRkV0dzY0S2hxYjhQTjNaMXc2cUV2RUtiOHZOSGs1V3Q5RDExTFVqQzFLVA?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-30T01:01:17.000Z",
-      "imagen": "",
-      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
-    },
-    {
       "titulo": "Exitosa gestión de la SAE: Subastas de vehículos superan los $2.210 millones en noviembre",
       "resumen": "La Sociedad de Activos Especiales (SAE) logró recaudar más de $2.210 millones en tres jornadas de subastas virtuales de vehículos durante ...",
       "link": "https://ifmnoticias.com/economicas/exitosa-gestion-de-la-sae-subastas-de-vehiculos-superan-los-dollar2210-millones-en-noviembre/",
@@ -154,6 +145,15 @@
       "fecha": "2026-11-29T13:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.VgHY47IAjAWZwSr5so9r9w&pid=News",
       "tema": "Sociedad de Activos Especiales subasta"
+    },
+    {
+      "titulo": "¿En cuánto quedan las cuotas si le prestan 400 millones a 20 años para vivienda usada en FNA?",
+      "resumen": "Estos son los resultados de cuotas del simulador de crédito hipotecario del FNA, desglosando también el pago de seguros obligatorios.",
+      "link": "https://caracol.com.co/2026/11/30/en-cuanto-quedan-las-cuotas-si-le-prestan-400-millones-a-20-anos-para-vivienda-usada-en-fna/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-29T12:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.mEpC09VpikBBbQlZxEcr7Q&pid=News",
+      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     },
     {
       "titulo": "Anuncian extinción de dominio de 34 bienes vinculados al Tren de Aragua, avaluados en cerca de $7.000 millones",
@@ -198,7 +198,7 @@
       "medio": "minuto60",
       "fecha": "2026-11-28T00:57:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.SuhgaT9MKY6iRLKrbm67qA&pid=News",
-      "tema": "SAE Antioquia inmuebles"
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "SAE recibió ofertas por más de $2.210 millones en subastas de vehículos: ¿cómo participar en la próxima? - El Tiempo",
@@ -291,12 +291,12 @@
       "tema": "Sociedad de Activos Especiales subasta"
     },
     {
-      "titulo": "La SAE lanza venta de inmuebles con descuentos de hasta el 40 % antes de la actualización de avalúos en 2027",
-      "resumen": "La Sociedad de Activos Especiales (SAE) puso en marcha una estrategia comercial que permite adquirir bienes inmuebles bajo su administración con descuentos de ...",
-      "link": "https://telemedellin.tv/sae-lanza-venta-inmuebles-con-descuesto-hasta-40/",
+      "titulo": "La SAE lanza venta de inmuebles con descuentos de hasta el 40 % antes de la actualización de avalúos en 2027 - Telemedellín",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9xTE9TeVAyeEdBQXI4VUlVTl9GTmI0dzJNYmVzM1o0V1BMd295aHF0a2c2QzJzNHY0REFwWnF5U3hYWVhTUHc3QXI3WlF4TWlmWjZGazExb2laR3R4SGVEMWNqUkpRZWNHdTBwNW5GTE1NN196dEFaZFE0aU5IUQ?oc=5\" target=\"_blank\">La SAE lanza vent",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xTE9TeVAyeEdBQXI4VUlVTl9GTmI0dzJNYmVzM1o0V1BMd295aHF0a2c2QzJzNHY0REFwWnF5U3hYWVhTUHc3QXI3WlF4TWlmWjZGazExb2laR3R4SGVEMWNqUkpRZWNHdTBwNW5GTE1NN196dEFaZFE0aU5IUQ?oc=5",
       "medio": "Telemedellín",
-      "fecha": "2026-11-22T02:24:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.76QIxXjtqxV9L5JU7PN0dw&pid=News",
+      "fecha": "2026-11-22T15:24:25.000Z",
+      "imagen": "",
       "tema": "SAE inmuebles venta"
     },
     {
@@ -561,11 +561,11 @@
       "tema": "SAE inmuebles venta"
     },
     {
-      "titulo": "Inmuebles en venta de la SAE con el FNA; locales, casas y apartamentos y más desde $28 millones",
-      "resumen": "En Colombia existen diversas maneras de encontrar inmuebles en venta que hacen parte del mercado inmobiliario. Actualmente, las construcciones tanto nuevas como usadas tienen un movimiento destacado ...",
-      "link": "https://www.tropicanafm.com/2026/inmuebles-en-venta-de-la-sae-con-el-fna-locales-casas-y-apartamentos-y-mas-desde-28-millones-480737.html",
-      "medio": "Tropicana",
-      "fecha": "2026-11-11T10:21:00.000Z",
+      "titulo": "Inmuebles en venta de la SAE con el FNA; locales, casas y apartamentos y más desde $28 millones - Tropicana Colombia",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVhUR1E3ak1tTWN6V3AxRkE3Q2pON2dzVW9CZVZ2RDFUaEI2RmNaa2xqcFJtNWFwUnp6dWJSaVUxcHRDZGtzYUllVkd6SktCMkVKTy1ldXhnZEZiSWZlZUxCYlFZWDJKc2IzbjVMV0FNU0RoNVhfd2JxTVRaNHpQSFZBbkhmUDFuUGNvUDlLT3dEMmMwWW9QWmk4ZE",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVhUR1E3ak1tTWN6V3AxRkE3Q2pON2dzVW9CZVZ2RDFUaEI2RmNaa2xqcFJtNWFwUnp6dWJSaVUxcHRDZGtzYUllVkd6SktCMkVKTy1ldXhnZEZiSWZlZUxCYlFZWDJKc2IzbjVMV0FNU0RoNVhfd2JxTVRaNHpQSFZBbkhmUDFuUGNvUDlLT3dEMmMwWW9QWmk4ZEFrU21VS0U5LVptdzljME9QRlJVNVF0U3ozM0ZhYjA5NlIzVFA4V2Q4SW0tV1VfdGR2WG1EUE840gHYAUFVX3lxTFBfQVpHRnFpZl85NldMNldqQ1Jkak5hcXF4eUI2S2ZVOV85MGpxWDVGUUVMbHFuc18yM25McUIxWXVhdVNKV1RvWDZkd0xSTUFCM0g4aHkxMnNkVktNd0JCZW1odTNzZTdUdmt2cWpYWW9NVlpVYWN0bjZyUDhhOUJQcFBOTzZsSEdwLUJsS0ZyaGRiWm9pWDcxX0ZYYU9tbnV5RVN4aHVweUdCQkxqeEVzbVpPX0VrWHBnYWcwRFAwLS10eHUxUl95b3dNbHY0ZXh2WGJodDZ3Zw?oc=5",
+      "medio": "Tropicana Colombia",
+      "fecha": "2026-11-11T08:00:00.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"
     },
@@ -715,10 +715,10 @@
     },
     {
       "titulo": "FNA, Bbva y AV Villas tienen las tasas más bajas en pesos y UVR para crédito de vivienda",
-      "resumen": "Los créditos de vivienda en pesos pueden ser una opción para quienes tengan mayor presupuesto para la cuota inicial, mientras que la opción de UVR estará ...",
-      "link": "https://www.larepublica.co/finanzas/fna-bbva-y-av-villas-tienen-las-tasas-mas-bajas-en-pesos-y-uvr-para-credito-de-vivienda-4517089",
-      "medio": "La República",
-      "fecha": "2026-11-03T21:01:00.000Z",
+      "resumen": "Los créditos de vivienda en pesos pueden ser una opción para quienes tengan mayor presupuesto para la cuota inicial, mientras que la opción de UVR estará atada al IPC ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/fna-bbva-y-av-villas-tienen-las-tasas-m%C3%A1s-bajas-en-pesos-y-uvr-para-cr%C3%A9dito-de-vivienda/ar-AA2gHJd0",
+      "medio": "La República on MSN",
+      "fecha": "2026-11-03T21:01:58.000Z",
       "imagen": "",
       "tema": "FNA vivienda tasas"
     }

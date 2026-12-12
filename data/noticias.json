@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-12T02:03:12.388Z",
+  "actualizado": "2026-12-12T17:08:09.432Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "La SAE destaca el uso de activos incautados para beneficio de las comunidades",
+      "resumen": "Al menos 35 proyectos agroproductivos que en su mayoría son adelantados por organizaciones campesinas, destacó este sábado la Sociedad de Activos ...",
+      "link": "https://hoydiariodelmagdalena.com.co/archivos/1316776/la-sae-destaca-el-uso-de-activos-incautados-para-beneficio-de-las-comunidades/",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "fecha": "2026-12-12T06:47:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.fLxl2gsHaRFTaQlVodBTdQ&pid=News",
+      "tema": "Sociedad de Activos Especiales subasta"
+    },
     {
       "titulo": "Jóvenes de 18 a 28 años acceden a vivienda con tasa del 9 % en el FNA: en Córdoba ya hay 74 créditos de este tipo",
       "resumen": "Además de la tasa preferencial, a estos afiliados se les exigen 50 puntos menos en la calificación que hace el fondo para aprobar el crédito.",
@@ -435,15 +444,6 @@
       "tema": "SAE inmuebles venta"
     },
     {
-      "titulo": "SAE ofrece inmuebles con descuentos de hasta el 40 %; así se pueden adquirir viviendas, locales y lotes - El País",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb1lKZ0taeExZZ01kS05NTzJWRDk3UjVDbGFHVTFveG5kUFJxckx3VUNYQzFpOHBCdWlCdlNUcV9aYk82S0Q5ODdERXNJMVJYak95OUloaFQ3cS1INFYxcWlGdm1uQVhTelJJN1lIb19YRWw4MVBxM0pGVE1kMk1ScXRpUVE3MEdWTG9md21KR184RHBRdGlyTWFRSl",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb1lKZ0taeExZZ01kS05NTzJWRDk3UjVDbGFHVTFveG5kUFJxckx3VUNYQzFpOHBCdWlCdlNUcV9aYk82S0Q5ODdERXNJMVJYak95OUloaFQ3cS1INFYxcWlGdm1uQVhTelJJN1lIb19YRWw4MVBxM0pGVE1kMk1ScXRpUVE3MEdWTG9md21KR184RHBRdGlyTWFRSlVmRU85ejY3b2tMRHltRUVBQjdka1B5NjJPMkJ3Nlcyay13cUZlTHNveTJPOVd6TmFrQW5vNHhuc1k4SUp1Nnlt0gHiAUFVX3lxTE1UdEtxeTdBYlZpbjRONFNvaHRQVXNXaTdxbklCd0lvemtVeHgzSnk5bHV4MFpTZmRTTHBobzl2Ym55MFpCRU1yQk1GSlRvUFJsblNVaVZQWWxCdHI1bFFLSnpXZS00WXlDT28xNUUwNUJ0Skh6SE1lekp3d1UwUm9lbzhmVFFWX0FkVkpJTVJBbXExUTNSNnpWVFZfcVRQcFpucnRRRDBUc2xpYnp5Wk5xZnVyUUN4Uklpb0VZc3BCN1Zsc0xuVEYyd0l0MXZzNWRoSDczeklOX29kRUxmSml5Smc?oc=5",
-      "medio": "El País",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE inmuebles venta"
-    },
-    {
       "titulo": "SAE ofrece descuentos de hasta 40 % en inmuebles decomisados al crimen organizado en subastas a nivel nacional - Pulzo",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSnFJNUtGQ01FeExlMWtTUGl0T3JaQXZ5QmctT2hZQWp0ekJXNllEeU1Pem9ISWY2NEhZY08zM2VURDczOHdCdkRQZWpTeDhOR1pFZFJZM2lPdmNDSXc2b056UXpQMXhJRWJZbmc0cWRsQlhZSkdLZkJRc1Q5YURqek4tb3RxQUJCM2lsc1FGalRDRlFFS0thTmg1dH",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSnFJNUtGQ01FeExlMWtTUGl0T3JaQXZ5QmctT2hZQWp0ekJXNllEeU1Pem9ISWY2NEhZY08zM2VURDczOHdCdkRQZWpTeDhOR1pFZFJZM2lPdmNDSXc2b056UXpQMXhJRWJZbmc0cWRsQlhZSkdLZkJRc1Q5YURqek4tb3RxQUJCM2lsc1FGalRDRlFFS0thTmg1dHQ1T01zVVhTTmJpLU9LME05b0pGX2FpeF9NYThNdkcxTC1WOEh3RUZMWVVvck1Xamk5VmhLNkhaX2Jwb0J6Wlc50gHiAUFVX3lxTE4tVzNiVkc2MER2NVBkYnQ0LV9Dem1UUklROWNWREF4emxnZzhBN3phNWxSMVc4RVFWNGRXd2ZBNG43S2F1WGJOcmlwN1NJY3JLMXF0RVlXYi00bGppUmU5VEMxallqUjdld3dkZ1NGLUNJdUhNQmtOUjBYeGV2UjZUMnpnRmVTd0xycUJvdnhIa0JtTnc0TC05MndZWjJScWhQTnNBRllRR05NdTlSZFBFRjFBckZXaFNtN0tLRmp4ckoyNzV6UWNibHlfalNrQTR3WnVzaEwza2VPbHkwLWNaQ3c?oc=5",
@@ -453,19 +453,28 @@
       "tema": "SAE inmuebles venta"
     },
     {
-      "titulo": "SAE ofrece descuentos de hasta el 40 % en 43 inmuebles que están en subasta - El Espectador",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2hoZ0VJaWV2NVJsYmpwVTctR2tkYS1Kd0gwdVJHWlJ1NDRmaldacXNpSHFsVXRuZEVNcUktQmdkZjhBX3ZWaGtQdFVmMTNBT01uY08zejhxcEVrRE9hVjQ2OGRmRnlhYWZzRXhnRGVUVmgtRnc5ZUVfbE1oMW5BWFNOMVVTQjh0RFd2MUplel9VX3NjMS12aGJKdk",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2hoZ0VJaWV2NVJsYmpwVTctR2tkYS1Kd0gwdVJHWlJ1NDRmaldacXNpSHFsVXRuZEVNcUktQmdkZjhBX3ZWaGtQdFVmMTNBT01uY08zejhxcEVrRE9hVjQ2OGRmRnlhYWZzRXhnRGVUVmgtRnc5ZUVfbE1oMW5BWFNOMVVTQjh0RFd2MUplel9VX3NjMS12aGJKdkpJTF9YYkxQR2FDZzROWGxhRk9yZm5B0gHGAUFVX3lxTE9Yc25BTXZOVTVZS0Q4czZEVi1LaTR2aWJGMjVrWlhmMDBnd0hqZm9FVVQtRHRnVHpaNjN1bFZYT3ZWNy1YdzFUb0hWSkw1b0FXNzNDNTd2QTFwU096ZEVFQjRZLW5sTGh4VnhKMDVpWVNTM0puTDAwREhkVjJiZUpyazhYVm00S2g0M2FNM2tnVmotdUw3QjVTX0JldEpnMk0xNHYzOVFoUDFEX25vYzVtcDcwYWxYWDJOVEdWX1NRd3NqU3JmQQ?oc=5",
-      "medio": "El Espectador",
+      "titulo": "SAE ofrece inmuebles con descuentos de hasta el 40 %; así se pueden adquirir viviendas, locales y lotes - El País",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb1lKZ0taeExZZ01kS05NTzJWRDk3UjVDbGFHVTFveG5kUFJxckx3VUNYQzFpOHBCdWlCdlNUcV9aYk82S0Q5ODdERXNJMVJYak95OUloaFQ3cS1INFYxcWlGdm1uQVhTelJJN1lIb19YRWw4MVBxM0pGVE1kMk1ScXRpUVE3MEdWTG9md21KR184RHBRdGlyTWFRSl",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb1lKZ0taeExZZ01kS05NTzJWRDk3UjVDbGFHVTFveG5kUFJxckx3VUNYQzFpOHBCdWlCdlNUcV9aYk82S0Q5ODdERXNJMVJYak95OUloaFQ3cS1INFYxcWlGdm1uQVhTelJJN1lIb19YRWw4MVBxM0pGVE1kMk1ScXRpUVE3MEdWTG9md21KR184RHBRdGlyTWFRSlVmRU85ejY3b2tMRHltRUVBQjdka1B5NjJPMkJ3Nlcyay13cUZlTHNveTJPOVd6TmFrQW5vNHhuc1k4SUp1Nnlt0gHiAUFVX3lxTE1UdEtxeTdBYlZpbjRONFNvaHRQVXNXaTdxbklCd0lvemtVeHgzSnk5bHV4MFpTZmRTTHBobzl2Ym55MFpCRU1yQk1GSlRvUFJsblNVaVZQWWxCdHI1bFFLSnpXZS00WXlDT28xNUUwNUJ0Skh6SE1lekp3d1UwUm9lbzhmVFFWX0FkVkpJTVJBbXExUTNSNnpWVFZfcVRQcFpucnRRRDBUc2xpYnp5Wk5xZnVyUUN4Uklpb0VZc3BCN1Zsc0xuVEYyd0l0MXZzNWRoSDczeklOX29kRUxmSml5Smc?oc=5",
+      "medio": "El País",
       "fecha": "2026-11-19T08:00:00.000Z",
       "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "SAE busca dinamizar la inversión y la economía en Santa Marta y el país - Caracol Radio",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFBhRmhGb0pMRzFUbWxEaGN3ZE41YjBZS1UtNTBBTlhfR0NsUFhhTE15WWx3V3lsMzR4S3RMSHFwYU1Xc29DUzl1SEJDV2lsZk1CZGhIdVAxWGFXcmpfa25KejhLTGtuYk5JT196Z25zMWN3aFVzUW1pcDBZSDNZWkxPMW9XMkdON25DWFVzTDAwdGxjYklHYUVNbW",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFBhRmhGb0pMRzFUbWxEaGN3ZE41YjBZS1UtNTBBTlhfR0NsUFhhTE15WWx3V3lsMzR4S3RMSHFwYU1Xc29DUzl1SEJDV2lsZk1CZGhIdVAxWGFXcmpfa25KejhLTGtuYk5JT196Z25zMWN3aFVzUW1pcDBZSDNZWkxPMW9XMkdON25DWFVzTDAwdGxjYklHYUVNbWxOSWNTUmpYYWNjajhmUdIBvgFBVV95cUxPQk9DSDRUYUY1LVJORF80RVhyQXdOM0lKVGNySGZlaHIwdVJxdVp0TnJISlZMZS1DMDdVWGhVOUdtdldjT3U1WjB3cllTNFJ5cFF6bllrbTM4ZVh3aVh1WlBaTjlUdm1FZ0RMNi1sYU1mNEFmVlVBZDlndEN1Wm9OOGZ6aXhjN1ZVQ0JUTWY1dEtQM0JZc0tuRm56c2RjRTJTTm9zZG5HRTM2eGFMZ0dORGZwWkt1dzhUeV8tR0Vn?oc=5",
       "medio": "Caracol Radio",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Sociedad de Activos Especiales subasta"
+    },
+    {
+      "titulo": "SAE ofrece descuentos de hasta el 40 % en 43 inmuebles que están en subasta - El Espectador",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2hoZ0VJaWV2NVJsYmpwVTctR2tkYS1Kd0gwdVJHWlJ1NDRmaldacXNpSHFsVXRuZEVNcUktQmdkZjhBX3ZWaGtQdFVmMTNBT01uY08zejhxcEVrRE9hVjQ2OGRmRnlhYWZzRXhnRGVUVmgtRnc5ZUVfbE1oMW5BWFNOMVVTQjh0RFd2MUplel9VX3NjMS12aGJKdk",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2hoZ0VJaWV2NVJsYmpwVTctR2tkYS1Kd0gwdVJHWlJ1NDRmaldacXNpSHFsVXRuZEVNcUktQmdkZjhBX3ZWaGtQdFVmMTNBT01uY08zejhxcEVrRE9hVjQ2OGRmRnlhYWZzRXhnRGVUVmgtRnc5ZUVfbE1oMW5BWFNOMVVTQjh0RFd2MUplel9VX3NjMS12aGJKdkpJTF9YYkxQR2FDZzROWGxhRk9yZm5B0gHGAUFVX3lxTE9Yc25BTXZOVTVZS0Q4czZEVi1LaTR2aWJGMjVrWlhmMDBnd0hqZm9FVVQtRHRnVHpaNjN1bFZYT3ZWNy1YdzFUb0hWSkw1b0FXNzNDNTd2QTFwU096ZEVFQjRZLW5sTGh4VnhKMDVpWVNTM0puTDAwREhkVjJiZUpyazhYVm00S2g0M2FNM2tnVmotdUw3QjVTX0JldEpnMk0xNHYzOVFoUDFEX25vYzVtcDcwYWxYWDJOVEdWX1NRd3NqU3JmQQ?oc=5",
+      "medio": "El Espectador",
       "fecha": "2026-11-19T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
@@ -710,15 +719,6 @@
       "link": "https://www.msn.com/es-co/tecnolog%C3%ADa/criptomonedas/bitcoin-y-otras-criptomonedas-podr%C3%ADan-entrar-en-procesos-de-extinci%C3%B3n-de-dominio-estos-son-los-retos-de-la-sae/ar-AA2h5SmE",
       "medio": "MSN",
       "fecha": "2026-11-09T15:44:00.000Z",
-      "imagen": "",
-      "tema": "SAE bienes extinción de dominio venta"
-    },
-    {
-      "titulo": "SAE pone la mira en activos digitales y criptomonedas: estos son los retos para la extinción de dominio",
-      "resumen": "Al cumplirse 30 años de la Ley 333 de 1996, la entidad advierte cambios en las formas de ocultar activos.",
-      "link": "https://www.msn.com/es-co/noticias/otras/sae-pone-la-mira-en-activos-digitales-y-criptomonedas-estos-son-los-retos-para-la-extinci%C3%B3n-de-dominio/ar-AA2h5SmE",
-      "medio": "Portafolio on MSN",
-      "fecha": "2026-11-09T14:43:06.000Z",
       "imagen": "",
       "tema": "SAE bienes extinción de dominio venta"
     }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T22:42:25.557Z",
+  "actualizado": "2026-12-14T10:24:28.853Z",
   "total": 80,
   "noticias": [
     {
@@ -237,15 +237,6 @@
       "tema": "SAE inmuebles venta"
     },
     {
-      "titulo": "Exitosa gestión de la SAE: Subastas de vehículos superan los $2.210 millones en noviembre",
-      "resumen": "La Sociedad de Activos Especiales (SAE) logró recaudar más de $2.210 millones en tres jornadas de subastas virtuales de vehículos durante ...",
-      "link": "https://ifmnoticias.com/economicas/exitosa-gestion-de-la-sae-subastas-de-vehiculos-superan-los-dollar2210-millones-en-noviembre/",
-      "medio": "ifmnoticias",
-      "fecha": "2026-11-29T13:00:00.000Z",
-      "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
       "titulo": "Anuncian extinción de dominio de 34 bienes vinculados al Tren de Aragua, avaluados en cerca de $7.000 millones",
       "resumen": "Una operación conjunta de la Policía Nacional, la Fiscalía General de la Nación y la DEA permitió identificar las propiedades en Antioquia y Norte de Santander.",
       "link": "https://www.elpais.com.co/judicial/anuncian-extincion-de-dominio-de-34-bienes-vinculados-al-tren-de-aragua-avaluados-en-cerca-de-7000-millones-2926.html",
@@ -253,6 +244,15 @@
       "fecha": "2026-11-29T08:39:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mtcbDug8zuJD3inh5A_SLQ&pid=News",
       "tema": "SAE bienes extinción de dominio venta"
+    },
+    {
+      "titulo": "Exitosa gestión de la SAE: Subastas de vehículos superan los $2.210 millones en noviembre - IFM Noticias",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxONkFUQ2JWY0ljZ3pqYVQtX2FiTWpOQjB3RVk5c01xMDdOYk5nRVQ0aEZwVlpPczFCTG1GLWk1S3N4M3lXYVdyRkFYMHNZRnhJdmFacXV4YTktTFpKc1ZpQUQzVVVvLTlxRG9QZHVPanJhZ25NWFFlN1VyWTdTQUFiZGN5VjhZb205MDhVd3I1VWUtTEoxRnJlbVhfYU",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONkFUQ2JWY0ljZ3pqYVQtX2FiTWpOQjB3RVk5c01xMDdOYk5nRVQ0aEZwVlpPczFCTG1GLWk1S3N4M3lXYVdyRkFYMHNZRnhJdmFacXV4YTktTFpKc1ZpQUQzVVVvLTlxRG9QZHVPanJhZ25NWFFlN1VyWTdTQUFiZGN5VjhZb205MDhVd3I1VWUtTEoxRnJlbVhfYU84WGIxZURXVjZGRTFDTjZRYXN4bjRndTJGbWJhcnlIeXFUeHdrMjRaTUlj?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-11-29T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Sociedad de Activos Especiales subasta"
     },
     {
       "titulo": "¿En cuánto quedan las cuotas si le prestan 400 millones a 20 años para vivienda usada en FNA? - Caracol Radio",
@@ -455,7 +455,7 @@
     {
       "titulo": "Casas, locales, bodegas y lotes con descuentos de hasta el 40 %: así puede comprar bienes administrados por la SAE - El Tiempo",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOVF5U1E4bHZKQml2cGd0Mm9GU3VuazhHZUlURm8xQzlBZE1OeE5EMjlvNDI5OTZocndPWVRxY3A1czhUaXFpdmcyZDhlRkV1QWtFbGtmamdNVlhfU2pGY0dlMzhJTjdHaWlWN3BKX0VDUGc3bllpdk85X0NZdG56cnpXaG55aWFDU2xaY09zSVhfSW5DVG9RbUZwT2",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOVF5U1E4bHZKQml2cGd0Mm9GU3VuazhHZUlURm8xQzlBZE1OeE5EMjlvNDI5OTZocndPWVRxY3A1czhUaXFpdmcyZDhlRkV1QWtFbGtmamdNVlhfU2pGY0dlMzhJTjdHaWlWN3BKX0VDUGc3bllpdk85X0NZdG56cnpXaG55aWFDU2xaY09zSVhfSW5DVG9RbUZwT2FyYlpCem9QbFY1R3RVVVJjZnJGOXc5VWlnSXd4TlNhdXZIdzM2eExwRzZRWG82UFZkdzlpUEg4SWZBQmpDemhDLU9HQ2gxWl93N3N1X1FMME9kYk0xR09UUW82MNIB_gFBVV95cUxQcGoxd2Q5QjBjTlVKTkJLazhZbnhrdlRBMHNjekpNMk9GclJ6Mkx0TUxsV05rUUpkYlNJNjl6NGwzQXoxZF9FSGRYTVNPSERVUU1oLVJCZi1NTVdZUm1rbkZTVjJSRWhfRmNMOFZXTnlmQkFxSzhvVFJZNkNPVkNDeWQtNFdYWmRLVW11Tl9fMXFDSXdoMk1ud3RyU3pvaGg1R0RoeDdmeGgwSHRzRFp4bkMwNGpwVzA1Z2hObmY1UTg3TFVTWk9wMVczOU0tUWVaSUNqSEktdmtpdUxBQmw3MUw2VEsycnJJdWM1QXVseDdJWHh6SFpQRzRra09idw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOVF5U1E4bHZKQml2cGd0Mm9GU3VuazhHZUlURm8xQzlBZE1OeE5EMjlvNDI5OTZocndPWVRxY3A1czhUaXFpdmcyZDhlRkV1QWtFbGtmamdNVlhfU2pGY0dlMzhJTjdHaWlWN3BKX0VDUGc3bllpdk85X0NZdG56cnpXaG55aWFDU2xaY09zSVhfSW5DVG9RbUZwT2FyYlpCem9QbFY1R3RVVVJjZnJGOXc5VWlnSXd4TlNhdXZIdzM2eExwRzZRWG82UFZkdzlpUEg4SWZBQmpDemhDLU9HQ2gxWl93N3N1X1FMME9kYk0xR09UUW82MA?oc=5",
       "medio": "El Tiempo",
       "fecha": "2026-11-19T08:00:00.000Z",
       "imagen": "",

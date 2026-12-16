@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-16T03:23:31.305Z",
+  "actualizado": "2026-12-16T14:42:10.018Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "¿Qué pasó con auditoría en la SAE sobre manejo de bienes incautados?",
+      "resumen": "Varios parlamentarios convocarán a la cúpula de la Sociedad de Activos Especiales (SAE). El objetivo es conocer las conclusiones de la auditoría que el actual Gobierno anunció sobre el manejo de los b ...",
+      "link": "https://www.elnuevosiglo.com.co/record/que-paso-con-auditoria-en-la-sae-sobre-manejo-de-bienes-incautados",
+      "medio": "El Nuevo Siglo",
+      "fecha": "2026-12-14T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ISxn8HGD1sj8rU8u-aN5vg&pid=News",
+      "tema": "Sociedad de Activos Especiales subasta"
+    },
     {
       "titulo": "La SAE recupera dos inmuebles en Bogotá y Sesquilé: por qué es clave y qué viene para ellos",
       "resumen": "Dos predios bajo custodia del Estado volvieron a la SAE en las ciudades. ¿Por qué recuperarlos es clave y qué pasará con ellos?",
@@ -9,7 +18,7 @@
       "medio": "El Tiempo",
       "fecha": "2026-12-14T00:15:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.cdTdNwGmgMlhtj6sOonzwQ&pid=News",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "Desde $ 100 mil, SAE arrienda casas, apartamentos, lotes, locales y garajes para diciembre de 2026: tiene inmuebles en numerosas regiones de Colombia - RED+ Noticias",
@@ -273,19 +282,19 @@
       "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     },
     {
-      "titulo": "Así fue el saqueo a la SAE en el gobierno Petro. Crearon Activos por Colombia para apropiarse de cerca de $6.000 millones - Revista Semana",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM0hkMV9FUHJmVWgwLWlDUGp2OTBwZ1hVWDF6WVI4a0RLWHRJNUxVLWg4djJ4LXRHUlNzd1gweFI1b0o4Z2hya0wzSjhJREZZRTJOcGoxbGxsNWgwVWREM0VOblozc0hFTlVhZU4yVXJSSHBoS0xQcUUyUmNqR3JSb3RtcEREM2Eta3FqQkFfd3I1VGJJOXpNR0JoTG",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM0hkMV9FUHJmVWgwLWlDUGp2OTBwZ1hVWDF6WVI4a0RLWHRJNUxVLWg4djJ4LXRHUlNzd1gweFI1b0o4Z2hya0wzSjhJREZZRTJOcGoxbGxsNWgwVWREM0VOblozc0hFTlVhZU4yVXJSSHBoS0xQcUUyUmNqR3JSb3RtcEREM2Eta3FqQkFfd3I1VGJJOXpNR0JoTG15dl9taG1OcVljTWltSjN4cWJUVG5VcVFzRnpjU0ZSMnJkb1RrRjlnYi1JSzdSNkxtTjZCQk0tMmpuSjdZeElLWUF6VFltVGZyN3FySXd1ZjJ1NkZFRmNQclFjdA?oc=5",
-      "medio": "Revista Semana",
+      "titulo": "Precontratos de arriendo, gastos disparados y $6.000 millones en la mira: así sería el desvío investigado en la SAE - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcGlDbnU1YlZpNlJaMy1TWU04M05wNGlEYkJGc2tBS0JRM1liUGJDVDlCR3FIZE5WdFlYSXYwamM2M0RxSExjNWV6c0NXTzBXRmpZTXRDaHdIcmtYQmQ2eDlWMC1zWi1LaUNVTkd6ZVJxbUVHUzAzdnNEV2pudnNLOHlRaEZSUjc1bnB6dndNQlNCbUZUREpkbHl4Ym",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcGlDbnU1YlZpNlJaMy1TWU04M05wNGlEYkJGc2tBS0JRM1liUGJDVDlCR3FIZE5WdFlYSXYwamM2M0RxSExjNWV6c0NXTzBXRmpZTXRDaHdIcmtYQmQ2eDlWMC1zWi1LaUNVTkd6ZVJxbUVHUzAzdnNEV2pudnNLOHlRaEZSUjc1bnB6dndNQlNCbUZUREpkbHl4YmlQTkI4N0gxNTlpWENpUHlHanRDTHQtdERiN1RwUjdGakpaUGdUZEprU2Q3RGVSNy1Xd0gtY1p4ZFlDbGQ5cWRMaGlSMUR4R2lnRVJqZlFUV9IBhwJBVV95cUxQWTh2enhNQThKOWJ5Y2RTMlhXbVpxbXU2SEI1SThIaFhzTzhsTC1xdndfallGa3MwREVMdWtjT0tadUZRb3ZZdWZqUXdrYW03WEt2QkxMMnVfVGtTOFdtQk5VX2xPZHI1cjREa0V2YzB0dk1iamhKbnlDN2tHVk5sbDZ6SWpaVWtjN0U1SjVOY05oN3dlX0JJWExYb2wzb2ZBd3dhQlhIVFdGazl5ZXhyay1sQzYzSlAyRHgyWmstV2U3elFwTjRpUmVtYVR1aVhXeHFoN09xWTUxMDdhaV80UHhlZ0dhTjhEakNNc2VQa3hBZmlLYjV1aXVZUmgwSjM4cTZ4cFVqTQ?oc=5",
+      "medio": "Infobae",
       "fecha": "2026-11-28T08:00:00.000Z",
       "imagen": "",
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "Precontratos de arriendo, gastos disparados y $6.000 millones en la mira: así sería el desvío investigado en la SAE - Infobae",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcGlDbnU1YlZpNlJaMy1TWU04M05wNGlEYkJGc2tBS0JRM1liUGJDVDlCR3FIZE5WdFlYSXYwamM2M0RxSExjNWV6c0NXTzBXRmpZTXRDaHdIcmtYQmQ2eDlWMC1zWi1LaUNVTkd6ZVJxbUVHUzAzdnNEV2pudnNLOHlRaEZSUjc1bnB6dndNQlNCbUZUREpkbHl4Ym",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcGlDbnU1YlZpNlJaMy1TWU04M05wNGlEYkJGc2tBS0JRM1liUGJDVDlCR3FIZE5WdFlYSXYwamM2M0RxSExjNWV6c0NXTzBXRmpZTXRDaHdIcmtYQmQ2eDlWMC1zWi1LaUNVTkd6ZVJxbUVHUzAzdnNEV2pudnNLOHlRaEZSUjc1bnB6dndNQlNCbUZUREpkbHl4YmlQTkI4N0gxNTlpWENpUHlHanRDTHQtdERiN1RwUjdGakpaUGdUZEprU2Q3RGVSNy1Xd0gtY1p4ZFlDbGQ5cWRMaGlSMUR4R2lnRVJqZlFUV9IBhwJBVV95cUxQWTh2enhNQThKOWJ5Y2RTMlhXbVpxbXU2SEI1SThIaFhzTzhsTC1xdndfallGa3MwREVMdWtjT0tadUZRb3ZZdWZqUXdrYW03WEt2QkxMMnVfVGtTOFdtQk5VX2xPZHI1cjREa0V2YzB0dk1iamhKbnlDN2tHVk5sbDZ6SWpaVWtjN0U1SjVOY05oN3dlX0JJWExYb2wzb2ZBd3dhQlhIVFdGazl5ZXhyay1sQzYzSlAyRHgyWmstV2U3elFwTjRpUmVtYVR1aVhXeHFoN09xWTUxMDdhaV80UHhlZ0dhTjhEakNNc2VQa3hBZmlLYjV1aXVZUmgwSjM4cTZ4cFVqTQ?oc=5",
-      "medio": "Infobae",
+      "titulo": "Así fue el saqueo a la SAE en el gobierno Petro. Crearon Activos por Colombia para apropiarse de cerca de $6.000 millones - Revista Semana",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM0hkMV9FUHJmVWgwLWlDUGp2OTBwZ1hVWDF6WVI4a0RLWHRJNUxVLWg4djJ4LXRHUlNzd1gweFI1b0o4Z2hya0wzSjhJREZZRTJOcGoxbGxsNWgwVWREM0VOblozc0hFTlVhZU4yVXJSSHBoS0xQcUUyUmNqR3JSb3RtcEREM2Eta3FqQkFfd3I1VGJJOXpNR0JoTG",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM0hkMV9FUHJmVWgwLWlDUGp2OTBwZ1hVWDF6WVI4a0RLWHRJNUxVLWg4djJ4LXRHUlNzd1gweFI1b0o4Z2hya0wzSjhJREZZRTJOcGoxbGxsNWgwVWREM0VOblozc0hFTlVhZU4yVXJSSHBoS0xQcUUyUmNqR3JSb3RtcEREM2Eta3FqQkFfd3I1VGJJOXpNR0JoTG15dl9taG1OcVljTWltSjN4cWJUVG5VcVFzRnpjU0ZSMnJkb1RrRjlnYi1JSzdSNkxtTjZCQk0tMmpuSjdZeElLWUF6VFltVGZyN3FySXd1ZjJ1NkZFRmNQclFjdA?oc=5",
+      "medio": "Revista Semana",
       "fecha": "2026-11-28T08:00:00.000Z",
       "imagen": "",
       "tema": "SAE Antioquia inmuebles"
@@ -710,15 +719,6 @@
       "link": "https://www.msn.com/es-co/news/other/la-sae-ofrece-viviendas-e-inmuebles-comerciales-desde-20-millones-de-pesos-en-colombia-con-financiación-de-hasta-el-90-a-través-del-fna/ar-AA2hdu0D",
       "medio": "El Tiempo on MSN",
       "fecha": "2026-11-11T06:26:11.000Z",
-      "imagen": "",
-      "tema": "SAE FNA remate inmuebles"
-    },
-    {
-      "titulo": "SAE vende inmuebles desde $23 millones en Colombia: así puede comprarlos con el FNA",
-      "resumen": "La SAE ofrece inmuebles desde $23 millones en Colombia. Vea cómo consultar las propiedades disponibles y solicitar financiación con el FNA.",
-      "link": "https://www.noticiasrcn.com/economia/sae-vende-inmuebles-desde-23-millones-financiacion-con-fna-1080855",
-      "medio": "Noticias RCN",
-      "fecha": "2026-11-10T23:48:00.000Z",
       "imagen": "",
       "tema": "SAE FNA remate inmuebles"
     }

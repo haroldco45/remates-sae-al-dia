@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-16T14:42:10.018Z",
+  "actualizado": "2026-12-16T22:28:11.323Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "SAE asumió la administración de cinco activos en Antioquia, entre ellos un parqueadero, una droguería y una discoteca",
+      "resumen": "Se trata de una sociedad del sector litográfico en Medellín, una droguería en Abejorral, un parqueadero con lavadero de vehículos en Rionegro y una unidad funcional en Sonsón. Esta última está ...",
+      "link": "https://www.lafm.com.co/sociedad/sae-activos-antioquia-parqueadero-discoteca-420459",
+      "medio": "La FM",
+      "fecha": "2026-12-16T04:43:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ptaMw_MBsXHKXkXIHmp2lQ&pid=News",
+      "tema": "SAE bienes extinción de dominio venta"
+    },
     {
       "titulo": "¿Qué pasó con auditoría en la SAE sobre manejo de bienes incautados?",
       "resumen": "Varios parlamentarios convocarán a la cúpula de la Sociedad de Activos Especiales (SAE). El objetivo es conocer las conclusiones de la auditoría que el actual Gobierno anunció sobre el manejo de los b ...",
@@ -18,7 +27,7 @@
       "medio": "El Tiempo",
       "fecha": "2026-12-14T00:15:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.cdTdNwGmgMlhtj6sOonzwQ&pid=News",
-      "tema": "SAE Antioquia inmuebles"
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "Desde $ 100 mil, SAE arrienda casas, apartamentos, lotes, locales y garajes para diciembre de 2026: tiene inmuebles en numerosas regiones de Colombia - RED+ Noticias",
@@ -139,11 +148,11 @@
     },
     {
       "titulo": "A la cárcel supuestos extorsionistas que se hacían pasar como funcionarios de la SAE",
-      "resumen": "De acuerdo con las autoridades, estas personas hacían parte de \"Los Pernía\", señalados de utilizar el nombre y la imagen de la entidad para intimidar a ciudadanos y exigirles dinero a cambio de detene ...",
-      "link": "https://www.msn.com/es-co/noticias/nacional/a-la-c%C3%A1rcel-supuestos-extorsionistas-que-se-hac%C3%ADan-pasar-como-funcionarios-de-la-sae/ar-AA2iRPOq",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-04T03:58:41.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.sUeHoM3nUJcmcBZeY-GMCw&pid=News",
+      "resumen": "De acuerdo con las autoridades, estas personas hacían parte de \"Los Pernía\", señalados de utilizar el nombre y la imagen de la entidad para intimidar ...",
+      "link": "https://www.elespectador.com/judicial/a-la-carcel-supuestos-extorsionistas-que-se-hacian-pasar-como-funcionarios-de-la-sae/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-04T03:57:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ajVu4CPEWokW0vVxnKgNdw&pid=News",
       "tema": "SAE estafa falsos funcionarios"
     },
     {
@@ -183,15 +192,6 @@
       "tema": "SAE estafa falsos funcionarios"
     },
     {
-      "titulo": "‘Los Pernía’: La historia de los falsos funcionarios de la SAE que se robaron con engaños hasta $35 millones",
-      "resumen": "Los detenidos se hacían pasar por funcionarios, utilizaban falsas órdenes de desalojo y exigían millones para frenar procedimientos.",
-      "link": "https://www.msn.com/es-co/noticias/otras/los-pern%C3%ADa-la-historia-de-los-falsos-funcionarios-de-la-sae-que-se-robaron-con-enga%C3%B1os-hasta-35-millones/ar-AA2iNrTz",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-03T07:25:25.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.0dcK22GAPjlV1eszFhh-rA&pid=News",
-      "tema": "SAE estafa falsos funcionarios"
-    },
-    {
       "titulo": "Cayó banda de falsos funcionarios de la SAE en Colombia",
       "resumen": "Cinco falsos funcionarios de la SAE fueron enviados a la cárcel. Pedían entre 5 y 35 millones de pesos, a cambio de frenar desalojos de bienes de la mafia.",
       "link": "https://www.diariodelsur.com.co/noticias/cayo-banda-de-falsos-funcionarios-de-la-sae-en-colombia-2",
@@ -207,6 +207,15 @@
       "medio": "Semana on MSN",
       "fecha": "2026-12-03T04:28:53.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.FuQ3OgEgbZ3MBnNl8ZEnaQ&pid=News",
+      "tema": "SAE estafa falsos funcionarios"
+    },
+    {
+      "titulo": "‘Los Pernía’: La historia de los falsos funcionarios de la SAE que se robaron con engaños hasta $35 millones ‘Los Pernía’: La historia de los falsos funcionarios de ...",
+      "resumen": "Los detenidos se hacían pasar por funcionarios, utilizaban falsas órdenes de desalojo y exigían millones para frenar procedimientos.",
+      "link": "https://www.eltiempo.com/justicia/delitos/los-pernia-la-historia-de-los-falsos-funcionarios-de-la-sae-que-se-robaron-con-enganos-hasta-35-millones-3606612",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-03T02:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.L3X_j1G3Ya9xQHZkMKuspA&pid=News",
       "tema": "SAE estafa falsos funcionarios"
     },
     {
@@ -482,7 +491,7 @@
     {
       "titulo": "Casas, locales, bodegas y lotes con descuentos de hasta el 40 %: así puede comprar bienes administrados por la SAE - El Tiempo",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOVF5U1E4bHZKQml2cGd0Mm9GU3VuazhHZUlURm8xQzlBZE1OeE5EMjlvNDI5OTZocndPWVRxY3A1czhUaXFpdmcyZDhlRkV1QWtFbGtmamdNVlhfU2pGY0dlMzhJTjdHaWlWN3BKX0VDUGc3bllpdk85X0NZdG56cnpXaG55aWFDU2xaY09zSVhfSW5DVG9RbUZwT2",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOVF5U1E4bHZKQml2cGd0Mm9GU3VuazhHZUlURm8xQzlBZE1OeE5EMjlvNDI5OTZocndPWVRxY3A1czhUaXFpdmcyZDhlRkV1QWtFbGtmamdNVlhfU2pGY0dlMzhJTjdHaWlWN3BKX0VDUGc3bllpdk85X0NZdG56cnpXaG55aWFDU2xaY09zSVhfSW5DVG9RbUZwT2FyYlpCem9QbFY1R3RVVVJjZnJGOXc5VWlnSXd4TlNhdXZIdzM2eExwRzZRWG82UFZkdzlpUEg4SWZBQmpDemhDLU9HQ2gxWl93N3N1X1FMME9kYk0xR09UUW82MA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOVF5U1E4bHZKQml2cGd0Mm9GU3VuazhHZUlURm8xQzlBZE1OeE5EMjlvNDI5OTZocndPWVRxY3A1czhUaXFpdmcyZDhlRkV1QWtFbGtmamdNVlhfU2pGY0dlMzhJTjdHaWlWN3BKX0VDUGc3bllpdk85X0NZdG56cnpXaG55aWFDU2xaY09zSVhfSW5DVG9RbUZwT2FyYlpCem9QbFY1R3RVVVJjZnJGOXc5VWlnSXd4TlNhdXZIdzM2eExwRzZRWG82UFZkdzlpUEg4SWZBQmpDemhDLU9HQ2gxWl93N3N1X1FMME9kYk0xR09UUW82MNIB_gFBVV95cUxQcGoxd2Q5QjBjTlVKTkJLazhZbnhrdlRBMHNjekpNMk9GclJ6Mkx0TUxsV05rUUpkYlNJNjl6NGwzQXoxZF9FSGRYTVNPSERVUU1oLVJCZi1NTVdZUm1rbkZTVjJSRWhfRmNMOFZXTnlmQkFxSzhvVFJZNkNPVkNDeWQtNFdYWmRLVW11Tl9fMXFDSXdoMk1ud3RyU3pvaGg1R0RoeDdmeGgwSHRzRFp4bkMwNGpwVzA1Z2hObmY1UTg3TFVTWk9wMVczOU0tUWVaSUNqSEktdmtpdUxBQmw3MUw2VEsycnJJdWM1QXVseDdJWHh6SFpQRzRra09idw?oc=5",
       "medio": "El Tiempo",
       "fecha": "2026-11-19T08:00:00.000Z",
       "imagen": "",
@@ -710,15 +719,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZ1JUYndWWVh5dzRReFhjaFhNSzlfbERMVm1UWnhnWFM5bHFrcVVYeEVQYVdkMUxJUWVUcGNMWTlYS0JXb3ZIZXRIeEN0U1VXS20xSllFZG9XR09NVmJjTHloRnRZcm9vNGNheWhLZlJ2Y1BoRWM1SjhYaFRxM3JYVWo5cXNxOEhhYXRyODNPMVpySk5iZ1BIQ0xmSlVoWXo5NTNkcDhXak4zWjZ3bFBrcFNLNW15YThGOEVpT3BaOC1JLVZZc1A1WF9hVHhaS3U1U0F2ZDdTSHVDd242TEE1RmRTNlp5RnVYd1NKNHRVSTR0SVRVZFlEdWRYMFYydDI0TF8tbWNpejJxUkxzZ3g2aTJWM3JnT0hRcjN4OTBhTHkwc03SAagCQVVfeXFMT1dqTmlzMENuWXBoaXZLV0ZHYi1LSDVCR2dlWTZOeENDckRaM1o1dEIxUlRKbjNpQ2kyZFdIQ3pWLTBQTHJENWtTZUxVYXljTmJMeHBMZE1WbXV2d2dCdmdGWFlnNUU3T1pWZE9TaU15VXhLdDBDQmwzWE9PR09KM2p2ZDQtSVlCd1VkNG1QNFBMZmpwVU43dnBmUHQzZTJ0djNSU3RQWU9OdzVVOUUwa0V1bTFDOHpqZXJDNjR4QlBvcURrN3FLcGhkQjRWby1veWhyeG5jM0g1TzJLLUJoX1RPc3ZQcmZBV1RwQkE1b0d0Wk0ydl9qSjhOZnlaMGxMODR0R3ZkMmoyeFVMTXJub2pUZENEZVdNYVZ3YVh6R2Z3VkpBY29Fd1I?oc=5",
       "medio": "El Tiempo",
       "fecha": "2026-11-11T08:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE FNA remate inmuebles"
-    },
-    {
-      "titulo": "La SAE ofrece viviendas e inmuebles comerciales desde 20 millones de pesos en Colombia, con financiación de hasta el 90 % a través del FNA",
-      "resumen": "El portafolio disponible abarca desde casas y apartamentos hasta bodegas, fincas, locales, consultorios y parqueaderos.",
-      "link": "https://www.msn.com/es-co/news/other/la-sae-ofrece-viviendas-e-inmuebles-comerciales-desde-20-millones-de-pesos-en-colombia-con-financiación-de-hasta-el-90-a-través-del-fna/ar-AA2hdu0D",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-11-11T06:26:11.000Z",
       "imagen": "",
       "tema": "SAE FNA remate inmuebles"
     }

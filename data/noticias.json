@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T15:56:41.870Z",
+  "actualizado": "2026-12-17T20:17:12.791Z",
   "total": 80,
   "noticias": [
     {
@@ -157,11 +157,11 @@
     },
     {
       "titulo": "A la cárcel supuestos extorsionistas que se hacían pasar como funcionarios de la SAE",
-      "resumen": "De acuerdo con las autoridades, estas personas hacían parte de \"Los Pernía\", señalados de utilizar el nombre y la imagen de la entidad para intimidar a ciudadanos y exigirles dinero a cambio de detene ...",
-      "link": "https://www.msn.com/es-co/noticias/nacional/a-la-c%C3%A1rcel-supuestos-extorsionistas-que-se-hac%C3%ADan-pasar-como-funcionarios-de-la-sae/ar-AA2iRPOq",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-04T03:58:41.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.sUeHoM3nUJcmcBZeY-GMCw&pid=News",
+      "resumen": "De acuerdo con las autoridades, estas personas hacían parte de \"Los Pernía\", señalados de utilizar el nombre y la imagen de la entidad para intimidar ...",
+      "link": "https://www.elespectador.com/judicial/a-la-carcel-supuestos-extorsionistas-que-se-hacian-pasar-como-funcionarios-de-la-sae/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-04T03:57:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ajVu4CPEWokW0vVxnKgNdw&pid=News",
       "tema": "SAE estafa falsos funcionarios"
     },
     {
@@ -201,15 +201,6 @@
       "tema": "SAE estafa falsos funcionarios"
     },
     {
-      "titulo": "‘Los Pernía’: La historia de los falsos funcionarios de la SAE que se robaron con engaños hasta $35 millones",
-      "resumen": "Los detenidos se hacían pasar por funcionarios, utilizaban falsas órdenes de desalojo y exigían millones para frenar procedimientos.",
-      "link": "https://www.msn.com/es-co/noticias/otras/los-pern%C3%ADa-la-historia-de-los-falsos-funcionarios-de-la-sae-que-se-robaron-con-enga%C3%B1os-hasta-35-millones/ar-AA2iNrTz",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-03T07:25:25.000Z",
-      "imagen": "",
-      "tema": "SAE estafa falsos funcionarios"
-    },
-    {
       "titulo": "Cayó banda de falsos funcionarios de la SAE en Colombia",
       "resumen": "Cinco falsos funcionarios de la SAE fueron enviados a la cárcel. Pedían entre 5 y 35 millones de pesos, a cambio de frenar desalojos de bienes de la mafia.",
       "link": "https://www.diariodelsur.com.co/noticias/cayo-banda-de-falsos-funcionarios-de-la-sae-en-colombia-2",
@@ -224,6 +215,15 @@
       "link": "https://www.msn.com/es-co/noticias/nacional/cay%C3%B3-banda-de-falsos-funcionarios-de-la-sae-ped%C3%ADan-dinero-a-cambio-de-no-detener-desalojos-de-los-bienes-de-la-mafia/ar-AA2iMVuj",
       "medio": "Semana on MSN",
       "fecha": "2026-12-03T04:28:53.000Z",
+      "imagen": "",
+      "tema": "SAE estafa falsos funcionarios"
+    },
+    {
+      "titulo": "‘Los Pernía’: La historia de los falsos funcionarios de la SAE que se robaron con engaños hasta $35 millones ‘Los Pernía’: La historia de los falsos funcionarios de ...",
+      "resumen": "Los detenidos se hacían pasar por funcionarios, utilizaban falsas órdenes de desalojo y exigían millones para frenar procedimientos.",
+      "link": "https://www.eltiempo.com/justicia/delitos/los-pernia-la-historia-de-los-falsos-funcionarios-de-la-sae-que-se-robaron-con-enganos-hasta-35-millones-3606612",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-03T02:25:00.000Z",
       "imagen": "",
       "tema": "SAE estafa falsos funcionarios"
     },
@@ -660,20 +660,20 @@
       "tema": "SAE bienes extinción de dominio venta"
     },
     {
-      "titulo": "FNA da alternativa con cesantías para que ciudadanos puedan comprar vivienda con importante financiación",
-      "resumen": "El Fondo Nacional del Ahorro (FNA) promueve el traslado de estos recursos a la entidad para facilitar la adquisición de vivienda.",
-      "link": "https://www.msn.com/es-co/noticias/otras/fna-da-alternativa-con-cesant%C3%ADas-para-que-ciudadanos-puedan-comprar-vivienda-con-importante-financiaci%C3%B3n/ar-AA2hjmNa",
-      "medio": "Valora Analitik on MSN",
-      "fecha": "2026-11-12T13:00:00.000Z",
-      "imagen": "",
-      "tema": "FNA vivienda tasas"
-    },
-    {
       "titulo": "Hasta el 90 % de financiación para vivienda: así puede acceder con el FNA",
       "resumen": "El Fondo Nacional del Ahorro ofrece financiación de hasta el 90 % del valor comercial de una vivienda y beneficios para quienes trasladan sus cesantías.",
       "link": "https://www.pulzo.com/economia/fna-como-usar-cesantias-para-comprar-vivienda-propia-PP5355294",
       "medio": "Pulzo",
       "fecha": "2026-11-12T09:38:00.000Z",
+      "imagen": "",
+      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
+    },
+    {
+      "titulo": "FNA da alternativa con cesantías para que ciudadanos puedan comprar vivienda con importante financiación - Valora Analitik",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY3E1SnRteGZfS3pKU2otSUNROWRpUzloUG92ampsV2hHMGtMMzdpTU54cWZ1WmJ5ZkMxY3hybWlFZ3FIMVVLdWx3NXk4YVZGMTRVTnRlZ0tCYzR5VjFfeFJMc1d3RzF4WTdhdl9rMF80dDgzSWdWRWRSUjcwVWNsejBSc2tGZ0hYa3dLOVBteUU5TGpsMXJISTAxMG",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY3E1SnRteGZfS3pKU2otSUNROWRpUzloUG92ampsV2hHMGtMMzdpTU54cWZ1WmJ5ZkMxY3hybWlFZ3FIMVVLdWx3NXk4YVZGMTRVTnRlZ0tCYzR5VjFfeFJMc1d3RzF4WTdhdl9rMF80dDgzSWdWRWRSUjcwVWNsejBSc2tGZ0hYa3dLOVBteUU5TGpsMXJISTAxMGEtMVgzZkFzUHhyWnZXZUYwNXdUdUlGUkY4RU45b0FyTTZFRzMxaFFuampTcmhUdDFGeEJ6N0HSAdcBQVVfeXFMTjVocGdtNEU4UFh4eE52TTNPX3NLMzBreWRUamFjNmZFMk01WjFkTHM1Vmx2MFJzVjBvSGJ4YnQ0aGNIaGthVTNNa293M0dvX0Rfcm9GTTFwdGUwQlFXbmQ3RFZseTVzV0twYXBDMzlmUVQ4QUI0UmFpQ2plX1JvRFluTGREdUVVa0h3YnhjeG9aaktNRjZpVUNPamFhY29URS1QVDBwV0p5ajlCN3ZLM1BGR0dsWXllSVk5Q3NUQmVZSnB0dmdUQ2NkdXlrM3RvVjRGTnFsWEU?oc=5",
+      "medio": "Valora Analitik",
+      "fecha": "2026-11-12T08:00:00.000Z",
       "imagen": "",
       "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     },

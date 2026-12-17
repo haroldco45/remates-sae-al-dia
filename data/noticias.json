@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-17T09:08:49.332Z",
+  "actualizado": "2026-12-17T15:56:41.870Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "La cruzada de la SAE en búsqueda de inversionistas de talla mundial para los bienes que fueron de la mafia",
+      "resumen": "La entidad dejó de esperar compradores y salió a buscarlos. Universal Music, Obersi y Grupo Vélez se han interesado.",
+      "link": "https://www.eltiempo.com/justicia/investigacion/la-cruzada-de-la-sae-en-busqueda-de-inversionistas-de-talla-mundial-para-los-bienes-que-fueron-de-la-mafia-3609891",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-16T19:02:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.5JRa_MVicqYFQsTisUk_og&pid=News",
+      "tema": "SAE inmuebles venta"
+    },
     {
       "titulo": "SAE asumió la administración de cinco activos en Antioquia, entre ellos un parqueadero, una droguería y una discoteca",
       "resumen": "Se trata de una sociedad del sector litográfico en Medellín, una droguería en Abejorral, un parqueadero con lavadero de vehículos en Rionegro y una unidad funcional en Sonsón. Esta última está ...",
@@ -18,7 +27,7 @@
       "medio": "El Nuevo Siglo",
       "fecha": "2026-12-14T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ISxn8HGD1sj8rU8u-aN5vg&pid=News",
-      "tema": "Sociedad de Activos Especiales subasta"
+      "tema": "SAE bienes extinción de dominio venta"
     },
     {
       "titulo": "La SAE recupera dos inmuebles en Bogotá y Sesquilé: por qué es clave y qué viene para ellos",
@@ -197,7 +206,7 @@
       "link": "https://www.msn.com/es-co/noticias/otras/los-pern%C3%ADa-la-historia-de-los-falsos-funcionarios-de-la-sae-que-se-robaron-con-enga%C3%B1os-hasta-35-millones/ar-AA2iNrTz",
       "medio": "El Tiempo on MSN",
       "fecha": "2026-12-03T07:25:25.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.0dcK22GAPjlV1eszFhh-rA&pid=News",
+      "imagen": "",
       "tema": "SAE estafa falsos funcionarios"
     },
     {
@@ -206,7 +215,7 @@
       "link": "https://www.diariodelsur.com.co/noticias/cayo-banda-de-falsos-funcionarios-de-la-sae-en-colombia-2",
       "medio": "Diario del Sur",
       "fecha": "2026-12-03T06:37:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.d1KY7fh5YqTsD5EkMHJgyA&pid=News",
+      "imagen": "",
       "tema": "SAE estafa falsos funcionarios"
     },
     {
@@ -215,7 +224,7 @@
       "link": "https://www.msn.com/es-co/noticias/nacional/cay%C3%B3-banda-de-falsos-funcionarios-de-la-sae-ped%C3%ADan-dinero-a-cambio-de-no-detener-desalojos-de-los-bienes-de-la-mafia/ar-AA2iMVuj",
       "medio": "Semana on MSN",
       "fecha": "2026-12-03T04:28:53.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.FuQ3OgEgbZ3MBnNl8ZEnaQ&pid=News",
+      "imagen": "",
       "tema": "SAE estafa falsos funcionarios"
     },
     {
@@ -255,11 +264,11 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "SAE abre venta de 170 inmuebles en siete departamentos del Caribe desde Barranquilla",
-      "resumen": "La oferta incluye inmuebles con valores de referencia desde $32 millones en locales comerciales, casas desde $40 millones y garajes desde $42 millones.",
-      "link": "https://www.bluradio.com/regiones/caribe/sae-abre-venta-de-170-inmuebles-en-siete-departamentos-del-caribe-desde-barranquilla-rg10",
+      "titulo": "SAE abre venta de 170 inmuebles en siete departamentos del Caribe desde Barranquilla - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0ZpWEJQSkwtbFFOei1Xdk5XNlF2a1RyeDhtMHNqY0Rrc2xPNVJILTZjc3RYOFVsMUplaUFUc1FDRl9hNWhPb0dNVnBRWThIbmY5Um1xcEt0aVQxM1ZTdTI2WVlYY1NxeUZrSDRQanZKV0o0bnZpRG1FTUNlc2NMWEJKV1M5cXhpaHdVUDAzVWhSS1A5Y3hwamQ2QU",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0ZpWEJQSkwtbFFOei1Xdk5XNlF2a1RyeDhtMHNqY0Rrc2xPNVJILTZjc3RYOFVsMUplaUFUc1FDRl9hNWhPb0dNVnBRWThIbmY5Um1xcEt0aVQxM1ZTdTI2WVlYY1NxeUZrSDRQanZKV0o0bnZpRG1FTUNlc2NMWEJKV1M5cXhpaHdVUDAzVWhSS1A5Y3hwamQ2QUQxRDVLbjVHaHdkb2dxWnlGRjFtbS1pYll2a1Fnc3VBT3FJaGZQbW43bUZTcG130gHXAUFVX3lxTE9NeVluQ0Z6Ym1WbFF2TjNUTGxIV3R5d0lySUtqQkZ0VGhON1h5b253ODh4c0lzSUdVQjdLUHpmTGgtYmxNdTYxbjlQdng0eWJiQTBIZ1BrRE45cUpfZDFlRnpKMFJqdFk5Wmd2d1Y4dEZ4Rm41dDZCVWNqd1g5dkh1Rk5rOWNIc0V1aXM2NGMyZXpGdW5DV0NOc1gydWttRURLbkdROVY1Q0VLYm5WVm9zeTlJQi1rUHJQWGM4QlJzMUVJZEdaR21kX0ZMb0pyMjZWZVZlMVM0?oc=5",
       "medio": "Blu Radio",
-      "fecha": "2026-11-30T14:37:00.000Z",
+      "fecha": "2026-11-30T22:37:22.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"
     },
@@ -712,15 +721,6 @@
       "fecha": "2026-11-11T10:21:00.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "SAE ofrece viviendas e inmuebles comerciales desde 20 millones de pesos en Colombia, con financiación de hasta 90 por ciento a través del FNA - El Tiempo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxNZ1JUYndWWVh5dzRReFhjaFhNSzlfbERMVm1UWnhnWFM5bHFrcVVYeEVQYVdkMUxJUWVUcGNMWTlYS0JXb3ZIZXRIeEN0U1VXS20xSllFZG9XR09NVmJjTHloRnRZcm9vNGNheWhLZlJ2Y1BoRWM1SjhYaFRxM3JYVWo5cXNxOEhhYXRyODNPMVpySk5iZ1BIQ0xmSl",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZ1JUYndWWVh5dzRReFhjaFhNSzlfbERMVm1UWnhnWFM5bHFrcVVYeEVQYVdkMUxJUWVUcGNMWTlYS0JXb3ZIZXRIeEN0U1VXS20xSllFZG9XR09NVmJjTHloRnRZcm9vNGNheWhLZlJ2Y1BoRWM1SjhYaFRxM3JYVWo5cXNxOEhhYXRyODNPMVpySk5iZ1BIQ0xmSlVoWXo5NTNkcDhXak4zWjZ3bFBrcFNLNW15YThGOEVpT3BaOC1JLVZZc1A1WF9hVHhaS3U1U0F2ZDdTSHVDd242TEE1RmRTNlp5RnVYd1NKNHRVSTR0SVRVZFlEdWRYMFYydDI0TF8tbWNpejJxUkxzZ3g2aTJWM3JnT0hRcjN4OTBhTHkwc03SAagCQVVfeXFMT1dqTmlzMENuWXBoaXZLV0ZHYi1LSDVCR2dlWTZOeENDckRaM1o1dEIxUlRKbjNpQ2kyZFdIQ3pWLTBQTHJENWtTZUxVYXljTmJMeHBMZE1WbXV2d2dCdmdGWFlnNUU3T1pWZE9TaU15VXhLdDBDQmwzWE9PR09KM2p2ZDQtSVlCd1VkNG1QNFBMZmpwVU43dnBmUHQzZTJ0djNSU3RQWU9OdzVVOUUwa0V1bTFDOHpqZXJDNjR4QlBvcURrN3FLcGhkQjRWby1veWhyeG5jM0g1TzJLLUJoX1RPc3ZQcmZBV1RwQkE1b0d0Wk0ydl9qSjhOZnlaMGxMODR0R3ZkMmoyeFVMTXJub2pUZENEZVdNYVZ3YVh6R2Z3VkpBY29Fd1I?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-11T08:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE FNA remate inmuebles"
     }
   ]
 }

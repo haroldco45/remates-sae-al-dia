@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T03:36:16.929Z",
+  "actualizado": "2026-12-18T10:15:23.217Z",
   "total": 80,
   "noticias": [
     {
@@ -210,15 +210,6 @@
       "tema": "SAE estafa falsos funcionarios"
     },
     {
-      "titulo": "Cayó banda de falsos funcionarios de la SAE. Pedían dinero a cambio de detener desalojos de los bienes de la mafia - Revista Semana",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMkQ5cFhMbTdYd1ZfSENOdnNXSGhWMVpYTlZUMXJKU29iZlZFUkR1MlgxTUx2bkJHSTg2VlduNmQ1UGlsaU5WZTRDbS1RY2ZuWVZiT0VyUUNzQXBPeW9vWlB4T0dyM2ZHNERsUDloTDYwVjBuN2pSY2d0S1JuakxWN3hscjlndEdpNW9oeGs0UWNldEt0emVKUUZiWk",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMkQ5cFhMbTdYd1ZfSENOdnNXSGhWMVpYTlZUMXJKU29iZlZFUkR1MlgxTUx2bkJHSTg2VlduNmQ1UGlsaU5WZTRDbS1RY2ZuWVZiT0VyUUNzQXBPeW9vWlB4T0dyM2ZHNERsUDloTDYwVjBuN2pSY2d0S1JuakxWN3hscjlndEdpNW9oeGs0UWNldEt0emVKUUZiWklaOFFKSkRSMTR1X0xfdWMzYVQwXzJxS2dYZThreVFmSGhpR2JULUM2dW1OTGhyOEhuOWNucmRlTDBMYmJRUW1UdTNJMXpZTDZNSTdKU3NxQWRoRmZsazQ1VWc?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-03T08:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE estafa falsos funcionarios"
-    },
-    {
       "titulo": "‘Los Pernía’: La historia de los falsos funcionarios de la SAE que se robaron con engaños hasta $35 millones",
       "resumen": "Los detenidos se hacían pasar por funcionarios, utilizaban falsas órdenes de desalojo y exigían millones para frenar procedimientos.",
       "link": "https://www.msn.com/es-co/noticias/otras/los-pern%C3%ADa-la-historia-de-los-falsos-funcionarios-de-la-sae-que-se-robaron-con-enga%C3%B1os-hasta-35-millones/ar-AA2iNrTz",
@@ -242,6 +233,15 @@
       "link": "https://www.msn.com/es-co/noticias/nacional/cay%C3%B3-banda-de-falsos-funcionarios-de-la-sae-ped%C3%ADan-dinero-a-cambio-de-no-detener-desalojos-de-los-bienes-de-la-mafia/ar-AA2iMVuj",
       "medio": "Semana on MSN",
       "fecha": "2026-12-03T04:28:53.000Z",
+      "imagen": "",
+      "tema": "SAE estafa falsos funcionarios"
+    },
+    {
+      "titulo": "Cayó banda de falsos funcionarios de la SAE. Pedían dinero a cambio de detener desalojos de los bienes de la mafia",
+      "resumen": "Cinco personas que se hacían pasar por funcionarios de la SAE, para supuestamente frenar desalojos de los predios que le han sido decomisados a la mafia a cambio de millonarias transacciones, fueron ...",
+      "link": "https://www.msn.com/es-co/noticias/nacional/cay%C3%B3-banda-de-falsos-funcionarios-de-la-sae-ped%C3%ADan-dinero-a-cambio-de-detener-desalojos-de-los-bienes-de-la-mafia/ar-AA2iMVuj",
+      "medio": "MSN",
+      "fecha": "2026-12-03T04:28:00.000Z",
       "imagen": "",
       "tema": "SAE estafa falsos funcionarios"
     },
@@ -341,7 +341,7 @@
       "link": "https://www.diariodelsur.com.co/noticias/escandalo-en-la-sae-denuncian-presuntas-irregularidades-por-cerca-de-6-000-millones",
       "medio": "Diario del Sur",
       "fecha": "2026-11-28T04:47:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.bis2ug0wsLEX3R6Xuetzfw&pid=News",
+      "imagen": "",
       "tema": "SAE bienes extinción de dominio venta"
     },
     {
@@ -615,13 +615,13 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "Subastas de la SAE dejaron $1.967 millones más de lo esperado: así fue la venta de 44 inmuebles en tres meses - Portafolio.co",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpqSm44dmxPX1JIWGNWaFVuXzBSYXkzb3NuaEtkZ2pZckhuQ2ppUlZuWDFxQi1SMnEzWmViWXZGMVBBQm5rWmV2LTNiTjVjbjI2bzRYSGRjTV9TdHV2aHIzNkZuTVdNaFBsc0lwYkI1cVlyQlVmT3JKT1NNN0RLblZHUllpOThPZXhmeDNIbXE0Uy1Oa1k2WkRGQz",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpqSm44dmxPX1JIWGNWaFVuXzBSYXkzb3NuaEtkZ2pZckhuQ2ppUlZuWDFxQi1SMnEzWmViWXZGMVBBQm5rWmV2LTNiTjVjbjI2bzRYSGRjTV9TdHV2aHIzNkZuTVdNaFBsc0lwYkI1cVlyQlVmT3JKT1NNN0RLblZHUllpOThPZXhmeDNIbXE0Uy1Oa1k2WkRGQzBXcTNkRVZDX08ySEt1dEtfQklJRl8taUpNRkJWWktoVmNwOU01VEp1TzZ5bjFNSV9iMnF1R1FGZnhrNjNuYkJpTG8xeVIxS3pjdkNWTDhra2ljMNIB9AFBVV95cUxOSlk1TDR6OEVCTk5GTGQxWURzMkk3RkxkbEJNemdDNDh1YW5qYi1qZjJBeWlOS3lTMHROTDc0Uy1raGxMTGpyOTlKMURKaEUwRXl0dTFjV1ZvOHA5WmhFR0dEWFlKNElLMmJTNjlQa09aeHVScTFNYlpNM3l0dThMLV9zb2dZOENYV0dTU0lCNk5xclFva1E0MWpjZmF2eTBrbmI4alp1dER5Rzl1VUhXWUNmMjdmODhJMTE5TnpIWDdZcFhENjY3VGxTY0s2NXRFMk5wM0tCVXdDYXU4bnpyQXRFZUhTU2ttSVcxdE9OUUhnV0Jf?oc=5",
-      "medio": "Portafolio.co",
-      "fecha": "2026-11-15T08:00:00.000Z",
+      "titulo": "Subastas de la SAE dejaron $1.967 millones más de lo esperado: así fue la venta de 44 inmuebles en tres meses",
+      "resumen": "La Sociedad de Activos Especiales (SAE) recaudó $27.110 millones con la venta de 44 unidades inmobiliarias entre agosto y octubre de 2026, cerca de $1.967 millones más que el valor base con el que ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/subastas-de-la-sae-dejaron-1967-millones-m%C3%A1s-de-lo-esperado-as%C3%AD-fue-la-venta-de-44-inmuebles-en-tres-meses/ar-AA2htTr1",
+      "medio": "MSN",
+      "fecha": "2026-11-15T09:30:00.000Z",
       "imagen": "",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "Gobierno venderá bienes de la SAE, incluidos Ferraris, para pagar deuda - Emisora Nueva Época",

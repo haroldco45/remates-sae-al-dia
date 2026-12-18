@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T16:25:23.057Z",
+  "actualizado": "2026-12-18T20:42:19.568Z",
   "total": 80,
   "noticias": [
     {
@@ -18,7 +18,7 @@
       "medio": "El Tiempo",
       "fecha": "2026-12-16T19:02:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.5JRa_MVicqYFQsTisUk_og&pid=News",
-      "tema": "Sociedad de Activos Especiales subasta"
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "SAE asumió la administración de cinco activos en Antioquia, entre ellos un parqueadero, una droguería y una discoteca",
@@ -45,7 +45,7 @@
       "medio": "El Tiempo",
       "fecha": "2026-12-14T00:15:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.cdTdNwGmgMlhtj6sOonzwQ&pid=News",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "Desde $ 100 mil, SAE arrienda casas, apartamentos, lotes, locales y garajes para diciembre de 2026: tiene inmuebles en numerosas regiones de Colombia - RED+ Noticias",
@@ -390,15 +390,6 @@
       "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     },
     {
-      "titulo": "Subastas de fin de año de la Dian: carros, motos y una casa con piscina entre los bienes ofertados - Noticias Caracol",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMG9qVHlERHR6OExnVjkzaHk3UFZKNnJnRmlmZ0xtZ2pGTWoyclU3UEJsZUp6Vk5jNzVmLWJ4WENrYVBhRGw1M1R4aXdET1JXdldoRlpDbS01UUlsMkt2aWtuaUszSDNPRmdSSENLd213aUdFbTgydkRIMGZzOW1FWU96aU04aXZ3c0lLYmtJckRsWExLVUsxc1NHTV",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMG9qVHlERHR6OExnVjkzaHk3UFZKNnJnRmlmZ0xtZ2pGTWoyclU3UEJsZUp6Vk5jNzVmLWJ4WENrYVBhRGw1M1R4aXdET1JXdldoRlpDbS01UUlsMkt2aWtuaUszSDNPRmdSSENLd213aUdFbTgydkRIMGZzOW1FWU96aU04aXZ3c0lLYmtJckRsWExLVUsxc1NHTVdxdEtDUDJNMF9BM2NYSlc4LUpCU0ZraG9TSFM1a0FFdWF3SkJ2anZRNUprQTdGNDdPVUVITmNpWFFFQ05sd9IB5wFBVV95cUxNUVh2MXJ0aGFoZWxScTFDTUNhSXl2dmRUcjBSVTRQZm1uS1BaZW8wS2htWFBSdWlEOFFRcFlNcllvVUx6MUdYUC1vbDN4eEJ2aDVEdWZENGktV0VsNnZUcjcxaHlmNHNIc0NYUkIzWV9SN0c1dllsMTl2d0RNME11QXBJQUpqLURsbjJXOHByS1FuUHdfTmtHa0d0Q1h4amVzSG5yMnBwcS1KTmtpVllBUXZJOHVJa3NrdFdPMUMwYXFJZ0pEOWxMV0g1aE14Z050UHdiU2tqdGZyRzJEcDJyRTZRelNKVlk?oc=5",
-      "medio": "Noticias Caracol",
-      "fecha": "2026-11-26T00:06:33.000Z",
-      "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
       "titulo": "SAE adjudicó 24 inmuebles a la Alcaldía de Cali para familias damnificadas por el terremoto",
       "resumen": "La Sociedad de Activos Especiales (SAE) adjudicó 24 viviendas a la Alcaldía de Cali para que sean entregadas a familias afectadas por el terremoto del pasado 10 de agosto. La entrega fue formalizada m ...",
       "link": "https://www.msn.com/es-co/noticias/nacional/sae-adjudic%C3%B3-24-inmuebles-a-la-alcald%C3%ADa-de-cali-para-familias-damnificadas-por-el-terremoto/ar-AA2ieRXZ",
@@ -424,6 +415,15 @@
       "fecha": "2026-11-25T12:21:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ubNh-i0gI3FMJF_NxS-KwA&pid=News",
       "tema": "SAE inmuebles venta"
+    },
+    {
+      "titulo": "Subastas de fin de año de la Dian: carros, motos y una casa con piscina entre los bienes ofertados - Noticias Caracol",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMG9qVHlERHR6OExnVjkzaHk3UFZKNnJnRmlmZ0xtZ2pGTWoyclU3UEJsZUp6Vk5jNzVmLWJ4WENrYVBhRGw1M1R4aXdET1JXdldoRlpDbS01UUlsMkt2aWtuaUszSDNPRmdSSENLd213aUdFbTgydkRIMGZzOW1FWU96aU04aXZ3c0lLYmtJckRsWExLVUsxc1NHTV",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMG9qVHlERHR6OExnVjkzaHk3UFZKNnJnRmlmZ0xtZ2pGTWoyclU3UEJsZUp6Vk5jNzVmLWJ4WENrYVBhRGw1M1R4aXdET1JXdldoRlpDbS01UUlsMkt2aWtuaUszSDNPRmdSSENLd213aUdFbTgydkRIMGZzOW1FWU96aU04aXZ3c0lLYmtJckRsWExLVUsxc1NHTVdxdEtDUDJNMF9BM2NYSlc4LUpCU0ZraG9TSFM1a0FFdWF3SkJ2anZRNUprQTdGNDdPVUVITmNpWFFFQ05sd9IB5wFBVV95cUxNUVh2MXJ0aGFoZWxScTFDTUNhSXl2dmRUcjBSVTRQZm1uS1BaZW8wS2htWFBSdWlEOFFRcFlNcllvVUx6MUdYUC1vbDN4eEJ2aDVEdWZENGktV0VsNnZUcjcxaHlmNHNIc0NYUkIzWV9SN0c1dllsMTl2d0RNME11QXBJQUpqLURsbjJXOHByS1FuUHdfTmtHa0d0Q1h4amVzSG5yMnBwcS1KTmtpVllBUXZJOHVJa3NrdFdPMUMwYXFJZ0pEOWxMV0g1aE14Z050UHdiU2tqdGZyRzJEcDJyRTZRelNKVlk?oc=5",
+      "medio": "Noticias Caracol",
+      "fecha": "2026-11-25T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Sociedad de Activos Especiales subasta"
     },
     {
       "titulo": "La Sociedad de Activos Especiales entregó 24 inmuebles a la Alcaldía de Cali para las familias damnificadas por el terremoto",

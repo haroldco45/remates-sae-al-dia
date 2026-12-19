@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T00:07:33.006Z",
+  "actualizado": "2026-12-19T05:33:16.273Z",
   "total": 80,
   "noticias": [
     {
@@ -45,7 +45,7 @@
       "medio": "El Tiempo",
       "fecha": "2026-12-14T00:15:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.cdTdNwGmgMlhtj6sOonzwQ&pid=News",
-      "tema": "SAE Antioquia inmuebles"
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "Desde $ 100 mil, SAE arrienda casas, apartamentos, lotes, locales y garajes para diciembre de 2026: tiene inmuebles en numerosas regiones de Colombia - RED+ Noticias",
@@ -210,15 +210,6 @@
       "tema": "SAE estafa falsos funcionarios"
     },
     {
-      "titulo": "Cayó banda de falsos funcionarios de la SAE. Pedían dinero a cambio de detener desalojos de los bienes de la mafia - Revista Semana",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMkQ5cFhMbTdYd1ZfSENOdnNXSGhWMVpYTlZUMXJKU29iZlZFUkR1MlgxTUx2bkJHSTg2VlduNmQ1UGlsaU5WZTRDbS1RY2ZuWVZiT0VyUUNzQXBPeW9vWlB4T0dyM2ZHNERsUDloTDYwVjBuN2pSY2d0S1JuakxWN3hscjlndEdpNW9oeGs0UWNldEt0emVKUUZiWk",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMkQ5cFhMbTdYd1ZfSENOdnNXSGhWMVpYTlZUMXJKU29iZlZFUkR1MlgxTUx2bkJHSTg2VlduNmQ1UGlsaU5WZTRDbS1RY2ZuWVZiT0VyUUNzQXBPeW9vWlB4T0dyM2ZHNERsUDloTDYwVjBuN2pSY2d0S1JuakxWN3hscjlndEdpNW9oeGs0UWNldEt0emVKUUZiWklaOFFKSkRSMTR1X0xfdWMzYVQwXzJxS2dYZThreVFmSGhpR2JULUM2dW1OTGhyOEhuOWNucmRlTDBMYmJRUW1UdTNJMXpZTDZNSTdKU3NxQWRoRmZsazQ1VWc?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-03T08:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE estafa falsos funcionarios"
-    },
-    {
       "titulo": "‘Los Pernía’: La historia de los falsos funcionarios de la SAE que se robaron con engaños hasta $35 millones",
       "resumen": "Los detenidos se hacían pasar por funcionarios, utilizaban falsas órdenes de desalojo y exigían millones para frenar procedimientos.",
       "link": "https://www.msn.com/es-co/noticias/otras/los-pern%C3%ADa-la-historia-de-los-falsos-funcionarios-de-la-sae-que-se-robaron-con-enga%C3%B1os-hasta-35-millones/ar-AA2iNrTz",
@@ -242,6 +233,15 @@
       "link": "https://www.msn.com/es-co/noticias/nacional/cay%C3%B3-banda-de-falsos-funcionarios-de-la-sae-ped%C3%ADan-dinero-a-cambio-de-no-detener-desalojos-de-los-bienes-de-la-mafia/ar-AA2iMVuj",
       "medio": "Semana on MSN",
       "fecha": "2026-12-03T04:28:53.000Z",
+      "imagen": "",
+      "tema": "SAE estafa falsos funcionarios"
+    },
+    {
+      "titulo": "Cayó banda de falsos funcionarios de la SAE. Pedían dinero a cambio de detener desalojos de los bienes de la mafia",
+      "resumen": "Cinco personas que se hacían pasar por funcionarios de la SAE, para supuestamente frenar desalojos de los predios que le han sido decomisados a la mafia a cambio de millonarias transacciones, fueron ...",
+      "link": "https://www.msn.com/es-co/noticias/nacional/cay%C3%B3-banda-de-falsos-funcionarios-de-la-sae-ped%C3%ADan-dinero-a-cambio-de-detener-desalojos-de-los-bienes-de-la-mafia/ar-AA2iMVuj",
+      "medio": "MSN",
+      "fecha": "2026-12-03T04:28:00.000Z",
       "imagen": "",
       "tema": "SAE estafa falsos funcionarios"
     },
@@ -350,8 +350,8 @@
       "link": "https://www.minuto60.com/judicial/saqueo-sae-denuncian-desfalco-6000-millones/19787",
       "medio": "minuto60",
       "fecha": "2026-11-28T00:57:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.SuhgaT9MKY6iRLKrbm67qA&pid=News",
-      "tema": "SAE inmuebles venta"
+      "imagen": "",
+      "tema": "SAE estafa falsos funcionarios"
     },
     {
       "titulo": "Feria Milagro se realizará en Barranquilla: una oportunidad de inversión con propiedades en descuento",
@@ -463,9 +463,9 @@
     },
     {
       "titulo": "Remates de viviendas de la SAE con FNA: desde $23 millones, financiación del 80% -",
-      "resumen": "Según la página de la SAE, hay al menos 28 inmuebles disponibles entre casas, locales comerciales, lotes y otras propiedades ubicadas en diferentes regiones del país.",
+      "resumen": "La posibilidad de comprar vivienda o inmuebles comerciales a precios inferiores a los del mercado volvió a llamar la atención de los colombianos gracias a la oferta disponible de la Sociedad de ...",
       "link": "https://www.noticiascaracol.com/economia/remates-de-viviendas-de-la-sae-con-fna-inmuebles-desde-23-millones-con-financiacion-del-90-so35",
-      "medio": "Noticias Caracol",
+      "medio": "Caracol | Noticias",
       "fecha": "2026-11-20T11:18:00.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"

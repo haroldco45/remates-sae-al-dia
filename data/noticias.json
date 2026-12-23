@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-23T18:32:38.037Z",
+  "actualizado": "2026-12-23T23:37:48.619Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "SAE recuperó en Envigado un apartamento ocupado de forma irregular por una antigua administradora del bien",
+      "resumen": "La SAE recuperó un apartamento en Envigado ocupado sin autorización por quien antes tenía la custodia temporal del inmueble.",
+      "link": "https://mioriente.com/medellin/sae-recupero-apartamento-envigado/",
+      "medio": "Mi Oriente",
+      "fecha": "2026-12-23T12:29:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Mz_e8KGYhzuRgtOErCf7Eg&pid=News",
+      "tema": "SAE Antioquia inmuebles"
+    },
+    {
+      "titulo": "Bienes incautados dejan $59.000 millones este año y 24 inmuebles de la SAE van a Cali tras el terremoto",
+      "resumen": "Su balance de 2026 también reporta ventas, desalojos y metas para el próximo año.",
+      "link": "https://www.msn.com/es-co/dinero/general/bienes-incautados-dejan-59-000-millones-este-a%C3%B1o-y-24-inmuebles-de-la-sae-van-a-cali-tras-el-terremoto/ar-AA2ke3Ge",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-23T12:20:32.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.3XQDj3I9kpjFBNlGRWlswA&pid=News",
+      "tema": "SAE inmuebles venta"
+    },
     {
       "titulo": "Así habría sido la venta del millonario predio de la SAE sobre la que pesa una denuncia penal, ¿cuál es la historia?",
       "resumen": "Un inmueble en uno de los sectores más exclusivos de Bogotá terminó adjudicado por 7.600 millones de pesos, 63 por ciento menos que su valor real, en una operación de la Sociedad de Activos Especiales ...",
@@ -93,12 +111,12 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "Jóvenes de 18 a 28 años acceden a vivienda con tasa del 9 % en el FNA: en Córdoba ya hay 74 créditos de este tipo - LA RAZÓN.CO",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEFOaGpkMkhSZENGVDJraGhXNGJwUDc1anRJazJESDB2R2g1eTcxVlRMQ0lvRlRsNVRNRC1acHBEQ1FqY0RGc1k0R3JzSFRRM2c2ZjNDQjFqdWtHUE83ak90MUdxUXozTThYcThPRTlDNUJnazZzVXF3SnZTVjhmUVVEamVFaF9KUURwaWQ2WHZzUzZWZk9Jd2pTd3",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEFOaGpkMkhSZENGVDJraGhXNGJwUDc1anRJazJESDB2R2g1eTcxVlRMQ0lvRlRsNVRNRC1acHBEQ1FqY0RGc1k0R3JzSFRRM2c2ZjNDQjFqdWtHUE83ak90MUdxUXozTThYcThPRTlDNUJnazZzVXF3SnZTVjhmUVVEamVFaF9KUURwaWQ2WHZzUzZWZk9Jd2pTd3drQ2xmMnJhVnFzek5Yd2kzbU9QX2Q2MDUxVWpWaW4wZ0xWcnY1OWZWSXpHdENR?oc=5",
-      "medio": "LA RAZÓN.CO",
-      "fecha": "2026-12-11T15:00:08.000Z",
-      "imagen": "",
+      "titulo": "Jóvenes de 18 a 28 años acceden a vivienda con tasa del 9 % en el FNA: en Córdoba ya hay 74 créditos de este tipo",
+      "resumen": "Además de la tasa preferencial, a estos afiliados se les exigen 50 puntos menos en la calificación que hace el fondo para aprobar el crédito.",
+      "link": "https://larazon.co/jovenes-de-18-a-28-anos-acceden-a-vivienda-con-tasa-del-9-en-el-fna-en-cordoba-ya-hay-74-creditos-de-este-tipo/",
+      "medio": "LA RAZON.CO",
+      "fecha": "2026-12-11T07:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.HYXwA1BwMgPnVNNdWIDEYA&pid=News",
       "tema": "FNA vivienda tasas"
     },
     {
@@ -124,7 +142,7 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTllPZWN6TVhQNl9HXzZPRF9CaFVPcXhSX0VUd1RranlsYVpVb1FyTFZGaFV5RUlIV1VRQUZiSV9DNFJOY1NxeU9EWkdhc1M4enBDZzZZNjUyYnhvWEJhbkU1elpxTnQ4S0cxNXVZYmhXZ2Y5SmV1aVhPSXEyLWxpU1E3OXlJdWVGcHdtU0RtM29JSXo0Tm1ZbF9PYl",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTllPZWN6TVhQNl9HXzZPRF9CaFVPcXhSX0VUd1RranlsYVpVb1FyTFZGaFV5RUlIV1VRQUZiSV9DNFJOY1NxeU9EWkdhc1M4enBDZzZZNjUyYnhvWEJhbkU1elpxTnQ4S0cxNXVZYmhXZ2Y5SmV1aVhPSXEyLWxpU1E3OXlJdWVGcHdtU0RtM29JSXo0Tm1ZbF9PYl95dXBnNV9lZURvengtQTQ?oc=5",
       "medio": "radiohoy.com",
-      "fecha": "2026-12-10T13:32:19.000Z",
+      "fecha": "2026-12-10T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
     },
@@ -703,24 +721,6 @@
       "fecha": "2026-11-13T05:33:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mEKsg77yNKUeqLsqfojZfQ&pid=News",
       "tema": "SAE Antioquia inmuebles"
-    },
-    {
-      "titulo": "La fortuna de medio billón de pesos en bienes de alias Tom que persiguen la Fiscalía y la SAE",
-      "resumen": "Son 47 inmuebles, 20 locales, 29 bodegas y varias sociedades las que la Fiscalía busca quitarle mediante extinción de dominio y que estarían en poder de testaferros Juan Carlos Mesa Vallejo, alias Tom ...",
-      "link": "https://www.las2orillas.co/la-fortuna-de-medio-billon-de-pesos-en-bienes-de-alias-tom-que-persiguen-la-fiscalia-y-la-sae/",
-      "medio": "Las2orillas",
-      "fecha": "2026-11-13T04:54:00.000Z",
-      "imagen": "",
-      "tema": "SAE bienes extinción de dominio venta"
-    },
-    {
-      "titulo": "Hasta el 90 % de financiación para vivienda: así puede acceder con el FNA",
-      "resumen": "El Fondo Nacional del Ahorro ofrece financiación de hasta el 90 % del valor comercial de una vivienda y beneficios para quienes trasladan sus cesantías.",
-      "link": "https://www.pulzo.com/economia/fna-como-usar-cesantias-para-comprar-vivienda-propia-PP5355294",
-      "medio": "Pulzo",
-      "fecha": "2026-11-12T09:38:00.000Z",
-      "imagen": "",
-      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     }
   ]
 }

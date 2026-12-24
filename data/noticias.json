@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-24T19:03:20.474Z",
+  "actualizado": "2026-12-24T23:39:57.486Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "¡Recuperado! La SAE retomó en Envigado un inmueble ocupado por una ex depositaria - Minuto30",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDgzS1Ytb19UMnluYW8yb0liejFhN0F1cmJnUGtVeDBiTVk2WmVsOEtzR0hHRzVvanlNa2IwNHlBVkxCaUllZTN0dVlBaE9GVzRYUjFjSWExRmJMLU11Q2JyRlRkSmRVbzVXak95RV9feEt3TkJqaGk0THJCSkkwTVJmT01YT3hJa0lIOGxiOHliaU5mbnFYUXBRQT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDgzS1Ytb19UMnluYW8yb0liejFhN0F1cmJnUGtVeDBiTVk2WmVsOEtzR0hHRzVvanlNa2IwNHlBVkxCaUllZTN0dVlBaE9GVzRYUjFjSWExRmJMLU11Q2JyRlRkSmRVbzVXak95RV9feEt3TkJqaGk0THJCSkkwTVJmT01YT3hJa0lIOGxiOHliaU5mbnFYUXBRQTdGQVE3eDZnSmtUcFo4bk5LWng5STFPQQ?oc=5",
+      "medio": "Minuto30",
+      "fecha": "2026-12-24T20:45:38.000Z",
+      "imagen": "",
+      "tema": "SAE Antioquia inmuebles"
+    },
+    {
+      "titulo": "¡Recuperado! La SAE retomó en Envigado un inmueble ocupado por una ex depositaria",
+      "resumen": "La SAE recuperó en Envigado un inmueble de la unidad residencial Sonata que estaba ocupado por una antigua depositaria de la entidad.",
+      "link": "https://www.minuto30.com/recuperado-la-sae-retomo-en-envigado-un-inmueble-ocupado-por-una-ex-depositaria/2466397/",
+      "medio": "Minuto30",
+      "fecha": "2026-12-24T12:45:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.jEuuJ73Cav22CNR3tYrKsg&pid=News",
+      "tema": "SAE inmuebles venta"
+    },
     {
       "titulo": "Por que la directora de la SAE es una amenaza y ya van dos atentados contra ella",
       "resumen": "El último fue con drones y disparos: Diana Bravo maneja un inventario de 17.800 inmuebles y 1.400 sociedades que las mafias no parecen dispuestas a perder ...",
@@ -48,22 +66,22 @@
       "tema": "FNA vivienda tasas"
     },
     {
-      "titulo": "SAE recuperó en Envigado un apartamento ocupado de forma irregular por una antigua administradora del bien",
-      "resumen": "La SAE recuperó un apartamento en Envigado ocupado sin autorización por quien antes tenía la custodia temporal del inmueble.",
-      "link": "https://mioriente.com/medellin/sae-recupero-apartamento-envigado/",
-      "medio": "Mi Oriente",
-      "fecha": "2026-12-23T12:29:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Mz_e8KGYhzuRgtOErCf7Eg&pid=News",
-      "tema": "SAE Antioquia inmuebles"
-    },
-    {
       "titulo": "Bienes incautados dejan $59.000 millones este año y 24 inmuebles de la SAE van a Cali tras el terremoto",
       "resumen": "Su balance de 2026 también reporta ventas, desalojos y metas para el próximo año.",
-      "link": "https://www.msn.com/es-co/dinero/general/bienes-incautados-dejan-59-000-millones-este-a%C3%B1o-y-24-inmuebles-de-la-sae-van-a-cali-tras-el-terremoto/ar-AA2ke3Ge",
+      "link": "https://www.msn.com/es-co/noticias/otras/bienes-incautados-dejan-59000-millones-este-a%C3%B1o-y-24-inmuebles-de-la-sae-van-a-cali-tras-el-terremoto/ar-AA2ke3Ge",
       "medio": "El Tiempo on MSN",
       "fecha": "2026-12-23T12:20:32.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.3XQDj3I9kpjFBNlGRWlswA&pid=News",
       "tema": "SAE inmuebles venta"
+    },
+    {
+      "titulo": "SAE recuperó en Envigado un apartamento ocupado de forma irregular por una antigua administradora del bien",
+      "resumen": "La Sociedad de Activos Especiales (SAE) recuperó un apartamento ubicado en la unidad residencial Sonata, en el sector Loma del Esmeraldal, en Envigado, que permanecía ocupado de forma irregular por un ...",
+      "link": "https://prensamercosur.org/2026/12/23/sae-recupero-en-envigado-un-apartamento-ocupado-de-forma-irregular-por-una-antigua-administradora-del-bien/",
+      "medio": "prensamercosur",
+      "fecha": "2026-12-22T16:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.4UDX7WMKhhfjDh--126qcw&pid=News",
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "Así habría sido la venta del millonario predio de la SAE sobre la que pesa una denuncia penal, ¿cuál es la historia?",
@@ -703,24 +721,6 @@
       "fecha": "2026-11-17T16:22:31.000Z",
       "imagen": "",
       "tema": "SAE FNA remate inmuebles"
-    },
-    {
-      "titulo": "Denuncian que la SAE vendió lote de DaviArena en Sabaneta $12.739 millones por debajo del avalúo - Diario La Libertad",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaEY4OFpkSmdjVlJHN2ZYUXFXam02ODZMb2I1OXJEdmtvTmYtdXhaTDlpR3gtQzRfM2FOUlBmZnB6c3V2WGpMQ0IwSEdyVVJoWTRFb1JvYkwydVlPaHhUT0J3TnE1QmlEbmwxOFQ4THBzc1o5VExSUl96Nmk5M2UteVdkWVo3bjRMb1NCV1NHWmRGOXk0OXVCVjRvZ1",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaEY4OFpkSmdjVlJHN2ZYUXFXam02ODZMb2I1OXJEdmtvTmYtdXhaTDlpR3gtQzRfM2FOUlBmZnB6c3V2WGpMQ0IwSEdyVVJoWTRFb1JvYkwydVlPaHhUT0J3TnE1QmlEbmwxOFQ4THBzc1o5VExSUl96Nmk5M2UteVdkWVo3bjRMb1NCV1NHWmRGOXk0OXVCVjRvZ1lIekpkbDY1a1BhNHV6UW8xVnFJbkJUUTBnMno0aVVETU1wMkpYN0pOZGRBbG1Hd2VQVTRaTHc?oc=5",
-      "medio": "Diario La Libertad",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "Subastas de la SAE dejaron $1.967 millones más de lo esperado: así fue la venta de 44 inmuebles en tres meses - Portafolio.co",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpqSm44dmxPX1JIWGNWaFVuXzBSYXkzb3NuaEtkZ2pZckhuQ2ppUlZuWDFxQi1SMnEzWmViWXZGMVBBQm5rWmV2LTNiTjVjbjI2bzRYSGRjTV9TdHV2aHIzNkZuTVdNaFBsc0lwYkI1cVlyQlVmT3JKT1NNN0RLblZHUllpOThPZXhmeDNIbXE0Uy1Oa1k2WkRGQz",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXpqSm44dmxPX1JIWGNWaFVuXzBSYXkzb3NuaEtkZ2pZckhuQ2ppUlZuWDFxQi1SMnEzWmViWXZGMVBBQm5rWmV2LTNiTjVjbjI2bzRYSGRjTV9TdHV2aHIzNkZuTVdNaFBsc0lwYkI1cVlyQlVmT3JKT1NNN0RLblZHUllpOThPZXhmeDNIbXE0Uy1Oa1k2WkRGQzBXcTNkRVZDX08ySEt1dEtfQklJRl8taUpNRkJWWktoVmNwOU01VEp1TzZ5bjFNSV9iMnF1R1FGZnhrNjNuYkJpTG8xeVIxS3pjdkNWTDhra2ljMNIB9AFBVV95cUxOSlk1TDR6OEVCTk5GTGQxWURzMkk3RkxkbEJNemdDNDh1YW5qYi1qZjJBeWlOS3lTMHROTDc0Uy1raGxMTGpyOTlKMURKaEUwRXl0dTFjV1ZvOHA5WmhFR0dEWFlKNElLMmJTNjlQa09aeHVScTFNYlpNM3l0dThMLV9zb2dZOENYV0dTU0lCNk5xclFva1E0MWpjZmF2eTBrbmI4alp1dER5Rzl1VUhXWUNmMjdmODhJMTE5TnpIWDdZcFhENjY3VGxTY0s2NXRFMk5wM0tCVXdDYXU4bnpyQXRFZUhTU2ttSVcxdE9OUUhnV0Jf?oc=5",
-      "medio": "Portafolio.co",
-      "fecha": "2026-11-15T08:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE inmuebles venta"
     }
   ]
 }

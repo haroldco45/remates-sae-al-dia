@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-24T12:03:27.498Z",
+  "actualizado": "2026-12-24T19:03:20.474Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Por que la directora de la SAE es una amenaza y ya van dos atentados contra ella",
+      "resumen": "El último fue con drones y disparos: Diana Bravo maneja un inventario de 17.800 inmuebles y 1.400 sociedades que las mafias no parecen dispuestas a perder ...",
+      "link": "https://www.las2orillas.co/por-que-la-directora-de-la-sae-es-una-amenaza-y-ya-van-dos-atentados-contra-ella/",
+      "medio": "Las2orillas",
+      "fecha": "2026-12-24T06:45:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.nEpOM7mvHtzUBAuZcmRQoA&pid=News",
+      "tema": "SAE inmuebles venta"
+    },
+    {
+      "titulo": "FNA, AV Villas y BBVA, los bancos que tienen las tasas más bajas para créditos hipotecarios",
+      "resumen": "Créditos de vivienda van desde 11,7% a 18% con plazo de hasta 15 años ...",
+      "link": "https://www.msn.com/es-co/dinero/general/fna-av-villas-y-bbva-los-bancos-que-tienen-las-tasas-m%C3%A1s-bajas-para-cr%C3%A9ditos-hipotecarios/ar-AA2kf4yi",
+      "medio": "La República on MSN",
+      "fecha": "2026-12-24T06:16:13.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.bu2NYI6P8ypVVLrho4O5Og&pid=News",
+      "tema": "FNA vivienda tasas"
+    },
     {
       "titulo": "FNA, AV Villas y Bbva, los bancos con las tasas más bajas para créditos hipotecarios - LaRepublica.co",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHFJWGdjMXFiWU1kQ05RcUtOVzRObnotMlpVZnNLdnZJemFTV2JwQjhpRXBKSENKVEV1b3BhVzc1X0tzRVZ2NlVfckU5aUhHeUtMWl9rWTdPZ2ZRektJYVFTNDRSNGR2MXA1V2h3MzZUeVJyLWJ4dEc5bGdOQ2Z1MFJ1bjJydmZ3Z2RSZlZtMFZoLVU4dUlIZ0pVbG",
@@ -41,7 +59,7 @@
     {
       "titulo": "Bienes incautados dejan $59.000 millones este año y 24 inmuebles de la SAE van a Cali tras el terremoto",
       "resumen": "Su balance de 2026 también reporta ventas, desalojos y metas para el próximo año.",
-      "link": "https://www.msn.com/es-co/noticias/otras/bienes-incautados-dejan-59000-millones-este-a%C3%B1o-y-24-inmuebles-de-la-sae-van-a-cali-tras-el-terremoto/ar-AA2ke3Ge",
+      "link": "https://www.msn.com/es-co/dinero/general/bienes-incautados-dejan-59-000-millones-este-a%C3%B1o-y-24-inmuebles-de-la-sae-van-a-cali-tras-el-terremoto/ar-AA2ke3Ge",
       "medio": "El Tiempo on MSN",
       "fecha": "2026-12-23T12:20:32.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.3XQDj3I9kpjFBNlGRWlswA&pid=News",
@@ -99,7 +117,7 @@
       "medio": "La FM",
       "fecha": "2026-12-16T04:43:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ptaMw_MBsXHKXkXIHmp2lQ&pid=News",
-      "tema": "SAE bienes extinción de dominio venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "¿Qué pasó con auditoría en la SAE sobre manejo de bienes incautados?",
@@ -702,24 +720,6 @@
       "medio": "Portafolio.co",
       "fecha": "2026-11-15T08:00:00.000Z",
       "imagen": "",
-      "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "Gobierno venderá bienes de la SAE, incluidos Ferraris, para pagar deuda - Emisora Nueva Época",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBlUlY4TWNYVHNzXzhuMkFhcEdRVmk0d2RJSFcwVThVUV82NHlrODRJU1BSZURhaE03MUJRb0ZfWjhmbEtjUXMxWkk3a2pmRU51dDctd251by1FY1h2OTloWE8yZTFQMl80YVIxSkRGaGt6MTMzb2FQQTlaTk8?oc=5\" target=\"_blank\">Gobierno venderá bie",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlUlY4TWNYVHNzXzhuMkFhcEdRVmk0d2RJSFcwVThVUV82NHlrODRJU1BSZURhaE03MUJRb0ZfWjhmbEtjUXMxWkk3a2pmRU51dDctd251by1FY1h2OTloWE8yZTFQMl80YVIxSkRGaGt6MTMzb2FQQTlaTk8?oc=5",
-      "medio": "Emisora Nueva Época",
-      "fecha": "2026-11-15T08:00:00.000Z",
-      "imagen": "",
-      "tema": "SAE bienes extinción de dominio venta"
-    },
-    {
-      "titulo": "SAE reporta millonarias ventas en subastas, pero persisten interrogantes sobre gestión de activos públicos",
-      "resumen": "La Sociedad de Activos Especiales (SAE) reportó ingresos superiores a los precios base en la venta de 44 inmuebles durante tres meses. Sin embargo, detrás de los resultados comerciales persisten desaf ...",
-      "link": "https://www.corrillos.com.co/sae-reporta-millonarias-ventas-en-subastas-pero-persisten-interrogantes-sobre-gestion-de-activos-publicos/",
-      "medio": "Corrillos",
-      "fecha": "2026-11-14T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.WB-_LU8iN60WQW9XGLfvyA&pid=News",
       "tema": "SAE inmuebles venta"
     }
   ]

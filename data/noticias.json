@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-27T13:47:26.486Z",
+  "actualizado": "2026-12-27T18:40:30.641Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "SAE recuperó un segundo apartamento ocupado de manera irregular en Envigado",
+      "resumen": "En el lugar permanecía con su familia una depositaria de la entidad que ya había sido removida de sus funciones.",
+      "link": "https://www.bluradio.com/regiones/antioquia/sae-recupero-un-segundo-apartamento-ocupado-de-manera-irregular-en-envigado-rg10",
+      "medio": "Blu Radio",
+      "fecha": "2026-12-27T07:50:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.EFKe0jKnbem45csq5GnfXg&pid=News",
+      "tema": "SAE Antioquia inmuebles"
+    },
     {
       "titulo": "La SAE cierra 2026 con más de 60 inmuebles en subasta y descuentos de hasta el 40 % - Ecos del Combeima",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX05NQkp4TVVnMzF6bFgwbzJCazRvWlVTeTktaHVLa1g2SkdhZzJUdTEzYkdDZDl5Y2lxT3ROZ1pyR2xIMi1ZQlhIY0VCcExrdVRJYkZLYzhvMmI0ck04OWlLVXdTdEJPNWJOcFNWU1BrZDBNVV9JdEwwLU9BUmRMdnFTTG02d1p1WWMwcXV2OXN6UzFuY1dTME5wcm",
@@ -153,7 +162,7 @@
       "medio": "La FM",
       "fecha": "2026-12-16T04:43:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ptaMw_MBsXHKXkXIHmp2lQ&pid=News",
-      "tema": "SAE bienes extinción de dominio venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "¿Qué pasó con auditoría en la SAE sobre manejo de bienes incautados?",
@@ -711,15 +720,6 @@
       "medio": "La FM",
       "fecha": "2026-11-18T08:00:00.000Z",
       "imagen": "",
-      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
-    },
-    {
-      "titulo": "FNA ofrece financiación de hasta el 90 % para vivienda: así puede usar sus cesantías",
-      "resumen": "El Fondo Nacional del Ahorro (FNA) ofrece a los colombianos una alternativa para convertir sus cesantías en una oportunidad de acceder a vivienda propia. La entidad permite utilizar estos recursos par ...",
-      "link": "https://www.lafm.com.co/sociedad/fna-financiacion-90-porciento-vivienda-como-usar-cesantias-417605",
-      "medio": "La FM",
-      "fecha": "2026-11-18T05:56:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.PpE_pB5pfHin4Vpw-M0C0w&pid=News",
       "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     }
   ]

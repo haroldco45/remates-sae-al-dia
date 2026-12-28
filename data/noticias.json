@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-28T10:44:10.206Z",
+  "actualizado": "2026-12-28T21:18:37.721Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Tribunal de Medellín dejó sin piso las medidas de extinción de dominio sobre un predio de un hombre de 80 años en Buriticá",
+      "resumen": "La Sala de Extinción de Dominio del Tribunal Superior de Medellín confirmó la ilegalidad del embargo, el secuestro y la suspensión del poder dispositivo ...",
+      "link": "https://ifmnoticias.com/judicial/tribunal-de-medellin-deja-sin-piso-las-medidas-de-extincion-de-dominio-sobre-un-/",
+      "medio": "ifmnoticias",
+      "fecha": "2026-12-28T12:31:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.AsJtqv3uc8LQXtBiFB0irA&pid=News",
+      "tema": "SAE bienes extinción de dominio venta"
+    },
     {
       "titulo": "SAE recuperó dos apartamentos ocupados irregularmente en menos de dos semanas en Envigado.",
       "resumen": "La Sociedad de Activos Especiales (SAE) recuperó un segundo inmueble en el municipio de Envigado, Antioquia, luego de detectar situaciones relacionadas con la ocupación irregular de propiedades bajo s ...",
@@ -171,7 +180,7 @@
       "medio": "La FM",
       "fecha": "2026-12-16T04:43:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ptaMw_MBsXHKXkXIHmp2lQ&pid=News",
-      "tema": "SAE bienes extinción de dominio venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "¿Qué pasó con auditoría en la SAE sobre manejo de bienes incautados?",
@@ -712,15 +721,6 @@
       "fecha": "2026-11-19T04:15:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.80we3gcPthZTJ33ihVl2Sg&pid=News",
       "tema": "SAE FNA remate inmuebles"
-    },
-    {
-      "titulo": "La SAE busca convertir inmuebles bajo su administración en proyectos hoteleros con inversión privada en el Caribe",
-      "resumen": "La Sociedad de Activos Especiales (SAE) puso sobre la mesa su portafolio de inmuebles con vocación hotelera ante empresarios del Caribe, con la intención de que estos bienes se conviertan en proyectos ...",
-      "link": "https://www.portafolio.co/economia/gobierno/la-sae-busca-convertir-inmuebles-bajo-su-administracion-en-proyectos-hoteleros-con-inversion-privada-en-el-caribe-506572",
-      "medio": "Portafolio",
-      "fecha": "2026-11-18T10:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.JjMu5cEITmtsCKct5F1ziw&pid=News",
-      "tema": "SAE Antioquia inmuebles"
     }
   ]
 }

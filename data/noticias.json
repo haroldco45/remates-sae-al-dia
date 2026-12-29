@@ -1,7 +1,34 @@
 {
-  "actualizado": "2026-12-29T11:55:41.938Z",
+  "actualizado": "2026-12-29T19:32:30.666Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Las cesantías pueden convertirse en el primer paso para comprar vivienda en 2027",
+      "resumen": "La ruta propuesta por el FNA comienza con una revisión de las finanzas personales, que incluye identificar ingresos, gastos, deudas y ahorros disponibles ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/las-cesant%C3%ADas-pueden-convertirse-en-el-primer-paso-para-comprar-vivienda-en-2027/ar-AA2kyqqO",
+      "medio": "La República on MSN",
+      "fecha": "2026-12-29T09:56:07.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.avYT-LeevP9Qew_aPJH8sQ&pid=News",
+      "tema": "FNA vivienda tasas"
+    },
+    {
+      "titulo": "Activos administrados por la SAE tienen un potencial de $289.407 millones, sujeto a trámites y saneamientos",
+      "resumen": "El monto corresponde a una oportunidad identificada y no a ingresos recaudados ni garantizados para el Estado.",
+      "link": "https://www.msn.com/es-co/noticias/otras/activos-administrados-por-la-sae-tienen-un-potencial-de-289407-millones-sujeto-a-tr%C3%A1mites-y-saneamientos/ar-AA2kxXCr",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-29T07:01:34.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.w74xlYw6rbBCZaiaIyI41g&pid=News",
+      "tema": "SAE inmuebles venta"
+    },
+    {
+      "titulo": "SAE entregó este año al Estado inmuebles valorados en más de $59.000 millones",
+      "resumen": "La Sociedad de Activos Especiales, SAE, reportó que cierra este 2026 con $59.043 millones en remanentes inmobiliarios entregados al Fondo para la Rehabilitación, Inversión Social y Lucha contra el Cri ...",
+      "link": "https://www.elheraldo.co/colombia/2026/12/29/sae-entrego-este-ano-al-estado-inmuebles-valorados-en-mas-de-59000-millones/",
+      "medio": "El Heraldo",
+      "fecha": "2026-12-29T06:03:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.pTmhjj_7LkchPv7fAH6nCg&pid=News",
+      "tema": "SAE inmuebles venta"
+    },
     {
       "titulo": "Tribunal de Medellín dejó sin piso las medidas de extinción de dominio sobre un predio de un hombre de 80 años en Buriticá",
       "resumen": "La Sala de Extinción de Dominio del Tribunal Superior de Medellín confirmó la ilegalidad del embargo, el secuestro y la suspensión del poder dispositivo ...",
@@ -104,7 +131,7 @@
     {
       "titulo": "FNA, AV Villas y BBVA figuran entre las tasas más bajas en créditos hipotecarios",
       "resumen": "Créditos de vivienda van desde 11,7% a 18% con plazo de hasta 15 años ...",
-      "link": "https://www.msn.com/es-co/dinero/other/fna-av-villas-y-bbva-figuran-entre-las-tasas-m%C3%A1s-bajas-en-cr%C3%A9ditos-hipotecarios/ar-AA2kf4yi",
+      "link": "https://www.msn.com/es-co/dinero/general/fna-av-villas-y-bbva-figuran-entre-las-tasas-m%C3%A1s-bajas-en-cr%C3%A9ditos-hipotecarios/ar-AA2kf4yi",
       "medio": "La República on MSN",
       "fecha": "2026-12-23T21:01:29.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.bu2NYI6P8ypVVLrho4O5Og&pid=News",
@@ -127,6 +154,15 @@
       "fecha": "2026-12-22T16:01:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.4UDX7WMKhhfjDh--126qcw&pid=News",
       "tema": "SAE Antioquia inmuebles"
+    },
+    {
+      "titulo": "Así habría sido la venta del millonario predio de la SAE sobre la que pesa una denuncia penal, ¿cuál es la historia?",
+      "resumen": "Un inmueble en uno de los sectores más exclusivos de Bogotá terminó adjudicado por 7.600 millones de pesos, 63 por ciento menos que su valor real, en una operación de la Sociedad de Activos Especiales ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/as%C3%AD-habr%C3%ADa-sido-la-venta-del-millonario-predio-de-la-sae-sobre-la-que-pesa-una-denuncia-penal-cu%C3%A1l-es-la-historia/ar-AA2eq78p",
+      "medio": "Semana on MSN",
+      "fecha": "2026-12-22T10:50:45.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.CWHsUKJYK0zMGKT6CrkK9g&pid=News",
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "La SAE incorpora a su lista cinco nuevos activos productivos ubicados en Antioquia",
@@ -685,42 +721,6 @@
       "fecha": "2026-11-19T08:00:00.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "SAE busca dinamizar la inversión y la economía en Santa Marta y el país - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFBhRmhGb0pMRzFUbWxEaGN3ZE41YjBZS1UtNTBBTlhfR0NsUFhhTE15WWx3V3lsMzR4S3RMSHFwYU1Xc29DUzl1SEJDV2lsZk1CZGhIdVAxWGFXcmpfa25KejhLTGtuYk5JT196Z25zMWN3aFVzUW1pcDBZSDNZWkxPMW9XMkdON25DWFVzTDAwdGxjYklHYUVNbW",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFBhRmhGb0pMRzFUbWxEaGN3ZE41YjBZS1UtNTBBTlhfR0NsUFhhTE15WWx3V3lsMzR4S3RMSHFwYU1Xc29DUzl1SEJDV2lsZk1CZGhIdVAxWGFXcmpfa25KejhLTGtuYk5JT196Z25zMWN3aFVzUW1pcDBZSDNZWkxPMW9XMkdON25DWFVzTDAwdGxjYklHYUVNbWxOSWNTUmpYYWNjajhmUdIBvgFBVV95cUxPQk9DSDRUYUY1LVJORF80RVhyQXdOM0lKVGNySGZlaHIwdVJxdVp0TnJISlZMZS1DMDdVWGhVOUdtdldjT3U1WjB3cllTNFJ5cFF6bllrbTM4ZVh3aVh1WlBaTjlUdm1FZ0RMNi1sYU1mNEFmVlVBZDlndEN1Wm9OOGZ6aXhjN1ZVQ0JUTWY1dEtQM0JZc0tuRm56c2RjRTJTTm9zZG5HRTM2eGFMZ0dORGZwWkt1dzhUeV8tR0Vn?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
-      "titulo": "SAE ofrece inmuebles con descuentos de hasta el 40 %; así se pueden adquirir viviendas, locales y lotes",
-      "resumen": "La Sociedad de Activos Especiales busca dinamizar la venta de bienes bajo su administración mediante condiciones comerciales especiales. La oferta incluye inmuebles residenciales y comerciales, así co ...",
-      "link": "https://www.elpais.com.co/colombia/sae-ofrece-inmuebles-con-descuentos-de-hasta-el-40-asi-se-pueden-adquirir-viviendas-locales-y-lotes-1908.html",
-      "medio": "Diario El País",
-      "fecha": "2026-11-19T06:14:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.I_uPiSrdlE3Gkm9WN21oZA&pid=News",
-      "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "SAE reconoce fallas en entrega de viviendas a damnificados: familias de Pereira tuvieron que buscar alojamiento por su cuenta",
-      "resumen": "La SAE estudia 74 registros inmobiliarios en Pereira, mientras los damnificados desconocen posibles nuevas asignaciones.",
-      "link": "https://www.lafm.com.co/actualidad/sae-familias-damnificadas-pereira-entregaron-viviendas-irregularidades-417648",
-      "medio": "La FM",
-      "fecha": "2026-11-19T04:15:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.80we3gcPthZTJ33ihVl2Sg&pid=News",
-      "tema": "SAE FNA remate inmuebles"
-    },
-    {
-      "titulo": "Fondo Nacional del Ahorro brinda opciones para que con sus cesantías pueda financiar vivienda propia - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUG05UUZyVjNFOUhTeW5GZmhaeTNzTV9RSTN4dTdBNmJkeGw1dGdZSkJwVTgzNXpxZkpRYnZuWU9SWENaTDZBeHZPaDVfbHVHeE9sdWlnLUNZU2Y3LUU3MkhZYTNkVEFRejhaejJqMnNYVGlwei1rWkMwSXFTcUVjVG5Kc2RRYXFjM2RrVG9xME1kV1Y4clZFOUFtTn",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUG05UUZyVjNFOUhTeW5GZmhaeTNzTV9RSTN4dTdBNmJkeGw1dGdZSkJwVTgzNXpxZkpRYnZuWU9SWENaTDZBeHZPaDVfbHVHeE9sdWlnLUNZU2Y3LUU3MkhZYTNkVEFRejhaejJqMnNYVGlwei1rWkMwSXFTcUVjVG5Kc2RRYXFjM2RrVG9xME1kV1Y4clZFOUFtTnNRMnJmVGRtbk5jU2w2VG81d0R2N3VaZ1hRYWs2UG5RNk1SS1lLWVZjd3hMSG1HSjZIdmh20gHkAUFVX3lxTE5OaHo3cVh0elNYeTV4eEZPNnlPWXJKekIwZGVBNklJTlBnOGYyTWRQUE9pMVZ1VEZHR2pzc1ZIa2JXcGNfYWV5UFFESTg3WTVRRThfeE16c1RJbWpoSHJfRVV1THhvWHNFeGJGOTZmd3M2WU84YWd0UGxJTzdNc2VjZmFoTHB1Q2Mxa1N4WlFtTVlic1FZc2JsaTRmV19lcDJVT0F0SldINzZXNXdOb2JqMkpQMWFBTlMtOVEtaF9Ga1JJVVFUbktLcEVLbFFpQUtGU19qRGRMTjZPdmdCZEIwWHNrdA?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-18T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
     }
   ]
 }

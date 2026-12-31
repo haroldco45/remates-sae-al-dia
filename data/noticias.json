@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T02:52:59.266Z",
+  "actualizado": "2026-12-31T10:03:08.086Z",
   "total": 80,
   "noticias": [
     {
@@ -99,7 +99,7 @@
       "medio": "minuto60",
       "fecha": "2026-12-30T05:12:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.osxqWqXOP6RC19bcmqItfg&pid=News",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE bienes extinción de dominio venta"
     },
     {
       "titulo": "SAE recuperó un apartamento que habría ocupado el hermano de Daniel Quintero en Medellín",
@@ -117,7 +117,7 @@
       "medio": "Caracol Radio",
       "fecha": "2026-12-30T03:08:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.4aXbG9W7R6yn_zlzZhzTgA&pid=News",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "SAE recupera apartamento que ocupaba hermano de Daniel Quintero",
@@ -280,6 +280,15 @@
       "fecha": "2026-12-22T16:01:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.4UDX7WMKhhfjDh--126qcw&pid=News",
       "tema": "SAE Antioquia inmuebles"
+    },
+    {
+      "titulo": "Así habría sido la venta del millonario predio de la SAE sobre la que pesa una denuncia penal, ¿cuál es la historia?",
+      "resumen": "Un inmueble en uno de los sectores más exclusivos de Bogotá terminó adjudicado por 7.600 millones de pesos, 63 por ciento menos que su valor real, en una operación de la Sociedad de Activos Especiales ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/as%C3%AD-habr%C3%ADa-sido-la-venta-del-millonario-predio-de-la-sae-sobre-la-que-pesa-una-denuncia-penal-cu%C3%A1l-es-la-historia/ar-AA2eq78p",
+      "medio": "Semana on MSN",
+      "fecha": "2026-12-22T10:50:45.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.CWHsUKJYK0zMGKT6CrkK9g&pid=News",
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "La SAE incorpora a su lista cinco nuevos activos productivos ubicados en Antioquia",
@@ -712,15 +721,6 @@
       "fecha": "2026-11-25T14:30:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.3d1HpFh-wBEU3dWVbBKouA&pid=News",
       "tema": "SAE Antioquia inmuebles"
-    },
-    {
-      "titulo": "SAE adjudica 24 viviendas en Cali para hogares afectados por el sismo",
-      "resumen": "Los inmuebles se entregarán a la Alcaldía antes del 20 de diciembre. La ciudad convocará a hogares afectados por el terremoto para definir beneficiarios.",
-      "link": "https://www.diariodelsur.com.co/noticias/sae-adjudica-24-viviendas-en-cali-para-hogares-afectados-por-el-sismo",
-      "medio": "Diario del Sur",
-      "fecha": "2026-11-25T12:21:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ubNh-i0gI3FMJF_NxS-KwA&pid=News",
-      "tema": "SAE inmuebles venta"
     }
   ]
 }

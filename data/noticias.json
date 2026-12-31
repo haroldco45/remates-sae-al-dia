@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T22:16:40.696Z",
+  "actualizado": "2026-12-31T02:52:59.266Z",
   "total": 80,
   "noticias": [
     {
@@ -10,6 +10,15 @@
       "fecha": "2026-12-30T17:22:35.000Z",
       "imagen": "",
       "tema": "SAE Antioquia inmuebles"
+    },
+    {
+      "titulo": "SAE recuperó apartamento que habría sido ocupado por hermano de Daniel Quintero en Medellín",
+      "resumen": "La Sociedad de Activos Especiales -SAE- adelantó un procedimiento de desalojo y recuperación de un apartamento ubicado en el sector de Laureles que presuntamente habría estado ocupado de manera ...",
+      "link": "https://www.bluradio.com/regiones/antioquia/sae-recupero-apartamento-que-habria-sido-ocupado-por-hermano-de-daniel-quintero-en-medellin-rg10",
+      "medio": "Blu Radio",
+      "fecha": "2026-12-30T15:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.IgNUwfWNuE2aK-g18LRGzA&pid=News",
+      "tema": "SAE bienes extinción de dominio venta"
     },
     {
       "titulo": "¿Se metió sin permiso? La SAE sacó de la casa al hermano de Quintero",
@@ -27,7 +36,7 @@
       "medio": "Telemedellín",
       "fecha": "2026-12-30T11:24:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.WbuMhjKRGCEIwXcTUsErUQ&pid=News",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "Desalojan a hermano de Daniel Quintero de apartamento de la SAE en Medellín",
@@ -37,6 +46,15 @@
       "fecha": "2026-12-30T11:12:16.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.sBe1gGtbrzmpNA8Z17x3DA&pid=News",
       "tema": "SAE Antioquia inmuebles"
+    },
+    {
+      "titulo": "SAE recupera apartamento en Medellín que habría sido ocupado irregularmente por hermano del exalcalde Daniel Quintero: investigan contrato de arriendo",
+      "resumen": "La propiedad, ubicada sobre Laureles, afronta un proceso sobre extinción de dominio y fue desalojada este miércoles para restablecer control estatal.",
+      "link": "https://www.msn.com/es-co/noticias/otras/sae-recupera-apartamento-en-medell%C3%ADn-que-habr%C3%ADa-sido-ocupado-irregularmente-por-hermano-del-exalcalde-daniel-quintero-investigan-contrato-de-arriendo/ar-AA2kCBEP",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-30T10:28:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ORMS.6385702a115476679e7141d9e5d15625&pid=News",
+      "tema": "SAE bienes extinción de dominio venta"
     },
     {
       "titulo": "La SAE desalojó al hermano de Daniel Quintero de un apartamento en Laureles",
@@ -63,7 +81,7 @@
       "medio": "El Espectador on MSN",
       "fecha": "2026-12-30T07:57:16.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.k8AfJskfx2uRU0AWHm7UzA&pid=News",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE Antioquia inmuebles"
     },
     {
       "titulo": "La SAE recuperó apartamento que estaría siendo ocupado por Juan David Quintero, hermano del exalcalde Daniel Quintero",
@@ -75,21 +93,12 @@
       "tema": "SAE bienes extinción de dominio venta"
     },
     {
-      "titulo": "SAE recupera apartamento en Medellín que habría sido ocupado irregularmente por hermano del exalcalde Daniel Quintero: investigan contrato de arriendo",
-      "resumen": "La propiedad, ubicada sobre Laureles, afronta un proceso sobre extinción de dominio y fue desalojada este miércoles para restablecer control estatal.",
-      "link": "https://www.msn.com/es-co/noticias/otras/sae-recupera-apartamento-en-medell%C3%ADn-que-habr%C3%ADa-sido-ocupado-irregularmente-por-hermano-del-exalcalde-daniel-quintero-investigan-contrato-de-arriendo/ar-AA2kCBEP",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-30T06:44:47.000Z",
-      "imagen": "http://www.bing.com/th?id=ORMS.6385702a115476679e7141d9e5d15625&pid=News",
-      "tema": "SAE bienes extinción de dominio venta"
-    },
-    {
       "titulo": "SAE recuperó apartamento que habría ocupado Juan David, hermano de Daniel Quintero",
       "resumen": "La entidad no halló autorización para el arriendo del inmueble en Laureles. El exalcalde de Medellín dio otra versión sobre el contrato.",
       "link": "https://www.minuto60.com/colombia/hermano-daniel-quintero-sae-recupero-apartamento-medellin/21915",
       "medio": "minuto60",
       "fecha": "2026-12-30T05:12:00.000Z",
-      "imagen": "",
+      "imagen": "http://www.bing.com/th?id=ONUT.osxqWqXOP6RC19bcmqItfg&pid=News",
       "tema": "SAE inmuebles venta"
     },
     {
@@ -108,7 +117,7 @@
       "medio": "Caracol Radio",
       "fecha": "2026-12-30T03:08:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.4aXbG9W7R6yn_zlzZhzTgA&pid=News",
-      "tema": "SAE Antioquia inmuebles"
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "SAE recupera apartamento que ocupaba hermano de Daniel Quintero",
@@ -117,7 +126,7 @@
       "medio": "El Nuevo Siglo",
       "fecha": "2026-12-29T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.19gsF-SqBkTswMtkDii5aw&pid=News",
-      "tema": "Sociedad de Activos Especiales subasta"
+      "tema": "SAE bienes extinción de dominio venta"
     },
     {
       "titulo": "Las cesantías pueden convertirse en el primer paso para comprar vivienda en 2027",
@@ -273,15 +282,6 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "Así habría sido la venta del millonario predio de la SAE sobre la que pesa una denuncia penal, ¿cuál es la historia?",
-      "resumen": "Un inmueble en uno de los sectores más exclusivos de Bogotá terminó adjudicado por 7.600 millones de pesos, 63 por ciento menos que su valor real, en una operación de la Sociedad de Activos Especiales ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/as%C3%AD-habr%C3%ADa-sido-la-venta-del-millonario-predio-de-la-sae-sobre-la-que-pesa-una-denuncia-penal-cu%C3%A1l-es-la-historia/ar-AA2eq78p",
-      "medio": "Semana on MSN",
-      "fecha": "2026-12-22T10:50:45.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.CWHsUKJYK0zMGKT6CrkK9g&pid=News",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
       "titulo": "La SAE incorpora a su lista cinco nuevos activos productivos ubicados en Antioquia",
       "resumen": "La Sociedad de Activos Especiales (SAE) asumió la administración de los nuevos activos comerciales en Medellín, Abejorral, Rionegro y Sonsón, iniciando ...",
       "link": "https://ifmnoticias.com/economicas/la-sae-incorpora-a-su-lista-cinco-nuevos-activos-productivos-ubicados-en-antioquia/",
@@ -291,12 +291,12 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "SAE recibió otros cuatro locales comerciales y un inmueble en extinción de dominio en Antioquia",
-      "resumen": "Entre los activos recibidos se encuentra una sociedad del sector litográfico en Medellín, una droguería en Abejorral y un establecimiento dedicado al servicio de parqueadero y lavado de vehículos en R ...",
-      "link": "https://www.bluradio.com/regiones/antioquia/sae-recibio-otros-cuatro-locales-comerciales-y-un-inmueble-en-extincion-de-dominio-en-antioquia-rg10",
+      "titulo": "SAE recibió otros cuatro locales comerciales y un inmueble en extinción de dominio en Antioquia - Blu Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlM4UGNLWHc1SDlJOUNsZWVlcGVqNmZPSi1YbDBFLUpKVllhUHJUSVRCVE1qUzRhbmFMWFVWbmkzMDZSbWxJTnBjdDFLMGJJaUtWdU11ZHJEWUhzUkF5V0R0aFRSa1BJU1lsdHpiUVliQVJUdXJSOXpidkxHR3BjOVhDVm9Bek9COHFWX3RUNWQ1Snd5YzN4SUcwVE",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlM4UGNLWHc1SDlJOUNsZWVlcGVqNmZPSi1YbDBFLUpKVllhUHJUSVRCVE1qUzRhbmFMWFVWbmkzMDZSbWxJTnBjdDFLMGJJaUtWdU11ZHJEWUhzUkF5V0R0aFRSa1BJU1lsdHpiUVliQVJUdXJSOXpidkxHR3BjOVhDVm9Bek9COHFWX3RUNWQ1Snd5YzN4SUcwVENoZ1M4WmFfcDdscTNzS2t3MG9EX2NXVDFOTlJ2bjJibXNzQXd1TWZaZkhQeDNQV2RWcjBfSHhVX3h3ODNaR3pM0gHqAUFVX3lxTE5UVjdMU3lOZmEwNV91eHBVMDFQUU40WmZwX1FyZ3VhLXczcnYyazZqQURtQW1penlFdnNNRU9hY1FpbVdQLTZpZ1RKaXh2UlZOR1hLNURFRXMzR0VBWDFYbk5DN1A3RE5Jak1zMV85RWo2WjdYTTBZdE5QVkY4bldXYWdINGNmVEljVnZ2WXhXRWhHYnZLTWhSZ1RmRG11N09Vby1DVlhuNENCcjlpU1pPZ2wwMVptTVNlWVNXRWtrRFhRODdheHVTU0RZa3B3a0tOMFlGRU5zRm1ETzdYd2ZOTGhLb3liV0dJZw?oc=5",
       "medio": "Blu Radio",
-      "fecha": "2026-12-19T10:53:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.E0EWKZ4HDu90pLPeAFpVmw&pid=News",
+      "fecha": "2026-12-19T08:00:00.000Z",
+      "imagen": "",
       "tema": "SAE Antioquia inmuebles"
     },
     {

@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-31T17:59:41.186Z",
+  "actualizado": "2026-12-31T23:20:24.354Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Así era el apartamento que recuperó la SAE y que habría ocupado el hermano del exalcalde de Medellín, Daniel Quintero",
+      "resumen": "El inmueble se encuentra vinculado a un proceso de extinción de dominio y tenía medidas cautelares de embargo.",
+      "link": "https://www.elpais.com.co/colombia/asi-era-el-apartamento-que-recupero-la-sae-y-que-habria-ocupado-el-hermano-del-exalcalde-de-medellin-daniel-quintero-3121.html",
+      "medio": "Diario El País",
+      "fecha": "2026-12-31T13:31:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.bWNNRDjFvitunV8Q_rteug&pid=News",
+      "tema": "SAE bienes extinción de dominio venta"
+    },
+    {
+      "titulo": "Fotos del apartamento que habría ocupado el hermano de Daniel Quintero y que recuperó la SAE en Medellín: estas son las medidas cautelares que tenía",
+      "resumen": "El exalcalde de Medellín pidió verificar los señalamientos contra su hermano y aseguró que el inmueble está a nombre de otra persona.",
+      "link": "https://www.msn.com/es-co/dinero/general/fotos-del-apartamento-que-habr%C3%ADa-ocupado-el-hermano-de-daniel-quintero-y-que-recuper%C3%B3-la-sae-en-medell%C3%ADn-estas-son-las-medidas-cautelares-que-ten%C3%ADa/ar-AA2kHyz9",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-31T11:53:15.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.SLVk4TgemN5oG9Bj1IE1cw&pid=News",
+      "tema": "SAE inmuebles venta"
+    },
     {
       "titulo": "Daniel Quintero respondió tras procedimiento de la SAE en el que se recuperó apartamento que habría ocupado su hermano en Medellín: 'Tiene contrato' - El Tiempo",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPTXh0WWlFYzA5YUxZSGl5Skd2QS1DNktPZl9uS2VMd3VPTUwtaHp2aU1ISklpVEZTam9uRG8yLTd0MWt4X2YxdnV1X1ZCM2VYZnVCS2haZVJJSEZRYjN2MjFhQ0NkLVppRVdjZnBCeGZ4T3RuNE5WUnl3cmFRQlhNSzhBMjhXUzA4WTAxaTVKMWJ0NV9Fd3MwQUk4T0",
@@ -48,15 +66,6 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "SAE recupera apartamento en Medellín que habría sido ocupado irregularmente por hermano del exalcalde Daniel Quintero: investigan contrato de arriendo",
-      "resumen": "La propiedad, ubicada sobre Laureles, afronta un proceso sobre extinción de dominio y fue desalojada este miércoles para restablecer control estatal.",
-      "link": "https://www.msn.com/es-co/noticias/otras/sae-recupera-apartamento-en-medell%C3%ADn-que-habr%C3%ADa-sido-ocupado-irregularmente-por-hermano-del-exalcalde-daniel-quintero-investigan-contrato-de-arriendo/ar-AA2kCBEP",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-30T10:28:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ORMS.6385702a115476679e7141d9e5d15625&pid=News",
-      "tema": "SAE bienes extinción de dominio venta"
-    },
-    {
       "titulo": "La SAE desalojó al hermano de Daniel Quintero de un apartamento en Laureles",
       "resumen": "La SAE recuperó un apartamento en Laureles que ocupaban Juan David Quintero, hermano del exalcalde Daniel Quintero, y su esposa. El inmueble está en extinción de dominio.",
       "link": "https://www.minuto30.com/la-sae-desalojo-al-hermano-de-daniel-quintero-de-un-apartamento-en-laureles/2467191/",
@@ -90,6 +99,15 @@
       "medio": "Semana",
       "fecha": "2026-12-30T07:51:00.000Z",
       "imagen": "",
+      "tema": "SAE bienes extinción de dominio venta"
+    },
+    {
+      "titulo": "SAE recupera apartamento en Medellín que habría sido ocupado irregularmente por hermano del exalcalde Daniel Quintero: investigan contrato de arriendo",
+      "resumen": "La propiedad, ubicada sobre Laureles, afronta un proceso sobre extinción de dominio y fue desalojada este miércoles para restablecer control estatal.",
+      "link": "https://www.msn.com/es-co/noticias/otras/sae-recupera-apartamento-en-medell%C3%ADn-que-habr%C3%ADa-sido-ocupado-irregularmente-por-hermano-del-exalcalde-daniel-quintero-investigan-contrato-de-arriendo/ar-AA2kCBEP",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-30T06:44:47.000Z",
+      "imagen": "http://www.bing.com/th?id=ORMS.6385702a115476679e7141d9e5d15625&pid=News",
       "tema": "SAE bienes extinción de dominio venta"
     },
     {
@@ -703,24 +721,6 @@
       "fecha": "2026-11-26T10:14:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.XuoxOT09P5YfkCZOBGma7w&pid=News",
       "tema": "Fondo Nacional del Ahorro crédito vivienda usada"
-    },
-    {
-      "titulo": "SAE adjudicó 24 inmuebles a la Alcaldía de Cali para familias damnificadas por el terremoto",
-      "resumen": "La Sociedad de Activos Especiales (SAE) adjudicó 24 viviendas a la Alcaldía de Cali para que sean entregadas a familias afectadas por el terremoto del pasado 10 de agosto. La entrega fue formalizada m ...",
-      "link": "https://www.msn.com/es-co/noticias/nacional/sae-adjudic%C3%B3-24-inmuebles-a-la-alcald%C3%ADa-de-cali-para-familias-damnificadas-por-el-terremoto/ar-AA2ieRXZ",
-      "medio": "Agencia de Periodismo Investigativo on MSN",
-      "fecha": "2026-11-25T14:57:11.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.5NTVoedodX3VoOcb48l7Rw&pid=News",
-      "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "SAE entrega 24 inmuebles a Cali para familias damnificadas por el terremoto",
-      "resumen": "La Alcaldía de Cali deberá avanzar en la recepción de las propiedades y definir el proceso para su posterior asignación a las familias damnificadas. La entrega está prevista antes del 20 de diciembre.",
-      "link": "https://www.bluradio.com/regiones/pacifico/sae-entrega-24-inmuebles-a-cali-para-familias-damnificadas-por-el-terremoto-rg10",
-      "medio": "Blu Radio",
-      "fecha": "2026-11-25T14:30:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.3d1HpFh-wBEU3dWVbBKouA&pid=News",
-      "tema": "SAE Antioquia inmuebles"
     }
   ]
 }

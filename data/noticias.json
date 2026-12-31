@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T10:03:08.086Z",
+  "actualizado": "2026-12-31T17:59:41.186Z",
   "total": 80,
   "noticias": [
     {
@@ -108,6 +108,15 @@
       "medio": "La FM",
       "fecha": "2026-12-30T05:01:00.000Z",
       "imagen": "",
+      "tema": "SAE bienes extinción de dominio venta"
+    },
+    {
+      "titulo": "SAE recuperó apartamento que estaba ocupado ilegalmente por hermano del exalcalde Daniel Quintero en Laureles, Medellín",
+      "resumen": "Con un falso contrato de arrendamiento, uno de los hermanos del exalcalde de Medellín, Daniel Quintero Calle, habría ocupado una propiedad que se ...",
+      "link": "https://www.elcolombiano.com/medellin/sae-recupero-apartamento-que-estaba-ocupado-ilegalmente-por-hermano-del-exalcalde-daniel-quintero-DE45363213",
+      "medio": "El Colombiano",
+      "fecha": "2026-12-30T04:46:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.RlP_QaS1R_vtuJWlKTRFWw&pid=News",
       "tema": "SAE bienes extinción de dominio venta"
     },
     {
@@ -282,15 +291,6 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "Así habría sido la venta del millonario predio de la SAE sobre la que pesa una denuncia penal, ¿cuál es la historia?",
-      "resumen": "Un inmueble en uno de los sectores más exclusivos de Bogotá terminó adjudicado por 7.600 millones de pesos, 63 por ciento menos que su valor real, en una operación de la Sociedad de Activos Especiales ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/as%C3%AD-habr%C3%ADa-sido-la-venta-del-millonario-predio-de-la-sae-sobre-la-que-pesa-una-denuncia-penal-cu%C3%A1l-es-la-historia/ar-AA2eq78p",
-      "medio": "Semana on MSN",
-      "fecha": "2026-12-22T10:50:45.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.CWHsUKJYK0zMGKT6CrkK9g&pid=News",
-      "tema": "SAE inmuebles venta"
-    },
-    {
       "titulo": "La SAE incorpora a su lista cinco nuevos activos productivos ubicados en Antioquia",
       "resumen": "La Sociedad de Activos Especiales (SAE) asumió la administración de los nuevos activos comerciales en Medellín, Abejorral, Rionegro y Sonsón, iniciando ...",
       "link": "https://ifmnoticias.com/economicas/la-sae-incorpora-a-su-lista-cinco-nuevos-activos-productivos-ubicados-en-antioquia/",
@@ -408,19 +408,19 @@
       "tema": "Sociedad de Activos Especiales subasta"
     },
     {
-      "titulo": "SAE subastará 81 animales en el Meta: estos son los bovinos, equinos y ovinos que estarán a la venta - El Tiempo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3RsRVg0enJyOHNrX29ScEZYMlhEVU5sZWNsZ1YzTVhtVlNYS2phdThETXJIT1dkZWNjcGhNZ3pwS3NJU2taejNSQ0FxMnU2N3Y5YjhEbkZzdk9VTUJ6bzJxSFJsRGxRQTZMdl9TcVViTUFtNXJWUjFpQXA5MGNGY2J0bVV3dzR6c1cyM0l5Q3lJZ2xYa19mRkRWcD",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3RsRVg0enJyOHNrX29ScEZYMlhEVU5sZWNsZ1YzTVhtVlNYS2phdThETXJIT1dkZWNjcGhNZ3pwS3NJU2taejNSQ0FxMnU2N3Y5YjhEbkZzdk9VTUJ6bzJxSFJsRGxRQTZMdl9TcVViTUFtNXJWUjFpQXA5MGNGY2J0bVV3dzR6c1cyM0l5Q3lJZ2xYa19mRkRWcDQtUURiSjhjRUpVYjd5OHcxeFhUTWxKbEtQOWM3ODBZMXFPOXQzZl96WEpoNkZzNWpKcllEUG1TXzhnOE9aTWZTcW4tVHNEclo0U0ZkUkHSAe8BQVVfeXFMUEU2Rm1VWWZiRi14UFFzeUN1cTdjVC1FSDJSQlg5ZjQ5UUl1TTJGaXpzYnpmZG4zOHJXMzlMOHp3NWRBdXlNZFhRSHRXY212dmxsNUlqdUkwdDFPMFVuenBxbDgwanNEam50WG5ZY3NlcTg4Q2dKWG9GNjF0X1Z2Zmh5YklYQ3g5VF9uVzVSQ25nNlk1cm9vUk93aXNCcFE3TDFjUjloMl9mQ0dEeHJqS2hUdXFheXJ4NDU4Y19ZSE5MV2gtUnhoNFdUbmdVNHZiYzc0TW5GT185enpiU0pBTHZ6ckNFdTU1OUltZ0lhaTg?oc=5",
-      "medio": "El Tiempo",
+      "titulo": "81 semovientes de la SAE saldrán a subasta en Puerto López, Meta - Diario del Cesar",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcThkVHNJall1YVhWUG5MZ3JkRDBtNXFBVDlySjlVSU9rekgxcFRDenVtZzVjZ0tOWDRMWHVXY2tqYXZOTjh6dVRaVnh6dzcyWmFOVTdVb0tFV0NhSTV1NGlmZ2kyWnp0ZjJvYzNpaVAyRUszT1RIVDRQeFJRSzlIOTQ5RXN4blZfZmFMeVAyMXkzR3NjMGs4dEEyRn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcThkVHNJall1YVhWUG5MZ3JkRDBtNXFBVDlySjlVSU9rekgxcFRDenVtZzVjZ0tOWDRMWHVXY2tqYXZOTjh6dVRaVnh6dzcyWmFOVTdVb0tFV0NhSTV1NGlmZ2kyWnp0ZjJvYzNpaVAyRUszT1RIVDRQeFJRSzlIOTQ5RXN4blZfZmFMeVAyMXkzR3NjMGs4dEEyRnl3SjEydEtfZzdPV05zUmd3X2tzQw?oc=5",
+      "medio": "Diario del Cesar",
       "fecha": "2026-12-10T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
     },
     {
-      "titulo": "81 semovientes de la SAE saldrán a subasta en Puerto López, Meta - Diario del Cesar",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcThkVHNJall1YVhWUG5MZ3JkRDBtNXFBVDlySjlVSU9rekgxcFRDenVtZzVjZ0tOWDRMWHVXY2tqYXZOTjh6dVRaVnh6dzcyWmFOVTdVb0tFV0NhSTV1NGlmZ2kyWnp0ZjJvYzNpaVAyRUszT1RIVDRQeFJRSzlIOTQ5RXN4blZfZmFMeVAyMXkzR3NjMGs4dEEyRn",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcThkVHNJall1YVhWUG5MZ3JkRDBtNXFBVDlySjlVSU9rekgxcFRDenVtZzVjZ0tOWDRMWHVXY2tqYXZOTjh6dVRaVnh6dzcyWmFOVTdVb0tFV0NhSTV1NGlmZ2kyWnp0ZjJvYzNpaVAyRUszT1RIVDRQeFJRSzlIOTQ5RXN4blZfZmFMeVAyMXkzR3NjMGs4dEEyRnl3SjEydEtfZzdPV05zUmd3X2tzQw?oc=5",
-      "medio": "Diario del Cesar",
+      "titulo": "SAE subastará 81 animales en el Meta: estos son los bovinos, equinos y ovinos que estarán a la venta - El Tiempo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3RsRVg0enJyOHNrX29ScEZYMlhEVU5sZWNsZ1YzTVhtVlNYS2phdThETXJIT1dkZWNjcGhNZ3pwS3NJU2taejNSQ0FxMnU2N3Y5YjhEbkZzdk9VTUJ6bzJxSFJsRGxRQTZMdl9TcVViTUFtNXJWUjFpQXA5MGNGY2J0bVV3dzR6c1cyM0l5Q3lJZ2xYa19mRkRWcD",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3RsRVg0enJyOHNrX29ScEZYMlhEVU5sZWNsZ1YzTVhtVlNYS2phdThETXJIT1dkZWNjcGhNZ3pwS3NJU2taejNSQ0FxMnU2N3Y5YjhEbkZzdk9VTUJ6bzJxSFJsRGxRQTZMdl9TcVViTUFtNXJWUjFpQXA5MGNGY2J0bVV3dzR6c1cyM0l5Q3lJZ2xYa19mRkRWcDQtUURiSjhjRUpVYjd5OHcxeFhUTWxKbEtQOWM3ODBZMXFPOXQzZl96WEpoNkZzNWpKcllEUG1TXzhnOE9aTWZTcW4tVHNEclo0U0ZkUkHSAe8BQVVfeXFMUEU2Rm1VWWZiRi14UFFzeUN1cTdjVC1FSDJSQlg5ZjQ5UUl1TTJGaXpzYnpmZG4zOHJXMzlMOHp3NWRBdXlNZFhRSHRXY212dmxsNUlqdUkwdDFPMFVuenBxbDgwanNEam50WG5ZY3NlcTg4Q2dKWG9GNjF0X1Z2Zmh5YklYQ3g5VF9uVzVSQ25nNlk1cm9vUk93aXNCcFE3TDFjUjloMl9mQ0dEeHJqS2hUdXFheXJ4NDU4Y19ZSE5MV2gtUnhoNFdUbmdVNHZiYzc0TW5GT185enpiU0pBTHZ6ckNFdTU1OUltZ0lhaTg?oc=5",
+      "medio": "El Tiempo",
       "fecha": "2026-12-10T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
@@ -579,11 +579,11 @@
       "tema": "SAE bienes extinción de dominio venta"
     },
     {
-      "titulo": "La SAE ofrece en Barranquilla 170 inmuebles ubicados en el Caribe, con precios desde $32 millones, en la feria Milagro del 1 y 2 de diciembre",
-      "resumen": "Casas, apartamentos, lotes, hoteles, fincas y bodegas, en siete departamentos, hacen parte del portafolio. La cita es en el Gran Salón de Comfamiliar.",
-      "link": "https://www.msn.com/es-co/noticias/otras/la-sae-ofrece-en-barranquilla-170-inmuebles-ubicados-en-el-caribe-con-precios-desde-32-millones-en-la-feria-milagro-del-1-y-2-de-diciembre/ar-AA2iCdVB",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-01T05:46:48.000Z",
+      "titulo": "La SAE ofrece en Barranquilla 170 inmuebles ubicados en el Caribe, con precios desde $32 millones, en la 'Feria Milagro' del 1 y 2 de diciembre - El Tiempo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxQWVRrVmNidWFIUXBSZU53MnBFNjNWU2sweFVkYTZXZGJVS1ZsRU9XLXFGWFcyVGVzTnZidVhyOU1pZkpzcEJMQjlmRVh2Z29OWlpSdHgxZFV4d21BaGJYNVlLd2QwRkhteXpJemM5VVNOWkVsenpROVNKdjZIZWhOdWE0bENZUFFSNDlQcHhYYnM0LWotd25EV0cycD",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQWVRrVmNidWFIUXBSZU53MnBFNjNWU2sweFVkYTZXZGJVS1ZsRU9XLXFGWFcyVGVzTnZidVhyOU1pZkpzcEJMQjlmRVh2Z29OWlpSdHgxZFV4d21BaGJYNVlLd2QwRkhteXpJemM5VVNOWkVsenpROVNKdjZIZWhOdWE0bENZUFFSNDlQcHhYYnM0LWotd25EV0cycDVaVUcyVUNsTEFGanFEYThWRTUtUlM2VzMtTWptWnJHa1hSanVFOWRiZFlsVllKV1p3MUdsREx0ckxaUWVsSVRKTFpzMWtSMHM2UG9XNVJBOHBJSW1BS3J6SWVPYWo1ZGNwYkNXRmhURWhzdkdOdFQ2U2hHbmpEMWtYT295RkhvYUlB0gGjAkFVX3lxTFBqT2lqZ2pLYVluRzJHazQ3cVJrNWxjRnFvQ211R2YxUzJIVFlhczMxZHVXLXowd2tWcFRnam15Zk45OERpbElyREtQUEduSnY3ZGhkT3NYMkY3YmxoOFdtd3U0UlBpNXhfc0xqZHU3R0ZMZXBKVC1OX2pJenJyVWZWdUtvR3JESXRCekNINHVsSllybjJrcXh2cWo5cGdweTY5UWVMYjREZGVZWjNFWjFhbkQ2YTdRRnZOQVpxdVhpaVYxRFdUckZrbHRoR2dmb0p6bUtjVDJpdGlnbkkxRi1zQ09Vb3RkemZkNjl0TGR1ZGZ3T0E1ZjJKLS1ZT0RCRUdLVzRDWV9tNDh1WGUzM1NRckZRUENsTGc1Q3ctbU5BMklsTQ?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-01T08:00:00.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"
     },

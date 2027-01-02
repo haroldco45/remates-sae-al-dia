@@ -1,7 +1,16 @@
 {
-  "actualizado": "2027-01-02T08:00:43.656Z",
+  "actualizado": "2027-01-02T15:37:07.322Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "¿Qué hacía otro hermano de Daniel Quintero viviendo en un apartamento en extinción de dominio y ocupado por la SAE?",
+      "resumen": "Muy poco se conocía de Juan David Quintero Calle, hermano menor de Daniel, exalcalde de Medellín, cuestionado por diversos escándalos durante su administración. Los ojos de la opinión pública siempre ...",
+      "link": "https://www.msn.com/es-co/noticias/other/qu%C3%A9-hac%C3%ADa-otro-hermano-de-daniel-quintero-viviendo-en-un-apartamento-en-extinci%C3%B3n-de-dominio-y-ocupado-por-la-sae/ar-AA2kNB8R",
+      "medio": "El Colombiano on MSN",
+      "fecha": "2027-01-01T17:59:36.000Z",
+      "imagen": "",
+      "tema": "SAE bienes extinción de dominio venta"
+    },
     {
       "titulo": "SAE recuperó apartamento que estaba ocupado ilegalmente por hermano del exalcalde Daniel Quintero en Laureles, Medellín",
       "resumen": "30/12/2026 | El Colombiano | Por Santiago Olivares Tobón La propiedad, que se encuentra en un proceso de extinción de dominio, habría sido ocupada irregularmente por Juan David Quintero, uno de ...",
@@ -63,7 +72,7 @@
       "medio": "Blu Radio",
       "fecha": "2026-12-30T15:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.IgNUwfWNuE2aK-g18LRGzA&pid=News",
-      "tema": "SAE inmuebles venta"
+      "tema": "SAE bienes extinción de dominio venta"
     },
     {
       "titulo": "¿Se metió sin permiso? La SAE sacó de la casa al hermano de Quintero",
@@ -127,6 +136,15 @@
       "fecha": "2026-12-30T07:51:00.000Z",
       "imagen": "",
       "tema": "SAE bienes extinción de dominio venta"
+    },
+    {
+      "titulo": "SAE delojó a hermano de Daniel Quintero de lujoso apartamento en Medellín: lo habría ocupado sin autorización",
+      "resumen": "La entidad realizó la diligencia el miércoles 30 de diciembre en el barrio Laureles y señaló que Juan David Quintero Calle y su esposa, Catalina Vélez Arboleda, habrían permanecido allí sin contratos ...",
+      "link": "https://www.infobae.com/colombia/2026/12/30/sae-delojo-a-hermano-de-daniel-quintero-de-lujoso-apartamento-en-medellin-lo-habria-ocupado-sin-autorizacion/",
+      "medio": "Infobae",
+      "fecha": "2026-12-30T07:50:00.000Z",
+      "imagen": "",
+      "tema": "SAE inmuebles venta"
     },
     {
       "titulo": "SAE recupera apartamento en Medellín que habría sido ocupado irregularmente por hermano del exalcalde Daniel Quintero: investigan contrato de arriendo",
@@ -232,7 +250,7 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmk0dlBhcVZGdFE3RDYxYU9XNjFVWF9aSGNoSWRtUm9TckJ5T0N5YlZER0EzdDhKVlBjVEdMZ3JmVE1kNGtFcmY4a2xkX3RtcW5uNlE5ejkzSmU0bnQ0UEtJYm1UZlZ5N2hUQlJmQXNTVllLVkpxSjVhQS16Yk9tYUhLTjJ2LURXOG0xdkNCZlRZVFdScW4xVnh4cV",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmk0dlBhcVZGdFE3RDYxYU9XNjFVWF9aSGNoSWRtUm9TckJ5T0N5YlZER0EzdDhKVlBjVEdMZ3JmVE1kNGtFcmY4a2xkX3RtcW5uNlE5ejkzSmU0bnQ0UEtJYm1UZlZ5N2hUQlJmQXNTVllLVkpxSjVhQS16Yk9tYUhLTjJ2LURXOG0xdkNCZlRZVFdScW4xVnh4cVg0NlVySmJkVmdjZEw4X2wtYkZUWG5fZWtEX281R1Z0c05CU1pwUWZhRGc?oc=5",
       "medio": "Ecos del Combeima",
-      "fecha": "2026-12-26T14:57:32.000Z",
+      "fecha": "2026-12-26T15:01:02.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
     },
@@ -336,12 +354,12 @@
       "tema": "SAE Antioquia inmuebles"
     },
     {
-      "titulo": "SAE recibió otros cuatro locales comerciales y un inmueble en extinción de dominio en Antioquia - Blu Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlM4UGNLWHc1SDlJOUNsZWVlcGVqNmZPSi1YbDBFLUpKVllhUHJUSVRCVE1qUzRhbmFMWFVWbmkzMDZSbWxJTnBjdDFLMGJJaUtWdU11ZHJEWUhzUkF5V0R0aFRSa1BJU1lsdHpiUVliQVJUdXJSOXpidkxHR3BjOVhDVm9Bek9COHFWX3RUNWQ1Snd5YzN4SUcwVE",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlM4UGNLWHc1SDlJOUNsZWVlcGVqNmZPSi1YbDBFLUpKVllhUHJUSVRCVE1qUzRhbmFMWFVWbmkzMDZSbWxJTnBjdDFLMGJJaUtWdU11ZHJEWUhzUkF5V0R0aFRSa1BJU1lsdHpiUVliQVJUdXJSOXpidkxHR3BjOVhDVm9Bek9COHFWX3RUNWQ1Snd5YzN4SUcwVENoZ1M4WmFfcDdscTNzS2t3MG9EX2NXVDFOTlJ2bjJibXNzQXd1TWZaZkhQeDNQV2RWcjBfSHhVX3h3ODNaR3pM0gHqAUFVX3lxTE5UVjdMU3lOZmEwNV91eHBVMDFQUU40WmZwX1FyZ3VhLXczcnYyazZqQURtQW1penlFdnNNRU9hY1FpbVdQLTZpZ1RKaXh2UlZOR1hLNURFRXMzR0VBWDFYbk5DN1A3RE5Jak1zMV85RWo2WjdYTTBZdE5QVkY4bldXYWdINGNmVEljVnZ2WXhXRWhHYnZLTWhSZ1RmRG11N09Vby1DVlhuNENCcjlpU1pPZ2wwMVptTVNlWVNXRWtrRFhRODdheHVTU0RZa3B3a0tOMFlGRU5zRm1ETzdYd2ZOTGhLb3liV0dJZw?oc=5",
+      "titulo": "SAE recibió otros cuatro locales comerciales y un inmueble en extinción de dominio en Antioquia",
+      "resumen": "Entre los activos recibidos se encuentra una sociedad del sector litográfico en Medellín, una droguería en Abejorral y un establecimiento dedicado al servicio de parqueadero y lavado de vehículos en R ...",
+      "link": "https://www.bluradio.com/regiones/antioquia/sae-recibio-otros-cuatro-locales-comerciales-y-un-inmueble-en-extincion-de-dominio-en-antioquia-rg10",
       "medio": "Blu Radio",
-      "fecha": "2026-12-19T08:00:00.000Z",
-      "imagen": "",
+      "fecha": "2026-12-19T10:53:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.E0EWKZ4HDu90pLPeAFpVmw&pid=News",
       "tema": "SAE Antioquia inmuebles"
     },
     {
@@ -435,19 +453,19 @@
       "tema": "Sociedad de Activos Especiales subasta"
     },
     {
-      "titulo": "SAE subastará 81 animales en el Meta: estos son los bovinos, equinos y ovinos que estarán a la venta - El Tiempo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3RsRVg0enJyOHNrX29ScEZYMlhEVU5sZWNsZ1YzTVhtVlNYS2phdThETXJIT1dkZWNjcGhNZ3pwS3NJU2taejNSQ0FxMnU2N3Y5YjhEbkZzdk9VTUJ6bzJxSFJsRGxRQTZMdl9TcVViTUFtNXJWUjFpQXA5MGNGY2J0bVV3dzR6c1cyM0l5Q3lJZ2xYa19mRkRWcD",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3RsRVg0enJyOHNrX29ScEZYMlhEVU5sZWNsZ1YzTVhtVlNYS2phdThETXJIT1dkZWNjcGhNZ3pwS3NJU2taejNSQ0FxMnU2N3Y5YjhEbkZzdk9VTUJ6bzJxSFJsRGxRQTZMdl9TcVViTUFtNXJWUjFpQXA5MGNGY2J0bVV3dzR6c1cyM0l5Q3lJZ2xYa19mRkRWcDQtUURiSjhjRUpVYjd5OHcxeFhUTWxKbEtQOWM3ODBZMXFPOXQzZl96WEpoNkZzNWpKcllEUG1TXzhnOE9aTWZTcW4tVHNEclo0U0ZkUkHSAe8BQVVfeXFMUEU2Rm1VWWZiRi14UFFzeUN1cTdjVC1FSDJSQlg5ZjQ5UUl1TTJGaXpzYnpmZG4zOHJXMzlMOHp3NWRBdXlNZFhRSHRXY212dmxsNUlqdUkwdDFPMFVuenBxbDgwanNEam50WG5ZY3NlcTg4Q2dKWG9GNjF0X1Z2Zmh5YklYQ3g5VF9uVzVSQ25nNlk1cm9vUk93aXNCcFE3TDFjUjloMl9mQ0dEeHJqS2hUdXFheXJ4NDU4Y19ZSE5MV2gtUnhoNFdUbmdVNHZiYzc0TW5GT185enpiU0pBTHZ6ckNFdTU1OUltZ0lhaTg?oc=5",
-      "medio": "El Tiempo",
+      "titulo": "81 semovientes de la SAE saldrán a subasta en Puerto López, Meta - Diario del Cesar",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcThkVHNJall1YVhWUG5MZ3JkRDBtNXFBVDlySjlVSU9rekgxcFRDenVtZzVjZ0tOWDRMWHVXY2tqYXZOTjh6dVRaVnh6dzcyWmFOVTdVb0tFV0NhSTV1NGlmZ2kyWnp0ZjJvYzNpaVAyRUszT1RIVDRQeFJRSzlIOTQ5RXN4blZfZmFMeVAyMXkzR3NjMGs4dEEyRn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcThkVHNJall1YVhWUG5MZ3JkRDBtNXFBVDlySjlVSU9rekgxcFRDenVtZzVjZ0tOWDRMWHVXY2tqYXZOTjh6dVRaVnh6dzcyWmFOVTdVb0tFV0NhSTV1NGlmZ2kyWnp0ZjJvYzNpaVAyRUszT1RIVDRQeFJRSzlIOTQ5RXN4blZfZmFMeVAyMXkzR3NjMGs4dEEyRnl3SjEydEtfZzdPV05zUmd3X2tzQw?oc=5",
+      "medio": "Diario del Cesar",
       "fecha": "2026-12-10T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
     },
     {
-      "titulo": "81 semovientes de la SAE saldrán a subasta en Puerto López, Meta - Diario del Cesar",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcThkVHNJall1YVhWUG5MZ3JkRDBtNXFBVDlySjlVSU9rekgxcFRDenVtZzVjZ0tOWDRMWHVXY2tqYXZOTjh6dVRaVnh6dzcyWmFOVTdVb0tFV0NhSTV1NGlmZ2kyWnp0ZjJvYzNpaVAyRUszT1RIVDRQeFJRSzlIOTQ5RXN4blZfZmFMeVAyMXkzR3NjMGs4dEEyRn",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcThkVHNJall1YVhWUG5MZ3JkRDBtNXFBVDlySjlVSU9rekgxcFRDenVtZzVjZ0tOWDRMWHVXY2tqYXZOTjh6dVRaVnh6dzcyWmFOVTdVb0tFV0NhSTV1NGlmZ2kyWnp0ZjJvYzNpaVAyRUszT1RIVDRQeFJRSzlIOTQ5RXN4blZfZmFMeVAyMXkzR3NjMGs4dEEyRnl3SjEydEtfZzdPV05zUmd3X2tzQw?oc=5",
-      "medio": "Diario del Cesar",
+      "titulo": "SAE subastará 81 animales en el Meta: estos son los bovinos, equinos y ovinos que estarán a la venta - El Tiempo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3RsRVg0enJyOHNrX29ScEZYMlhEVU5sZWNsZ1YzTVhtVlNYS2phdThETXJIT1dkZWNjcGhNZ3pwS3NJU2taejNSQ0FxMnU2N3Y5YjhEbkZzdk9VTUJ6bzJxSFJsRGxRQTZMdl9TcVViTUFtNXJWUjFpQXA5MGNGY2J0bVV3dzR6c1cyM0l5Q3lJZ2xYa19mRkRWcD",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3RsRVg0enJyOHNrX29ScEZYMlhEVU5sZWNsZ1YzTVhtVlNYS2phdThETXJIT1dkZWNjcGhNZ3pwS3NJU2taejNSQ0FxMnU2N3Y5YjhEbkZzdk9VTUJ6bzJxSFJsRGxRQTZMdl9TcVViTUFtNXJWUjFpQXA5MGNGY2J0bVV3dzR6c1cyM0l5Q3lJZ2xYa19mRkRWcDQtUURiSjhjRUpVYjd5OHcxeFhUTWxKbEtQOWM3ODBZMXFPOXQzZl96WEpoNkZzNWpKcllEUG1TXzhnOE9aTWZTcW4tVHNEclo0U0ZkUkHSAe8BQVVfeXFMUEU2Rm1VWWZiRi14UFFzeUN1cTdjVC1FSDJSQlg5ZjQ5UUl1TTJGaXpzYnpmZG4zOHJXMzlMOHp3NWRBdXlNZFhRSHRXY212dmxsNUlqdUkwdDFPMFVuenBxbDgwanNEam50WG5ZY3NlcTg4Q2dKWG9GNjF0X1Z2Zmh5YklYQ3g5VF9uVzVSQ25nNlk1cm9vUk93aXNCcFE3TDFjUjloMl9mQ0dEeHJqS2hUdXFheXJ4NDU4Y19ZSE5MV2gtUnhoNFdUbmdVNHZiYzc0TW5GT185enpiU0pBTHZ6ckNFdTU1OUltZ0lhaTg?oc=5",
+      "medio": "El Tiempo",
       "fecha": "2026-12-10T08:00:00.000Z",
       "imagen": "",
       "tema": "Sociedad de Activos Especiales subasta"
@@ -703,24 +721,6 @@
       "fecha": "2026-11-28T00:57:00.000Z",
       "imagen": "",
       "tema": "SAE inmuebles venta"
-    },
-    {
-      "titulo": "Feria Milagro se realizará en Barranquilla: una oportunidad de inversión con propiedades en descuento",
-      "resumen": "La jornada se realizará el 1 y 2 de diciembre en Comfamiliar, sede Caribe. Los asistentes podrán hacer uso de un simulador interactivo para saber cómo funcionan las subastas.",
-      "link": "https://www.elheraldo.co/atlantico/barranquilla/2026/11/27/feria-milagro-se-realizara-en-barranquilla-una-oportunidad-de-inversion-a-propiedades-en-descuento/",
-      "medio": "El Heraldo",
-      "fecha": "2026-11-27T08:41:00.000Z",
-      "imagen": "",
-      "tema": "Sociedad de Activos Especiales subasta"
-    },
-    {
-      "titulo": "Feria Milagro se realizará en Barranquilla: una oportunidad de inversión a propiedades en descuento",
-      "resumen": "La jornada se realizará el 1 y 2 de diciembre en Comfamiliar, sede Caribe. Los asistentes podrán hacer uso de un simulador interactivo para saber cómo funcionan las subastas.",
-      "link": "https://www.elheraldo.co/atlantico/barranquilla/2026/11/27/feria-milagro-se-realizara-en-barranquilla-una-oportunidad-de-inversion-a-propiedades-en-descuento/",
-      "medio": "El Heraldo",
-      "fecha": "2026-11-27T08:41:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ST6W9MIkxXhyC1wGPGV5QQ&pid=News",
-      "tema": "Sociedad de Activos Especiales subasta"
     }
   ]
 }
